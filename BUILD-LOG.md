@@ -148,3 +148,88 @@ Local git repository initialized with an initial commit of the Day-1
 pipeline. The public GitHub repo (creation + push) is still outstanding:
 it needs the account holder's GitHub session, and PREP Step 0 pairs it
 with the API-key claim.
+
+## Day 2 — public front end
+
+Built per PREP.md Day 2: the static site in `site/`, reading only the
+published snapshot JSON. No build step, no dependencies, no API key in the
+browser.
+
+### Built
+
+- **`site/assets/lib.js`** — shared front-end library (pure ES module,
+  importable from Node so tests run the exact rendering code):
+  - `loadData(base)` — fetches `index.json`, `universe.json`,
+    `alerts.json` and the round files from any data directory with the
+    store's layout (bounded to the most recent 288 rounds). Data base
+    defaults to `../data/`; a `?data=<path>` query parameter overrides it
+    and is propagated through page links (used for the fixture demo).
+  - Drain metrics ported faithfully from `src/metrics.js` (same baseline
+    rule, same null-when-too-short rule, same one-sidedness definition),
+    with "now" taken as the latest round's timestamp so recorded data
+    renders exactly as it did live.
+  - Board model (pools ranked by worst drain across windows, status from
+    the alert ledger), HTML builders for board rows and alert cards
+    (including the exit-consequence table), formatting helpers, and a
+    deterministic hand-drawn SVG line chart (no chart library).
+- **`site/index.html` + `assets/board.js`** — Drain Board: summary stats
+  (pools watched, rounds, alerts, pools in critical alert, board update
+  time, total reserves) and the ranked table (reserves, drain 30m/1h/6h,
+  1h one-sidedness, price, 24h volume, status chip).
+- **`site/alerts.html` + `assets/alerts-page.js`** — Alert Ledger: every
+  alert in `alerts.json`, newest first, with rule, drain and per-hour
+  rate, one-sidedness, the reserve drop, and the $100/$1,000
+  exit-consequence table each alert carried.
+- **`site/pool.html` + `assets/pool-page.js`** — per-pool view
+  (`?pool=<address>`): pool/token addresses, GeckoTerminal link, current
+  stats, reserve-history SVG chart, base/quote side-amount charts,
+  per-window metrics table, and the pool's own alerts with exit tables.
+- **`site/methodology.html`** — the methodology page (snapshots, drain
+  velocity, side derivation + CLMM limitation, alert rules, exit math),
+  mirroring `docs/METHODOLOGY.md`.
+- **Attribution:** "Data by CoinGecko API" in the header and footer of
+  every page and under the data tables, per the rules. When the latest
+  round's source is `fixture`, every data page shows a visible demo-data
+  banner; fixture data is never presented as live.
+- The optional wallet-connect float from PREP Day 2 was **cut** (the
+  time-boxed extra) to keep the core views solid; the board needs no
+  wallet for its story.
+- README gained a "The public site" section (pages, data loading,
+  `?data=` override, local run commands) and the layout list now covers
+  `site/`.
+
+### Tested (offline, fixture data only — no key, no live data)
+
+- `npm test`: **31/31 pass** (26 Day-1 + 5 new in `tests/site.test.mjs`).
+  The site tests run the pipeline's own two fixture cycles into a temp
+  store and assert the front end reproduces the pipeline's numbers
+  exactly: board ranks DRAIN / SOL first (reserves $138,000, 1h drain
+  −31.0%, one-sidedness +17.2%, 6h window null, CRITICAL status), CALM /
+  SOL at −1.0% STABLE; the alert card shows $200,000 → $138,000 reserves,
+  −30.5%/h, and the $1,000 exit consequence $990.10 (baseline) vs $985.71
+  (alert), −$4.38; the reserve chart's padded axis reads max $204,960 /
+  min $133,040 / last $138,000 with the second point plotted lower.
+- **Real-browser verification** (headless Chromium, `python3 -m
+  http.server` on the repo root, site pointed at the Day-1 dry-run data
+  via `?data=../data/scratch/dry-run/`): all four views loaded with no
+  errors; DOM checks confirmed the same fixture values on the board
+  (including the $256,800 total-reserves stat), the alert ledger, the
+  DRAIN pool page (chart "last $138,000", side amounts 43,125 / 460,
+  its 1 alert) and the CALM pool page ($118,800, −1.0%, no alerts);
+  "Data by CoinGecko API" present on every page. Screenshots of the
+  board and pool pages were inspected: layout clean; two defects found
+  and fixed — the chart's min label overlapped the first timestamp
+  (moved), and the side-amount charts labelled token amounts with "$"
+  (now formatted as plain amounts). Tests re-run green after the fixes.
+
+### Still NOT done (Day 3)
+
+- Public GitHub repo creation + push and GitHub Pages enablement (needs
+  the account holder's GitHub session — not done here).
+- Live data: the Analyst key has not arrived in this workspace, so the
+  site has only ever rendered fixture data. Once the key lands: one live
+  cycle, verification against raw responses, cron install — then the
+  board shows live snapshots with no code change (same data files).
+- README screenshots/GIFs (need the live site), demo video ≤3 min, and
+  the Superteam Earn submission (Trading & Financial Markets only,
+  target 15 Dec 12:00 WIB, hard deadline 15 Dec 23:59 UTC).

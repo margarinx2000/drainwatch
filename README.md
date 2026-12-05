@@ -19,7 +19,53 @@ Data by CoinGecko API.
 
 ## Live app
 
-<!-- TODO Day 2/3: GitHub Pages URL -->
+<!-- TODO Day 3: GitHub Pages URL goes here once the repo is published. -->
+
+The public site lives in [`site/`](site/) and is published with GitHub Pages.
+It reads only the published snapshot JSON under `data/` — the browser never
+sees the API key, and live snapshots drop into the same files unchanged.
+
+## The public site (`site/`)
+
+Four static pages, no build step, no dependencies, no framework:
+
+- **Drain Board** (`site/index.html`) — every watched pool ranked by its
+  worst current drain across the 30m / 1h / 6h windows, with reserves,
+  per-window drain, 1h one-sidedness, price, 24h volume and a status chip
+  (CRITICAL / WARNING from the alert ledger, DRAINING, STABLE).
+- **Alert Ledger** (`site/alerts.html`) — every alert the pipeline has
+  appended, newest first, each with its rule, drain, one-sidedness, the
+  reserve drop, and the full exit-consequence table ($100 / $1,000 sell:
+  returned at the window baseline vs at the alert moment, and the difference).
+- **Pool page** (`site/pool.html?pool=<address>`) — one pool's reserve
+  history chart (hand-drawn SVG from our own snapshots), base/quote side
+  amount charts, the per-window drain-metrics table, and that pool's alerts
+  with their exit consequences.
+- **Methodology** (`site/methodology.html`) — the formulas behind every
+  number, including the constant-product side-derivation and its CLMM
+  limitation. Full text in [docs/METHODOLOGY.md](docs/METHODOLOGY.md).
+
+Every page carries "Data by CoinGecko API" attribution (header and footer,
+plus under the data tables), per CoinGecko's attribution requirements. When
+the stored data comes from recorded fixtures rather than live snapshots, the
+site says so in a visible demo-data banner — it never presents fixture data
+as live.
+
+Run it locally with any static file server from the repo root, e.g.:
+
+```
+python3 -m http.server 8931
+# board:        http://127.0.0.1:8931/site/
+# fixture demo: http://127.0.0.1:8931/site/?data=../data/scratch/dry-run/
+```
+
+The `?data=<path>` query parameter points the site at another data
+directory with the same layout (used for the fixture demo above, after
+`node scripts/run-snapshot.mjs --dry-run`); it defaults to `../data/`, and
+page links propagate it. The front end's metrics are a faithful port of
+`src/metrics.js` (same baseline rule, same null-when-history-is-short
+rule), unit-tested against the pipeline's own fixture output in
+`tests/site.test.mjs`.
 
 ## Setup (run it yourself)
 
@@ -111,6 +157,10 @@ Short version (full text: [docs/METHODOLOGY.md](docs/METHODOLOGY.md)):
 
 - `src/` — the data pipeline (CoinGecko client, universe selection,
   snapshot store, drain metrics, alert rules, exit math).
+- `site/` — the public static site (Drain Board, Alert Ledger, pool pages,
+  methodology). `site/assets/lib.js` holds the shared data loading, the
+  metrics port, formatting, HTML builders and the SVG chart; it is
+  importable from Node so the tests exercise the exact rendering code.
 - `scripts/run-snapshot.mjs` — the scheduler entrypoint (one cycle per run).
 - `fixtures/` — recorded-shape API responses used by tests and `--dry-run`.
 - `tests/` — unit + end-to-end tests (`npm test`), no network, no key.
