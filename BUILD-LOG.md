@@ -233,3 +233,20 @@ browser.
 - README screenshots/GIFs (need the live site), demo video ≤3 min, and
   the Superteam Earn submission (Trading & Financial Markets only,
   target 15 Dec 12:00 WIB, hard deadline 15 Dec 23:59 UTC).
+
+### Day 2 addendum (same morning) — live data landed during this run
+
+While Day 2 was being built, the Analyst key arrived in the parent
+workspace and a parallel live bring-up ran (commit `507e57d`): it fixed
+the multi-pools endpoint path in `src/coingecko.js` and stored the first
+**live** round — 150 pools, `data/snapshots/round-2026-12-05T00-59-01-173Z.json`,
+source `live`. That commit also swept up the in-progress `site/` files;
+the Day-2 commit `9edd42c` on top carries the finished front end
+(chart fixes, README, this log). The Day-2 text above saying "the key
+has not arrived" was true when written and is superseded by this note.
+
+Verified after the fact: the board pointed at the default `data/`
+renders the live round unchanged — 150 pools watched, 150 rows, every
+pool "NO HISTORY" (correct: a single round has no baselines yet), no
+demo banner, no load errors. Drain windows will populate as rounds
+accumulate.
