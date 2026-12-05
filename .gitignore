@@ -1,0 +1,15 @@
+# Secrets — never commit a real CoinGecko API key.
+.env
+.env.*
+
+# Dependencies (none today, keep the rule anyway)
+node_modules/
+
+# Local dry-run output is reproducible from fixtures; live snapshot data IS
+# committed on purpose (it is the product's public history), so data/ is not
+# ignored except for scratch space.
+data/scratch/
+
+# OS / editor noise
+.DS_Store
+*.log

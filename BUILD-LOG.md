@@ -1,0 +1,150 @@
+# DrainWatch — BUILD LOG
+
+## Day 1 (this run) — data pipeline + repo setup
+
+Built per `~/workspace/goals/long-tail-hackathon-entry/PREP.md` (Long Tail
+hackathon, CoinGecko x Superteam, Trading & Financial Markets track,
+deadline 15 Dec 2026 23:59 UTC).
+
+### Built
+
+- **Project scaffold** in `~/workspace/long-tail/`: zero-dependency Node
+  (ESM, Node ≥18, uses only the standard library + global fetch).
+- **`src/config.js`** — configuration; the CoinGecko API key is read only
+  from the environment / git-ignored `.env`. `.env.example` documents
+  `COINGECKO_API_KEY` and `COINGECKO_API_PLAN` (pro vs demo host/header).
+  No real key exists anywhere in this repo (verified by grep before the
+  first commit).
+- **`src/coingecko.js`** — CoinGecko client with two modes:
+  - *live*: megafilter, multi-pools batch, pool OHLCV. Key sent as a
+    header (`x-cg-pro-api-key` / `x-cg-demo-api-key`), never in the URL,
+    never logged. On HTTP 429 it honors `Retry-After` with exponential
+    backoff (max 3 retries) — respecting limits, not circumventing them.
+  - *fixture*: serves recorded-shape JSON from `fixtures/`; makes no
+    network calls and counts zero API calls.
+- **`src/pooldata.js`** — JSON:API payload normalization (megafilter /
+  multi-pools shape: `data[].attributes` + `included` tokens) and
+  per-side reserve derivation under the constant-product balance
+  assumption (labelled derived everywhere it is used).
+- **`src/universe.js`** — megafilter universe selection: Solana,
+  `reserve_in_usd_min`, `h24_volume_usd_min`, `pool_created_hour_min=24`,
+  sorted by 24h volume, capped at 150 pools; floors and the 24h age rule
+  are re-checked client-side on normalized records.
+- **`src/store.js`** — snapshot store: `data/universe.json`,
+  `data/index.json` (rolling index), `data/snapshots/round-<ts>.json`
+  (one JSON file per round), `data/alerts.json` (append-only ledger),
+  per-pool history series.
+- **`src/metrics.js`** — drain velocity (reserve % change over 30m / 1h /
+  6h against the latest snapshot at or before the window start; window is
+  null, never extrapolated, when history is too short) and one-sidedness
+  (base-side % change − quote-side % change over the window).
+- **`src/alerts.js`** — alert rules (1h ≤ −25% critical, 30m ≤ −15%
+  warning, 6h ≤ −40% critical), most-severe-rule selection, 6h per-pool
+  cooldown with re-alert only on a further 10-point deepening.
+- **`src/exit.js`** — exit consequence: constant-product sell simulation
+  ($100 / $1,000) compared between the window baseline and the alert
+  moment.
+- **`src/pipeline.js`** — one full cycle: universe (refresh ≤ every 6h)
+  → batched multi-pools fetch (chunks of 30) → store round → metrics →
+  alerts with exit consequences attached. Clock, client and store are
+  injected for testing.
+- **`scripts/run-snapshot.mjs`** — scheduler entrypoint: one cycle per
+  invocation, `--dry-run` offline demo, clear exit code 2 + message when
+  no key is configured. Header documents the cron line;
+  **`scripts/snapshot-cron.sh`** is a ready wrapper. **The cron is NOT
+  installed** (per instructions — the API key is not here yet).
+- **`fixtures/`** — synthetic payloads built to the documented API
+  shapes: megafilter pages 1–2 (3 pools incl. one 6h-old pool that the
+  age filter must drop), multi-pools for round 1, a `round2/` set where
+  one pool loses 31% of reserves in an hour with the quote side leaving
+  faster, and a generic OHLCV payload. All fixture values are invented;
+  nothing here is live data.
+- **`docs/METHODOLOGY.md`** + README methodology section: formulas,
+  the CP-balance derivation and its CLMM limitation, the fee exclusion
+  in exit figures.
+- **README.md** skeleton with all required sections: setup a judge can
+  run, "How CoinGecko API is used", "How Solana is used", methodology,
+  attribution. Live-app link and screenshots are marked TODO for Day 2/3.
+
+### Tested (all offline, no key, no network)
+
+- `npm test`: **26/26 pass** — normalization + side-reserve derivation,
+  fixture client behavior, live-client URL/header construction with a
+  stubbed fetch (asserts the key is in the header and NOT in the URL),
+  missing-key and HTTP-error handling, store round-trip + history,
+  drain windows + baseline selection + one-sidedness sign (+17.25 pts on
+  the designed fixture drain), constant-product sell math against
+  hand-computed values, alert rule precedence + cooldown + deepening
+  re-alert, and an end-to-end two-cycle pipeline run that raises exactly
+  one critical alert with an exit consequence.
+- `node scripts/run-snapshot.mjs --dry-run`: two fixture cycles 61
+  minutes apart produce the designed result — universe of 2 pools
+  (young pool excluded), CRITICAL alert on DRAIN / SOL (reserves −31.0%
+  in 1h, one-sidedness +17.2 pts, $1,000 sell returns $985.71 vs $990.10
+  at the baseline). Output inspected in `data/scratch/dry-run/`.
+- Live mode without a key exits 2 with a clear setup message and makes
+  no request.
+- **Name collision check (PREP Day-1 item):** web search found no
+  product named "DrainWatch". Generic liquidity-drain detector *guides*
+  exist on other data sources (DexPaprika streaming blog post, Bitquery
+  Kafka PoC) — different name, different data source, different model
+  (per-block streams vs CoinGecko snapshot history). "DrainWatch" kept.
+
+### NOT done / waiting on the Analyst key
+
+**No live CoinGecko call has been made and no live data exists in this
+repo.** Everything above is verified against fixtures and stubs only.
+
+Once the key arrives (emailed after the access-form claim, form deadline
+12 Dec 23:59 UTC):
+
+1. Put the key in the environment (or `.env` from `.env.example`) on the
+   machine that will run the cron. Never commit it.
+2. Run ONE live cycle by hand: `node scripts/run-snapshot.mjs --once`.
+3. Verify the stored round against the raw CoinGecko responses for 3
+   known pools (reserves, prices) — the PREP Day-1 verification step.
+4. Confirm the open API-shape questions below; adjust the client if the
+   real responses differ.
+5. Install the cron (`*/10 * * * *` via `scripts/snapshot-cron.sh`) so
+   snapshot history starts accumulating.
+6. Create/push the public GitHub repo (local git repo is initialized;
+   remote creation needs the GitHub account holder — see below).
+
+### API shapes to confirm on the first live call
+
+These were built from CoinGecko's published docs/guides (megafilter
+learn article + API reference summaries), not from a live response:
+
+1. **Megafilter page size and pagination semantics** — the code pages
+   until an empty page, the pool cap, or 25 pages. Confirm how many
+   pools a page actually returns and whether `links`/`meta` pagination
+   fields exist that should drive the loop instead.
+2. **Megafilter response envelope** — assumed identical JSON:API shape
+   to other onchain endpoints (`data` + `included` with
+   `include=base_token,quote_token,dex`). Confirm `included` is returned
+   for megafilter with those include values.
+3. **Exact megafilter filter parameter names** — used
+   `reserve_in_usd_min`, `h24_volume_usd_min`, `pool_created_hour_min`,
+   `sort=h24_volume_usd_desc`. These match the documented parameter list;
+   confirm the live endpoint accepts them as spelled (one third-party
+   summary used `min_reserve_in_usd`-style names — if the live call
+   400s or ignores filters, the client-side re-checks still protect the
+   universe, and the parameter names are the first thing to fix).
+4. **Multi-pools batch limit** — assumed 30 addresses per call
+   (documented for the multi endpoints). Confirm with ~150 addresses
+   chunked at 30; if Analyst allows 100, batching can be relaxed.
+5. **Analyst key host/header** — assumed the hackathon key is a Pro-style
+   key: `https://pro-api.coingecko.com/api/v3` + `x-cg-pro-api-key`.
+   If the emailed key turns out to be demo-style, set
+   `COINGECKO_API_PLAN=demo` — but note megafilter is Analyst+, so a
+   demo-style key would mean the claim produced the wrong key type.
+6. **OHLCV row shape** — assumed `data.attributes.ohlcv_list` rows of
+   `[timestampSec, open, high, low, close, volumeUsd]`. Only used by
+   Day-2 pool pages; confirm then.
+
+### Repo state
+
+Local git repository initialized with an initial commit of the Day-1
+pipeline. The public GitHub repo (creation + push) is still outstanding:
+it needs the account holder's GitHub session, and PREP Step 0 pairs it
+with the API-key claim.

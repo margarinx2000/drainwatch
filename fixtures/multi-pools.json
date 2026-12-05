@@ -1,0 +1,246 @@
+{
+  "data": [
+    {
+      "attributes": {
+        "address": "pooLDra1n1111111111111111111111111111111111",
+        "base_token_price_native_currency": "0.013333",
+        "base_token_price_usd": "2.0",
+        "fdv_usd": "2000000",
+        "market_cap_usd": "1800000",
+        "name": "DRAIN / SOL",
+        "pool_created_at": "2026-11-20T08:30:00Z",
+        "price_change_percentage": {
+          "h1": "1.2",
+          "h24": "3.0",
+          "h6": "-1.5",
+          "m15": "-0.2",
+          "m30": "0.4",
+          "m5": "0.1"
+        },
+        "quote_token_price_native_currency": "1.0",
+        "quote_token_price_usd": "150.0",
+        "reserve_in_usd": "200000",
+        "transactions": {
+          "h1": {
+            "buyers": 33,
+            "buys": 52,
+            "sellers": 29,
+            "sells": 44
+          },
+          "h24": {
+            "buyers": 520,
+            "buys": 1200,
+            "sellers": 470,
+            "sells": 1050
+          },
+          "h6": {
+            "buyers": 150,
+            "buys": 310,
+            "sellers": 140,
+            "sells": 280
+          },
+          "m15": {
+            "buyers": 9,
+            "buys": 11,
+            "sellers": 8,
+            "sells": 9
+          },
+          "m30": {
+            "buyers": 18,
+            "buys": 25,
+            "sellers": 15,
+            "sells": 20
+          },
+          "m5": {
+            "buyers": 4,
+            "buys": 4,
+            "sellers": 3,
+            "sells": 3
+          }
+        },
+        "volume_usd": {
+          "h1": "4600",
+          "h24": "40000",
+          "h6": "19800",
+          "m15": "980",
+          "m30": "2100",
+          "m5": "320"
+        }
+      },
+      "id": "solana_pooLDra1n1111111111111111111111111111111111",
+      "relationships": {
+        "base_token": {
+          "data": {
+            "id": "solana_tokDra1n11111111111111111111111111111111111",
+            "type": "token"
+          }
+        },
+        "dex": {
+          "data": {
+            "id": "raydium",
+            "type": "dex"
+          }
+        },
+        "network": {
+          "data": {
+            "id": "solana",
+            "type": "network"
+          }
+        },
+        "quote_token": {
+          "data": {
+            "id": "solana_So11111111111111111111111111111111111111112",
+            "type": "token"
+          }
+        }
+      },
+      "type": "pool"
+    },
+    {
+      "attributes": {
+        "address": "pooLCa1m11111111111111111111111111111111111",
+        "base_token_price_native_currency": "0.003333",
+        "base_token_price_usd": "0.5",
+        "fdv_usd": "750000",
+        "market_cap_usd": null,
+        "name": "CALM / SOL",
+        "pool_created_at": "2026-11-25T14:00:00Z",
+        "price_change_percentage": {
+          "h1": "0.2",
+          "h24": "-0.4",
+          "h6": "0.3",
+          "m15": "0.1",
+          "m30": "-0.1",
+          "m5": "0.0"
+        },
+        "quote_token_price_native_currency": "1.0",
+        "quote_token_price_usd": "150.0",
+        "reserve_in_usd": "120000",
+        "transactions": {
+          "h1": {
+            "buyers": 19,
+            "buys": 27,
+            "sellers": 18,
+            "sells": 25
+          },
+          "h24": {
+            "buyers": 300,
+            "buys": 640,
+            "sellers": 290,
+            "sells": 600
+          },
+          "h6": {
+            "buyers": 90,
+            "buys": 160,
+            "sellers": 85,
+            "sells": 150
+          },
+          "m15": {
+            "buyers": 5,
+            "buys": 6,
+            "sellers": 5,
+            "sells": 5
+          },
+          "m30": {
+            "buyers": 10,
+            "buys": 13,
+            "sellers": 9,
+            "sells": 12
+          },
+          "m5": {
+            "buyers": 2,
+            "buys": 2,
+            "sellers": 2,
+            "sells": 2
+          }
+        },
+        "volume_usd": {
+          "h1": "2100",
+          "h24": "25000",
+          "h6": "11500",
+          "m15": "470",
+          "m30": "990",
+          "m5": "150"
+        }
+      },
+      "id": "solana_pooLCa1m11111111111111111111111111111111111",
+      "relationships": {
+        "base_token": {
+          "data": {
+            "id": "solana_tokCa1m111111111111111111111111111111111111",
+            "type": "token"
+          }
+        },
+        "dex": {
+          "data": {
+            "id": "orca",
+            "type": "dex"
+          }
+        },
+        "network": {
+          "data": {
+            "id": "solana",
+            "type": "network"
+          }
+        },
+        "quote_token": {
+          "data": {
+            "id": "solana_So11111111111111111111111111111111111111112",
+            "type": "token"
+          }
+        }
+      },
+      "type": "pool"
+    }
+  ],
+  "included": [
+    {
+      "attributes": {
+        "address": "tokDra1n11111111111111111111111111111111111",
+        "coingecko_coin_id": null,
+        "decimals": 9,
+        "image_url": null,
+        "name": "Drain Token",
+        "symbol": "DRAIN"
+      },
+      "id": "solana_tokDra1n11111111111111111111111111111111111",
+      "type": "token"
+    },
+    {
+      "attributes": {
+        "address": "tokCa1m111111111111111111111111111111111111",
+        "coingecko_coin_id": null,
+        "decimals": 9,
+        "image_url": null,
+        "name": "Calm Token",
+        "symbol": "CALM"
+      },
+      "id": "solana_tokCa1m111111111111111111111111111111111111",
+      "type": "token"
+    },
+    {
+      "attributes": {
+        "address": "tokNew1111111111111111111111111111111111111",
+        "coingecko_coin_id": null,
+        "decimals": 9,
+        "image_url": null,
+        "name": "Young Token",
+        "symbol": "YOUNG"
+      },
+      "id": "solana_tokNew1111111111111111111111111111111111111",
+      "type": "token"
+    },
+    {
+      "attributes": {
+        "address": "So11111111111111111111111111111111111111112",
+        "coingecko_coin_id": "solana",
+        "decimals": 9,
+        "image_url": null,
+        "name": "Wrapped SOL",
+        "symbol": "SOL"
+      },
+      "id": "solana_So11111111111111111111111111111111111111112",
+      "type": "token"
+    }
+  ]
+}
