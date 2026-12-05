@@ -250,3 +250,57 @@ renders the live round unchanged — 150 pools watched, 150 rows, every
 pool "NO HISTORY" (correct: a single round has no baselines yet), no
 demo banner, no load errors. Drain windows will populate as rounds
 accumulate.
+
+## Live bring-up — 2026-12-05
+
+The CoinGecko Analyst key arrived by email (Brian, CoinGecko, "Your
+Coingecko API key for the Long Tail hackathon", 2026-12-05 00:56 UTC).
+
+- **Key stored:** yes — in ~/workspace/long-tail/.env (mode 600, built
+  from .env.example), COINGECKO_API_PLAN=pro. The key is a Pro-style
+  Analyst key exactly as the email specifies: base
+  https://pro-api.coingecko.com/api/v3, header x-cg-pro-api-key,
+  Analyst access until 31 Dec 2026. (Key value never printed anywhere.)
+- **First live cycle:** `node scripts/run-snapshot.mjs --once`
+  - Universe: 150 pools selected from 8 megafilter pages (cap hit).
+  - Round `2026-12-05T00-59-01-173Z` stored: 150 pools, 5 API calls,
+    0 alerts (expected — no prior round to diff drains against).
+- **Endpoint fix (open question proven different by the live API):**
+  the multi-pools endpoint is NOT `/onchain/networks/{network}/multi/pools`
+  with a query param (live 404). The working shape is GeckoTerminal-style:
+  `/onchain/networks/{network}/pools/multi/{comma-separated addresses}`
+  with `include` as the only query param. src/coingecko.js updated;
+  fixture tests still pass (fail 0). Committed.
+- **Verification (3 pools, stored vs raw single-pool responses):**
+  reserve_in_usd matched exactly on all three —
+  Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE (SOL/USDC) 13,558,171.4815;
+  9ToMYnmEeYKc1AWYAFo8yjPKM1bt3vPhgw1U6qh9RxBd 401,059.5582;
+  27x6aSxcAm6SoazoxmmTtFg6fWMQuNmdKJmHagq1DUZy 212,642.2883.
+- **Schedule installed:** this VM has no crontab binary, so the
+  every-10-minutes schedule from scripts/snapshot-cron.sh runs as a
+  systemd timer instead: drainwatch-snapshot.timer (OnCalendar=*:0/10,
+  Persistent=true) activating drainwatch-snapshot.service, which execs
+  scripts/snapshot-cron.sh unchanged. Two environment gotchas, both
+  fixed via EnvironmentFile=/etc/drainwatch/env (mode 600): the VM's
+  egress proxy variables (https_proxy etc. + NODE_USE_ENV_PROXY=1) and
+  NODE_EXTRA_CA_CERTS for the proxy's TLS CA — without the CA var,
+  node fetch fails with SELF_SIGNED_CERT_IN_CHAIN (this is why the
+  first two timer fires failed; the rounds they missed are covered by
+  the manual runs). Verified end to end: `systemctl start
+  drainwatch-snapshot.service` exits 0 and stores a round. Note: the
+  proxy credential and CA path live under /run/hatch and may rotate on
+  a VM rebuild; if snapshot rounds stop, refresh /etc/drainwatch/env
+  from a live shell's environment first.
+- **Open questions answered by the live calls:**
+  1. Megafilter pagination: pages return pools until the 150 cap;
+     8 pages were consumed for 150 pools (~20/page); paging-until-empty
+     loop works as built.
+  2. Megafilter envelope: confirmed JSON:API `data` + `included` with
+     include=base_token,quote_token,dex.
+  3. Filter parameter names as built (reserve_in_usd_min,
+     h24_volume_usd_min, pool_created_hour_min, sort=h24_volume_usd_desc)
+     are accepted — the filtered universe came back as designed.
+  4. Multi-pools batch: 30 addresses per call confirmed working
+     (150 pools = 5 calls); only the path shape differed (above).
+  5. Analyst key style: confirmed Pro-style, per the email.
+  6. OHLCV row shape: still unconfirmed (Day-2 pool pages only).
