@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>DrainWatch — Drain Board</title>
+<link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <div class="brand">
+      <h1>DRAIN<span class="watch">WATCH</span></h1>
+      <span class="tagline">Solana long-tail pool reserves, watched around the clock. Liquidity drains caught as they happen.</span>
+      <span class="attribution">Data by <a href="https://www.coingecko.com/en/api" rel="noopener">CoinGecko API</a></span>
+    </div>
+    <nav class="main">
+      <a href="index.html" class="active">Drain Board</a>
+      <a href="alerts.html" id="nav-alerts">Alert Ledger</a>
+      <a href="methodology.html">Methodology</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <div id="banner"></div>
+  <section class="summary" id="summary" aria-label="Summary"></section>
+  <div id="content"><p class="empty">Loading snapshot data...</p></div>
+  <footer class="site">
+    <p>Every number on this page is computed from CoinGecko API responses stored
+    in this project's snapshot history and can be recomputed from them.
+    Data by <a href="https://www.coingecko.com/en/api" rel="noopener">CoinGecko API</a>.</p>
+  </footer>
+</main>
+
+<script type="module" src="assets/board.js"></script>
+</body>
+</html>

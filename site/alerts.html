@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>DrainWatch — Alert Ledger</title>
+<link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <div class="brand">
+      <h1>DRAIN<span class="watch">WATCH</span></h1>
+      <span class="tagline">Every drain alert DrainWatch has raised, with the exit consequence it carried.</span>
+      <span class="attribution">Data by <a href="https://www.coingecko.com/en/api" rel="noopener">CoinGecko API</a></span>
+    </div>
+    <nav class="main">
+      <a href="index.html" id="nav-board">Drain Board</a>
+      <a href="alerts.html" class="active">Alert Ledger</a>
+      <a href="methodology.html">Methodology</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <div id="banner"></div>
+  <div id="content"><p class="empty">Loading alert ledger...</p></div>
+  <footer class="site">
+    <p>Alerts fire when a pool's reserves fall at least 25% in 1h (critical),
+    15% in 30m (warning) or 40% in 6h (critical), with a per-pool cooldown so one
+    drain does not spam the ledger. Exit figures use constant-product math,
+    pre-fee. Data by <a href="https://www.coingecko.com/en/api" rel="noopener">CoinGecko API</a>.</p>
+  </footer>
+</main>
+
+<script type="module" src="assets/alerts-page.js"></script>
+</body>
+</html>

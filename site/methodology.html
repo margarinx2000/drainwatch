@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>DrainWatch — Methodology</title>
+<link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <div class="brand">
+      <h1>DRAIN<span class="watch">WATCH</span></h1>
+      <span class="tagline">How every DrainWatch number is computed, so anyone can check it.</span>
+      <span class="attribution">Data by <a href="https://www.coingecko.com/en/api" rel="noopener">CoinGecko API</a></span>
+    </div>
+    <nav class="main">
+      <a href="index.html">Drain Board</a>
+      <a href="alerts.html">Alert Ledger</a>
+      <a href="methodology.html" class="active">Methodology</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="panel">
+    <h3>Snapshots</h3>
+    <p>Every ~10 minutes the DrainWatch pipeline stores one snapshot round: for
+    every pool in the watch universe, the pool's reserves (USD), base/quote token
+    prices (USD), volumes and transaction counts, exactly as returned by
+    CoinGecko's onchain multi-pools endpoint (values normalized from strings to
+    numbers). The public site reads only these stored snapshots, never the API,
+    and no API key ever reaches the browser.</p>
+    <p>The watch universe is selected with CoinGecko's onchain megafilter:
+    network <code>solana</code>, minimum reserve and 24h-volume floors, and pools
+    at least 24 hours old (newborn pools are excluded by design; their reserves
+    are too erratic to drain-watch meaningfully). Data by CoinGecko API.</p>
+  </section>
+
+  <section class="panel">
+    <h3>Drain velocity</h3>
+    <p>For a window W (30m / 1h / 6h) and the latest snapshot S:</p>
+    <p><code>drainPct(W) = (reserves(S) - reserves(baseline)) / reserves(baseline) * 100</code></p>
+    <p>where <code>baseline</code> is the latest snapshot at or before
+    (now &minus; W). If the history does not reach back across the full window,
+    the metric is reported as unavailable rather than extrapolated. Drain
+    velocity per hour is <code>drainPct / elapsedHours</code> using the actual
+    elapsed time between the two snapshots.</p>
+  </section>
+
+  <section class="panel">
+    <h3>Side reserves and one-sidedness</h3>
+    <p>CoinGecko's pool payload reports total reserves in USD and each token's
+    USD price, not per-token reserve amounts. DrainWatch derives per-side
+    amounts under the constant-product balance assumption &mdash; in a balanced
+    constant-product pool each side holds half the pool's USD value:</p>
+    <p><code>baseAmount = (reserveUsd / 2) / basePriceUsd</code><br />
+    <code>quoteAmount = (reserveUsd / 2) / quotePriceUsd</code></p>
+    <p>One-sidedness over a window is then:</p>
+    <p><code>oneSidednessPct = baseChangePct - quoteChangePct</code></p>
+    <ul>
+      <li>Strongly <strong>positive</strong>: the token side piled up while the
+      quote side (SOL / stablecoin &mdash; the money) left. This is the classic
+      sell-off / rug signature.</li>
+      <li>Near <strong>zero</strong> with a large negative drain: both sides
+      left together, typical of a liquidity provider removing their position.</li>
+      <li><strong>Negative</strong>: the quote side grew relative to the token
+      side (buying pressure / liquidity being added on the quote side).</li>
+    </ul>
+    <p>Limitations, stated plainly: for concentrated-liquidity pools (Orca /
+    Meteora CLMM), CoinGecko reports pool-level aggregate reserves, and real
+    positions are not balanced 50/50 by value across the whole pool. The derived
+    side amounts are therefore approximations; drain <em>percentages</em>
+    remain comparable across our own snapshots of the same pool, which is what
+    the alerts use.</p>
+  </section>
+
+  <section class="panel">
+    <h3>Alerts</h3>
+    <p>A pool alerts when any rule crosses (defaults, configurable):</p>
+    <table>
+      <thead><tr><th>Window</th><th>Reserve change</th><th>Severity</th></tr></thead>
+      <tbody>
+        <tr><td>1h</td><td>&le; &minus;25%</td><td>critical</td></tr>
+        <tr><td>30m</td><td>&le; &minus;15%</td><td>warning</td></tr>
+        <tr><td>6h</td><td>&le; &minus;40%</td><td>critical</td></tr>
+      </tbody>
+    </table>
+    <p>One alert per pool per drain episode: after an alert, the pool is in a
+    6-hour cooldown and re-alerts only if the drain deepens by a further 10
+    percentage points past the drain recorded on its last alert.</p>
+  </section>
+
+  <section class="panel">
+    <h3>Exit consequence</h3>
+    <p>Each alert states what a sell of $100 / $1,000 of the pool's base token
+    would have returned at the alert moment versus at the window baseline,
+    using constant-product math on the derived reserves:</p>
+    <p><code>quoteOut = quoteReserve * dx / (baseReserve + dx),&nbsp; dx = sellUsd / basePriceUsd</code><br />
+    <code>usdOut = quoteOut * quotePriceUsd</code><br />
+    <code>shortfallPct = (sellUsd - usdOut) / sellUsd * 100</code></p>
+    <p>DEX fees are excluded (CoinGecko's pool payload does not carry a per-pool
+    fee tier in the fields we store), so published exit figures are the pre-fee
+    constant-product values &mdash; an upper bound on what a seller would
+    receive, and identical in method for the "then" and "now" figures being
+    compared.</p>
+  </section>
+
+  <footer class="site">
+    <p>Every number DrainWatch publishes is computed from CoinGecko API
+    responses stored in this project's snapshot history, and can be recomputed
+    from them. Data by <a href="https://www.coingecko.com/en/api" rel="noopener">CoinGecko API</a>.</p>
+  </footer>
+</main>
+</body>
+</html>

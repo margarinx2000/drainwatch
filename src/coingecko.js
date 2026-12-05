@@ -132,7 +132,9 @@ export class CoinGeckoClient {
   }
 
   /**
-   * GET /onchain/networks/{network}/multi/pools — batched pool snapshots.
+   * GET /onchain/networks/{network}/pools/multi/{addresses} — batched pool
+   * snapshots, addresses comma-separated in the path (GeckoTerminal-style).
+   * Confirmed live 2026-12-05: the query-style /multi/pools path 404s.
    * `addresses` must already be chunked to <= 30 by the caller.
    */
   async multiPools(network, addresses) {
@@ -144,8 +146,7 @@ export class CoinGeckoClient {
         data: (payload.data || []).filter((p) => wanted.has(p?.attributes?.address)),
       };
     }
-    return this.#getLive(`/onchain/networks/${network}/multi/pools`, {
-      addresses: addresses.join(','),
+    return this.#getLive(`/onchain/networks/${network}/pools/multi/${addresses.join(',')}`, {
       include: 'base_token,quote_token,dex',
     });
   }
