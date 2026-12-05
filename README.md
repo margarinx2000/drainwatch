@@ -14,12 +14,27 @@ would have returned at the alert moment versus an hour earlier.
 
 Data by CoinGecko API.
 
-<!-- screenshots: TODO Day 3 — 2-4 screenshots/GIFs of the Drain Board, an
-     alert, and a pool page go here. -->
+## Screenshots
+
+All screenshots are of the live site running on live CoinGecko data
+(snapshot round of 2026-12-05 02:10 UTC, the round that raised
+DrainWatch's first real alerts).
+
+![Drain Board](docs/screenshots/drain-board.png)
+*The Drain Board: 150 watched Solana pools ranked by drain velocity, the two CRITICAL alerts on top.*
+
+![Alert Ledger](docs/screenshots/alert-ledger.png)
+*The Alert Ledger: every alert with its rule, drain, one-sidedness, and the $100 / $1,000 exit consequence it carried.*
+
+![Pool page: USDC / JitoSOL](docs/screenshots/pool-usdc-jitosol.png)
+*Pool page for USDC / JitoSOL (Orca): reserve history from our own snapshots, per-side amounts, drain metrics, and its CRITICAL alert (reserves −67.0% in 1h).*
+
+![Methodology page](docs/screenshots/methodology.png)
+*The Methodology page: the formulas behind every number on the board, published so anyone can check them.*
 
 ## Live app
 
-<!-- TODO Day 3: GitHub Pages URL goes here once the repo is published. -->
+**Live site: https://margarinx2000.github.io/drainwatch/site/**
 
 The public site lives in [`site/`](site/) and is published with GitHub Pages.
 It reads only the published snapshot JSON under `data/` — the browser never

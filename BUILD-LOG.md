@@ -304,3 +304,5 @@ Coingecko API key for the Long Tail hackathon", 2026-12-05 00:56 UTC).
      (150 pools = 5 calls); only the path shape differed (above).
   5. Analyst key style: confirmed Pro-style, per the email.
   6. OHLCV row shape: still unconfirmed (Day-2 pool pages only).
+
+- **VM-replacement recovery (5 Dec 09:10 WIB):** the VM was replaced and the systemd units + /etc/drainwatch/env were lost; rounds stopped at 08:01 WIB. Recreated the EnvironmentFile from the live shell env (proxy vars + NODE_EXTRA_CA_CERTS, mode 600), the service and timer units, daemon-reload, enable --now. First catch-up round (02:10:50Z) stored 150 pools and raised the FIRST REAL ALERTS: 4 total, incl. CRITICAL USDC/JitoSOL reserves -67.0% over 1h and WARNING NVDAx/SOL -20.5% over 30m. Timer active again.
