@@ -21,6 +21,20 @@ export const ALERT_RULES = [
   { window: '6h', thresholdPct: -40, severity: 'critical' },
 ];
 
+// Data-quality guard. A handful of upstream pool records report reserve
+// figures larger than the whole Solana DEX market (virtual CLMM reserves
+// and outright bad records, e.g. a $550B pool on 11 Dec 2026). Showing
+// that number as fact would destroy trust in every other number on the
+// board, so implausible reserves are flagged as reported-but-untrusted
+// and never feed the Drain Clock. The raw value stays in the published
+// JSON; nothing is hidden, it is labelled.
+export const RESERVE_PLAUSIBLE_MAX_USD = 5_000_000_000;
+export function reserveSanity(pool) {
+  const r = pool?.reserveUsd;
+  if (r === null || r === undefined || Number.isNaN(r) || r <= 0) return 'missing';
+  return r > RESERVE_PLAUSIBLE_MAX_USD ? 'implausible' : 'ok';
+}
+
 // ---------------------------------------------------------------- metrics
 
 function pctChange(from, to) {
@@ -169,7 +183,8 @@ export function buildBoardModel({ rounds, alerts }) {
     );
     return {
       pool,
-      clock: drainClock(pool, metrics, 1000),
+      sanity: reserveSanity(pool),
+      clock: reserveSanity(pool) === 'ok' ? drainClock(pool, metrics, 1000) : null,
       metrics,
       worstDrainPct,
       alerts: poolAlerts,
@@ -262,7 +277,9 @@ export function boardRowHtml(row, search = '') {
     <td><a class="pool-link" href="${link}">${esc(p.name)}</a>
       <div class="sub">${esc(shortAddr(p.address))}</div></td>
     <td>${esc(p.dex)}</td>
-    <td class="num">${fmtUsd(p.reserveUsd)}</td>
+    <td class="num">${row.sanity === 'implausible'
+      ? `<span title="Upstream reports ${fmtUsd(p.reserveUsd)}; larger than the Solana DEX market, treated as bad data and excluded from the Drain Clock">untrusted figure</span>`
+      : fmtUsd(p.reserveUsd)}</td>
     ${cell(w['30m'])}
     ${cell(w['1h'])}
     ${cell(w['6h'])}

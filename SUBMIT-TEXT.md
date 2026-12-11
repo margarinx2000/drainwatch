@@ -3,10 +3,11 @@
 Target submit 15 Dec 2026 siang WIB. Tenggat 16 Dec 2026 06.59 WIB.
 Track: Trading and Financial Markets. Satu track saja.
 
-Sebelum submit, satu hal belum beres: video demo 1 menit 58 detik sudah
-jadi di file video/drainwatch-demo.mp4, tapi belum diunggah publik.
-Link video di bawah jangan diisi sebelum video benar-benar publik dan
-bisa dibuka tanpa login.
+Sebelum submit, satu hal belum beres: video demo versi terbaru 2 menit
+25 detik di video/drainwatch-demo-v3.mp4 sudah jadi, tapi belum diunggah publik. Link video di bawah
+jangan diisi sebelum video benar-benar publik dan bisa dibuka tanpa
+login. Angka ronde dan alert di deskripsi samakan lagi pada hari submit,
+karena data naik tiap 10 menit.
 
 Langkah dari HP:
 1. Buka superteam.fun, masuk akunmu, buka hackathon Long Tail.
@@ -25,7 +26,7 @@ One line:
 Liquidity leaves first. DrainWatch catches it.
 
 Description:
-DrainWatch watches 150 Solana DEX pools every 10 minutes and alerts holders and LPs when reserves drain fast, with the exit value they would have lost. When a pool's reserves leave fast, the price chart is the last place it shows, so we snapshot the reserves themselves using the CoinGecko onchain API, measure drain velocity over 30m, 1h and 6h, and check whether the money side is leaving faster than the token side. Every alert shows what a holder position worth $1,000 at the baseline was worth at the alert, plus the slippage cost of exiting. Live since 5 Dec 2026 with 180 published snapshot rounds and 120 alerts in the ledger, including VIDA/SOL reserves down 82.5% in one hour, caught live. A drain is not a verdict, liquidity can leave for honest reasons, and the exit shrinks either way. That shrinking exit is what we measure, and the Drain Clock turns it into a countdown: enter your position size on any pool page and it shows how long you have, at the current drain rate, before exiting costs over 5% in slippage. Data by CoinGecko API.
+DrainWatch watches 150 Solana DEX pools every 10 minutes and alerts holders and LPs when reserves drain fast, with the exit value they would have lost. When a pool's reserves leave fast, the price chart is the last place it shows, so we snapshot the reserves themselves using the CoinGecko onchain API, measure drain velocity over 30m, 1h and 6h, and check whether the money side is leaving faster than the token side. Every alert shows what a holder position worth $1,000 at the baseline was worth at the alert, plus the slippage cost of exiting. Live since 5 Dec 2026 with 233 published snapshot rounds and 135 alerts in the ledger as of 11 Dec, including AU79/SOL reserves down 99.5% in 30 minutes and VIDA/SOL down 82.5% in one hour, caught live. Every figure recomputes from the published JSON with one command, node scripts/verify-proof.mjs. A drain is not a verdict, liquidity can leave for honest reasons, and the exit shrinks either way. That shrinking exit is what we measure, and the Drain Clock turns it into a countdown: enter your position size on any pool page and it shows how long you have, at the current drain rate, before exiting costs over 5% in slippage. Data by CoinGecko API.
 
 Live app:
 https://margarinx2000.github.io/drainwatch/site/

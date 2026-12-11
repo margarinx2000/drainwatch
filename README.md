@@ -22,18 +22,20 @@ Data by CoinGecko API.
 
 ## Proof it runs (checked 11 Dec 2026)
 
-- Live since 5 Dec 2026, **180 snapshot rounds** stored and published in
-  `data/`, 150 pools per round, median interval 10 minutes. Gaps happen
-  when the host restarts; the board shows the last round time instead of
-  hiding them.
-- **120 alerts** in the ledger. 40 of them fired while snapshots were
-  flowing normally; the rest span a host gap and are labelled by their
-  timestamps in the ledger, not presented as clean catches.
-- Clean catches include VIDA / SOL reserves **-82.5% in 1h**
-  ($2,351,164 to $411,650, 5 Dec), USDC / JitoSOL **-67.0% in 1h**, and
-  SKHY / USDC **-96.1% in 1h**. Every figure is reproducible from the
-  published snapshot JSON.
-- `npm test`: 31/31 pass, offline, no key needed.
+- Live since 5 Dec 2026, **233 snapshot rounds** stored and published in
+  `data/` as of 11 Dec 2026 12:00 UTC, 150 pools per round, median
+  interval 10 minutes. Gaps happen when the host restarts; the board
+  shows the last round time instead of hiding them.
+- **135 alerts** in the ledger, 76 critical. 29 are clean catches with
+  no snapshot gap inside their baseline window; the rest span a host
+  gap and are labelled by their timestamps, not presented as clean.
+- Clean catches include AU79 / SOL reserves **-99.5% in 30m**
+  ($265,648 to $1,259, 11 Dec), VIDA / SOL **-82.5% in 1h**
+  ($2,351,164 to $411,650, 5 Dec), and USDC / JitoSOL **-67.0% in 1h**.
+- Check every number yourself, no key, no network:
+  `node scripts/verify-proof.mjs` recomputes rounds, alerts, clean
+  catches and gaps from the published JSON alone.
+- `npm test`: 36/36 pass, offline, no key needed.
 
 ## Judging criteria, how DrainWatch maps
 
@@ -63,6 +65,10 @@ Data by CoinGecko API.
 - Snapshot gaps exist (host restarts). Alerts spanning a gap stay in the
   ledger with their real timestamps; proof numbers above separate them.
 - A drain alert means reserves left fast. It does not prove a rug.
+- A few upstream records report reserve figures larger than the whole
+  Solana DEX market (virtual CLMM reserves, bad records). Reserves
+  above $5B are labelled "untrusted figure" on the board and excluded
+  from the Drain Clock; the raw value stays in the published JSON.
 
 ## The Drain Clock
 
@@ -80,10 +86,10 @@ where a $1,000 exit costs over 5%.
 ## Screenshots
 
 All screenshots are of the live site running on live CoinGecko data,
-recaptured 11 Dec 2026 on the 180-round published history.
+recaptured 11 Dec 2026; live numbers have since grown past the screenshots.
 
 ![Drain Board](docs/screenshots/drain-board.png)
-*The Drain Board: 150 watched Solana pools ranked by drain velocity, with pool search. 180 snapshot rounds, 120 alerts in the ledger.*
+*The Drain Board: 150 watched Solana pools ranked by drain velocity, with pool search and a Drain Clock per pool.*
 
 ![Alert Ledger](docs/screenshots/alert-ledger.png)
 *The Alert Ledger: every alert with its rule, drain, one-sidedness in plain words, held-position value, and exit slippage.*

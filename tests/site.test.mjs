@@ -137,3 +137,17 @@ test('formatting and link helpers', () => {
   );
   assert.equal(pageLink('alerts.html', ''), 'alerts.html');
 });
+
+test('implausible reserve figures are flagged and get no Drain Clock', async () => {
+  const { reserveSanity, buildBoardModel: build } = await import('../site/assets/lib.js');
+  assert.equal(reserveSanity({ reserveUsd: 550_000_000_000 }), 'implausible');
+  assert.equal(reserveSanity({ reserveUsd: 1_000_000 }), 'ok');
+  assert.equal(reserveSanity({ reserveUsd: null }), 'missing');
+  const pool = { address: 'X', name: 'FAKE / SOL', dex: 'meteora', reserveUsd: 550e9,
+    basePriceUsd: 1, quotePriceUsd: 1, baseReserveAmount: 1e11, quoteReserveAmount: 1e11,
+    volumeUsd: { h24: 1 } };
+  const model = build({ rounds: [{ fetchedAt: '2026-12-11T12:00:00Z', source: 'live', pools: [pool] }], alerts: [] });
+  assert.equal(model.rows[0].sanity, 'implausible');
+  assert.equal(model.rows[0].clock, null);
+  assert.ok(boardRowHtml(model.rows[0], '').includes('untrusted figure'));
+});

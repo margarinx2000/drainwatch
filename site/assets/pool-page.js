@@ -15,6 +15,7 @@ import {
   esc,
   drainClock,
   fmtClock,
+  reserveSanity,
 } from './lib.js';
 
 const search = window.location.search;
@@ -110,6 +111,11 @@ try {
     prediction, and it resets every snapshot round.</p>
     <p class="search-row"><label>Your position $ <input id="clock-pos" type="number" value="1000" min="10" step="10"></label></p>
     <div class="alert-stats" id="clock-out"></div>
+    <p class="search-row">
+      <button id="clock-copy" type="button">Copy this Drain Clock link</button>
+      <a id="clock-share" href="#" target="_blank" rel="noopener">Share your exit window on X</a>
+      <span class="sub" id="clock-copied"></span>
+    </p>
   </section>
 
   <section>
@@ -118,15 +124,38 @@ try {
   </section>`;
 const clockPos = document.getElementById('clock-pos');
 const clockOut = document.getElementById('clock-out');
+const clockShare = document.getElementById('clock-share');
+const clockCopy = document.getElementById('clock-copy');
+const clockCopied = document.getElementById('clock-copied');
 function renderClock() {
   const pos = Math.max(10, Number(clockPos.value) || 1000);
-  const clock = drainClock(pool, metrics, pos);
+  const clock = reserveSanity(pool) === 'ok' ? drainClock(pool, metrics, pos) : null;
   clockOut.innerHTML = clock ? '<div><span class="k">Exit window</span><span class="v">' + fmtClock(clock) + '</span></div>'
     + '<div><span class="k">Exit cost now</span><span class="v">' + clock.shortfallNowPct.toFixed(2) + '% slippage</span></div>'
     + '<div><span class="k">Drain rate used</span><span class="v">' + (clock.ratePerHourPct === null ? 'none, pool stable' : fmtPct(clock.ratePerHourPct) + ' per hour') + '</span></div>'
     : '<p class="empty">Not enough pool data for a clock.</p>';
+  const pageUrl = window.location.origin + window.location.pathname + '?pool=' + encodeURIComponent(pool.address);
+  const windowText = clock ? fmtClock(clock) : 'unknown';
+  const shareText = 'My $' + pos.toLocaleString('en-US') + ' exit window in ' + pool.name
+    + ' on Solana: ' + windowText + ' before exiting costs over 5% in slippage. '
+    + 'Check your own pool with DrainWatch Drain Clock.';
+  if (clockShare) {
+    clockShare.href = 'https://x.com/intent/post?text=' + encodeURIComponent(shareText)
+      + '&url=' + encodeURIComponent(pageUrl);
+  }
+  if (clockCopy) clockCopy.dataset.url = pageUrl;
 }
 if (clockPos) { clockPos.addEventListener('input', renderClock); renderClock(); }
+if (clockCopy) {
+  clockCopy.addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(clockCopy.dataset.url || window.location.href);
+      if (clockCopied) clockCopied.textContent = 'Copied.';
+    } catch {
+      if (clockCopied) clockCopied.textContent = clockCopy.dataset.url || window.location.href;
+    }
+  });
+}
 } catch (err) {
   content.innerHTML = `<p class="error">Could not load this pool: ${esc(err.message)}</p>`;
 }
