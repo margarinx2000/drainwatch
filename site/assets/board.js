@@ -49,11 +49,11 @@ try {
         <th>Pool</th><th>DEX</th><th class="num">Reserves</th>
         <th class="num">Drain 30m</th><th class="num">Drain 1h</th><th class="num">Drain 6h</th>
         <th class="num">One-sided 1h</th><th class="num">Price</th>
-        <th class="num hide-s">Vol 24h</th><th>Status</th>
+        <th class="num hide-s">Vol 24h</th><th class="num">Drain Clock $1k</th><th>Status</th>
       </tr></thead>
       <tbody>${rows}</tbody>
     </table>
-    <p class="note">Ranked by the worst drain across the available windows.
+    <p class="note">Drain Clock: at the pool's fastest recent drain rate, how long until exiting a $1,000 position costs over 5% in slippage. An extrapolation from our snapshots, not a prediction. Ranked by the worst drain across the available windows.
     Drain = change in total pool reserves between our own snapshots.
     One-sidedness &gt; 0 means the quote side (the money) is leaving faster than
     the token side. A window shows n/a until the snapshot history reaches back

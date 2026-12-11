@@ -22,7 +22,7 @@ Data by CoinGecko API.
 
 ## Proof it runs (checked 11 Dec 2026)
 
-- Live since 5 Dec 2026, **175 snapshot rounds** stored and published in
+- Live since 5 Dec 2026, **180 snapshot rounds** stored and published in
   `data/`, 150 pools per round, median interval 10 minutes. Gaps happen
   when the host restarts; the board shows the last round time instead of
   hiding them.
@@ -64,13 +64,26 @@ Data by CoinGecko API.
   ledger with their real timestamps; proof numbers above separate them.
 - A drain alert means reserves left fast. It does not prove a rug.
 
+## The Drain Clock
+
+Monitors tell you reserves fell. Holders need the opposite number: how
+long they still have. Every pool on the board carries a Drain Clock, and
+every pool page lets you enter your own position size. At the pool's
+fastest recent drain rate, the clock counts down to the moment exiting
+that position costs over 5% in slippage, both reserve sides scaled down
+together at the observed rate, price held constant, constant-product
+math. It is an extrapolation from our own CoinGecko snapshots, labelled
+as one, and it resets every snapshot round. On 11 Dec 2026, 120 of the
+150 watched pools carried a live clock and 2 were already past the point
+where a $1,000 exit costs over 5%.
+
 ## Screenshots
 
 All screenshots are of the live site running on live CoinGecko data,
-recaptured 11 Dec 2026 on the 175-round published history.
+recaptured 11 Dec 2026 on the 180-round published history.
 
 ![Drain Board](docs/screenshots/drain-board.png)
-*The Drain Board: 150 watched Solana pools ranked by drain velocity, with pool search. 175 snapshot rounds, 120 alerts in the ledger.*
+*The Drain Board: 150 watched Solana pools ranked by drain velocity, with pool search. 180 snapshot rounds, 120 alerts in the ledger.*
 
 ![Alert Ledger](docs/screenshots/alert-ledger.png)
 *The Alert Ledger: every alert with its rule, drain, one-sidedness in plain words, held-position value, and exit slippage.*

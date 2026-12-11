@@ -169,6 +169,7 @@ export function buildBoardModel({ rounds, alerts }) {
     );
     return {
       pool,
+      clock: drainClock(pool, metrics, 1000),
       metrics,
       worstDrainPct,
       alerts: poolAlerts,
@@ -268,6 +269,7 @@ export function boardRowHtml(row, search = '') {
     <td class="num">${w['1h'] ? fmtPct(w['1h'].oneSidednessPct) : 'n/a'}</td>
     <td class="num">${fmtUsd(p.basePriceUsd, { decimals: p.basePriceUsd < 1 ? 4 : 2 })}</td>
     <td class="num">${fmtUsd(p.volumeUsd?.h24)}</td>
+    <td class="num ${row.clock?.state === 'trapped' || row.clock?.state === 'closing' ? 'crit' : ''}">${fmtClock(row.clock)}</td>
     <td><span class="chip ${status.kind}">${status.label}</span></td>
   </tr>`;
 }
@@ -397,4 +399,66 @@ export function sideChartsSvg(history) {
     `<h4>Quote side (money amount)</h4>` +
     lineChartSvg(quote, { height: 150, label: 'quote side reserve amount', stroke: '#30a46c', format: fmtAmount })
   );
+}
+
+// ------------------------------------------------------------ drain clock
+// The Drain Clock: monitors tell you reserves fell. Holders need the
+// opposite number, how long they still have. From the pool's own recent
+// drain rate we extrapolate exponential reserve decay and compute the
+// minutes until exiting a given position stops being cheap: the moment
+// constant-product slippage on that sell crosses 5%. Both pool sides are
+// scaled down together at the observed rate, price held constant, so the
+// clock isolates liquidity loss from price moves. It is an extrapolation,
+// labelled as one everywhere it renders, never a prediction.
+
+export function simulateSellUsd(pool, sellUsd, reserveScale = 1) {
+  const X = pool?.baseReserveAmount * reserveScale;
+  const Y = pool?.quoteReserveAmount * reserveScale;
+  if (!X || !Y || !pool.basePriceUsd || !pool.quotePriceUsd || sellUsd <= 0) return null;
+  const dx = sellUsd / pool.basePriceUsd;
+  const dy = (Y * dx) / (X + dx);
+  const usdOut = dy * pool.quotePriceUsd;
+  return { usdOut, shortfallPct: ((sellUsd - usdOut) / sellUsd) * 100 };
+}
+
+export function drainClock(pool, metrics, positionUsd = 1000) {
+  const rates = ['30m', '1h', '6h']
+    .map((id) => metrics?.windows?.[id]?.drainPerHourPct)
+    .filter((r) => r !== null && r !== undefined && r < 0);
+  const now = simulateSellUsd(pool, positionUsd, 1);
+  if (!now) return null;
+  if (now.shortfallPct >= 5) {
+    return { state: 'trapped', minutesLeft: 0, ratePerHourPct: rates.length ? Math.min(...rates) : null, shortfallNowPct: now.shortfallPct, positionUsd };
+  }
+  if (!rates.length) {
+    return { state: 'stable', minutesLeft: null, ratePerHourPct: null, shortfallNowPct: now.shortfallPct, positionUsd };
+  }
+  const ratePerHourPct = Math.min(...rates); // fastest recent drain, conservative
+  const decayPerHour = Math.min(0.99, -ratePerHourPct / 100);
+  // Reserve scale at which slippage crosses 5%: binary search on scale.
+  let lo = 0.0001, hi = 1;
+  for (let i = 0; i < 50; i++) {
+    const mid = (lo + hi) / 2;
+    const s = simulateSellUsd(pool, positionUsd, mid);
+    if (s.shortfallPct >= 5) lo = mid; else hi = mid;
+  }
+  const trapScale = (lo + hi) / 2;
+  const hours = Math.log(trapScale) / Math.log(1 - decayPerHour);
+  return {
+    state: hours <= 1 ? 'closing' : 'open',
+    minutesLeft: Math.round(hours * 60),
+    ratePerHourPct,
+    shortfallNowPct: now.shortfallPct,
+    positionUsd,
+  };
+}
+
+export function fmtClock(clock) {
+  if (!clock) return 'n/a';
+  if (clock.state === 'trapped') return 'exit already costly';
+  if (clock.state === 'stable') return 'no drain clock';
+  const m = clock.minutesLeft;
+  if (m < 60) return `${m} min to exit`;
+  if (m < 60 * 48) return `${(m / 60).toFixed(1)} h to exit`;
+  return `${Math.round(m / 1440)} d to exit`;
 }

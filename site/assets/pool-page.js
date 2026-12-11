@@ -13,6 +13,8 @@ import {
   fmtAmount,
   fmtTime,
   esc,
+  drainClock,
+  fmtClock,
 } from './lib.js';
 
 const search = window.location.search;
@@ -98,10 +100,34 @@ try {
     </table>
   </section>
 
+  <section class="panel">
+    <h3>Drain Clock: your exit window</h3>
+    <p>Other monitors tell you reserves fell. This tells you how long you
+    still have. Enter your position size: at this pool's fastest recent
+    drain rate, the clock counts down to the moment exiting that position
+    costs over 5% in slippage, reserves scaled down together, price held
+    constant. An extrapolation from our CoinGecko snapshots, not a
+    prediction, and it resets every snapshot round.</p>
+    <p class="search-row"><label>Your position $ <input id="clock-pos" type="number" value="1000" min="10" step="10"></label></p>
+    <div class="alert-stats" id="clock-out"></div>
+  </section>
+
   <section>
     <h3>Alerts for this pool (${poolAlerts.length})</h3>
     ${poolAlerts.length ? poolAlerts.map((a) => alertCardHtml(a, search)).join('\n') : '<p class="empty">This pool has not raised an alert.</p>'}
   </section>`;
+const clockPos = document.getElementById('clock-pos');
+const clockOut = document.getElementById('clock-out');
+function renderClock() {
+  const pos = Math.max(10, Number(clockPos.value) || 1000);
+  const clock = drainClock(pool, metrics, pos);
+  clockOut.innerHTML = clock ? '<div><span class="k">Exit window</span><span class="v">' + fmtClock(clock) + '</span></div>'
+    + '<div><span class="k">Exit cost now</span><span class="v">' + clock.shortfallNowPct.toFixed(2) + '% slippage</span></div>'
+    + '<div><span class="k">Drain rate used</span><span class="v">' + (clock.ratePerHourPct === null ? 'none, pool stable' : fmtPct(clock.ratePerHourPct) + ' per hour') + '</span></div>'
+    : '<p class="empty">Not enough pool data for a clock.</p>';
+}
+if (clockPos) { clockPos.addEventListener('input', renderClock); renderClock(); }
 } catch (err) {
   content.innerHTML = `<p class="error">Could not load this pool: ${esc(err.message)}</p>`;
 }
+
