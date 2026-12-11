@@ -1,0 +1,1 @@
+Every ten minutes it snapshots every pool, using CoinGecko onchain data. For each pool it measures how fast reserves fall over thirty minutes, one hour, and six hours, and whether one side is leaving faster than the other. If a pool loses a quarter of its reserves in an hour, an alert fires.

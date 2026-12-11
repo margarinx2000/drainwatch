@@ -1,0 +1,1 @@
+On December 5, its first day live, the ledger caught four alerts. Two were critical. VIDA against SOL lost 82 and a half percent of its reserves in an hour, falling from 2.35 million dollars to 412 thousand. A USDC and JitoSOL pool on Orca lost 67 percent.

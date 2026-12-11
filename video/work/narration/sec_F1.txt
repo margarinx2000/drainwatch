@@ -1,0 +1,1 @@
+The method is published, not a black box. The formulas, the thresholds, and the limits of the math are all on the methodology page, and every number traces back to CoinGecko data.

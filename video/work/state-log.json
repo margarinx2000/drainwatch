@@ -1,0 +1,151 @@
+[
+  {
+    "boardReady": {
+      "stats": 6,
+      "rows": 150,
+      "banner": ""
+    }
+  },
+  {
+    "board": {
+      "summary": [
+        "Pools watched150",
+        "Snapshot rounds4",
+        "Alerts in ledger4",
+        "Pools in critical alert2",
+        "Board updated2026-12-05 02:10 UTC",
+        "Reserves on board$468,644,214,627"
+      ],
+      "topRows": [
+        "VIDA / SOL GhDZwo...x3Uc pumpswap $411,650 -82.5% -82.5% n/a +459.0% $0.0510 $4,401,774 CRITICAL",
+        "USDC / JitoSOL 5hWJUN...rwLg orca $61,184 -67.0% -67.0% n/a -0.0% $0.9955 $2,159,079 CRITICAL",
+        "NVDAx / SOL 7qqxVz...9J8P meteora $24,313 -20.5% -20.5% n/a -0.4% $134.65 $1,129,814 WARNING",
+        "ZEC / USDC GTHKH8...jiPm orca $2,490,198 -19.5% -19.5% n/a +4.9% $826.17 $22,797,138 WARNING"
+      ],
+      "banner": ""
+    }
+  },
+  {
+    "name": "f01-board-top",
+    "scrollY": 0
+  },
+  {
+    "name": "f02-board-table",
+    "scrollY": 216
+  },
+  {
+    "alerts": [
+      {
+        "head": "WARNING ZEC / USDC orca · 2026-12-05 02:10 UTC",
+        "stats": [
+          "reserves -15% in 30m",
+          "-19.5% (-17.0%/h)",
+          "+4.9%",
+          "$3,094,136 → $2,490,198"
+        ],
+        "exit": "SellReturned at baselineReturned at alert DifferenceShortfall thenShortfall now $100.00 $99.99 $99.99 -$0.00 (-0.00%) +0.01% +0.01% $1,000 $999.35 $999.20 -$0.16 (-0.02%) +0.06% +0.08%"
+      },
+      {
+        "head": "CRITICAL VIDA / SOL pumpswap · 2026-12-05 02:10 UTC",
+        "stats": [
+          "reserves -25% in 1h",
+          "-82.5% (-71.7%/h)",
+          "+459.0%",
+          "$2,351,164 → $411,650"
+        ],
+        "exit": "SellReturned at baselineReturned at alert DifferenceShortfall thenShortfall now $100.00 $99.99 $99.95 -$0.04 (-0.04%) +0.01% +0.05% $1,000 $999.15 $995.16 -$3.99 (-0.40%) +0.08% +0.48%"
+      },
+      {
+        "head": "CRITICAL USDC / JitoSOL orca · 2026-12-05 02:10 UTC",
+        "stats": [
+          "reserves -25% in 1h",
+          "-67.0% (-58.2%/h)",
+          "-0.0%",
+          "$185,473 → $61,184"
+        ],
+        "exit": "SellReturned at baselineReturned at alert DifferenceShortfall thenShortfall now $100.00 $99.89 $99.67 -$0.22 (-0.22%) +0.11% +0.33% $1,000 $989.33 $968.35 -$20.99 (-2.12%) +1.07% +3.17%"
+      },
+      {
+        "head": "WARNING NVDAx / SOL meteora · 2026-12-05 02:10 UTC",
+        "stats": [
+          "reserves -15% in 30m",
+          "-20.5% (-17.8%/h)",
+          "-0.4%",
+          "$30,566 → $24,313"
+        ],
+        "exit": "SellReturned at baselineReturned at alert DifferenceShortfall thenShortfall now $100.00 $99.35 $99.18 -$0.17 (-0.17%) +0.65% +0.82% $1,000 $938.59 $923.99 -$14.59 (-1.55%) +6.14% +7.60%"
+      }
+    ]
+  },
+  {
+    "name": "f03-ledger-top",
+    "scrollY": 0
+  },
+  {
+    "name": "f04-ledger-vida",
+    "scrollY": 364
+  },
+  {
+    "name": "f05-ledger-jitosol",
+    "scrollY": 693
+  },
+  {
+    "pool": {
+      "title": "USDC / JitoSOL on orca · Solana",
+      "stats": [
+        "$61,184",
+        "$0.9955",
+        "$73.02",
+        "$2,159,079",
+        "-0.6%",
+        "4",
+        "reserves -25% in 1h",
+        "-67.0% (-58.2%/h)",
+        "-0.0%",
+        "$185,473 → $61,184"
+      ],
+      "chartTexts": [
+        "max $196,080",
+        "min $51,192",
+        "last $61,184",
+        "2026-12-05 02:10 UTC",
+        "2026-12-05 00:59 UTC",
+        "max 98,289.5266",
+        "min 25,725.2263",
+        "last 30,729.6608",
+        "2026-12-05 02:10 UTC",
+        "2026-12-05 00:59 UTC",
+        "max 1,332.002",
+        "min 351.3512",
+        "last 418.9823",
+        "2026-12-05 02:10 UTC",
+        "2026-12-05 00:59 UTC"
+      ],
+      "metrics": [
+        "WindowDrainPer hour Base sideQuote sideOne-sidedness 30m -67.0% -58.2% -66.9% -66.9% -0.0% 1h -67.0% -58.2% -66.9% -66.9% -0.0% 6hhistory does not reach back across this window yet",
+        "SellReturned at baselineReturned at alert DifferenceShortfall thenShortfall now $100.00 $99.89 $99.67 -$0.22 (-0.22%) +0.11% +0.33% $1,000 $989.33 $968.35 -$20.99 (-2.12%) +1.07% +3.17%"
+      ],
+      "alertCard": "CRITICAL USDC / JitoSOL orca · 2026-12-05 02:10 UTC Rulereserves -25% in 1h Drain-67.0% (-58.2%/h) One-sidedness-0.0% Reserves$185,473 → $61,184 Exit consequence SellReturned at baselineReturned at alert DifferenceShortfall thenShortfall now $100.00 $99.89 $99.67 -$0.22 (-0.22%) +0.11% +0.33% $1,000 $989.33 $968.35 -$20.99 (-2.12%) +1.07% +3.17% Exit figures use constant-product math on the pool's reserves, pre-fee, identical method for both moments. Baseline: 2026-12-05 01:01 UTC.",
+      "banner": ""
+    }
+  },
+  {
+    "name": "f06-pool-top",
+    "scrollY": 0
+  },
+  {
+    "name": "f07-pool-chart",
+    "scrollY": 255
+  },
+  {
+    "name": "f08-pool-alert",
+    "scrollY": 1283
+  },
+  {
+    "methodologyFirstHeading": "Snapshots"
+  },
+  {
+    "name": "f09-methodology",
+    "scrollY": 0
+  }
+]

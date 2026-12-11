@@ -1,0 +1,1 @@
+Every alert carries the number a holder actually needs: what the exit was worth. A thousand-dollar sell from this pool returned 989 dollars at the baseline snapshot. At the alert moment, it returned 968 dollars. Twenty dollars and ninety-nine cents less, in one hour, and it only gets worse as a pool empties.

@@ -1,30 +1,79 @@
 # DrainWatch
 
-A public radar that watches the reserves of Solana long-tail DEX pools around
-the clock and catches liquidity draining **as it happens**, before the price
-chart tells the story.
+![DrainWatch cover](docs/cover.png)
 
-When a pool's reserves leave fast — the classic rug signature — the price
-chart is the *last* place it shows. DrainWatch snapshots the watch universe
-every ~10 minutes, measures how fast each pool's reserves are leaving
-(drain velocity) and whether the drain is one-sided (quote side leaving
-faster than the token side), and raises an alert the moment a threshold is
-crossed. Every alert carries its exit consequence: what a $100 / $1,000 sell
-would have returned at the alert moment versus an hour earlier.
+**Liquidity leaves first. DrainWatch catches it.**
+
+DrainWatch watches 150 Solana DEX pools every 10 minutes and alerts holders
+and LPs when reserves drain fast, with the exit value they would have lost.
+
+When a pool's reserves leave fast, the price chart is the *last* place it
+shows. DrainWatch snapshots the watch universe every ~10 minutes, measures
+how fast each pool's reserves are leaving (drain velocity) and whether the
+drain is one-sided (the money side leaving faster than the token side), and
+raises an alert the moment a threshold is crossed. Every alert shows two
+numbers: what a holder position worth $1,000 at the baseline was worth at
+the alert, same token amount, and the slippage cost of selling $100 / $1,000
+at each moment. A drain is not a verdict: liquidity can leave for honest
+reasons, and the exit shrinks either way. That shrinking exit is what we
+measure.
 
 Data by CoinGecko API.
 
+## Proof it runs (checked 11 Dec 2026)
+
+- Live since 5 Dec 2026, **175 snapshot rounds** stored and published in
+  `data/`, 150 pools per round, median interval 10 minutes. Gaps happen
+  when the host restarts; the board shows the last round time instead of
+  hiding them.
+- **120 alerts** in the ledger. 40 of them fired while snapshots were
+  flowing normally; the rest span a host gap and are labelled by their
+  timestamps in the ledger, not presented as clean catches.
+- Clean catches include VIDA / SOL reserves **-82.5% in 1h**
+  ($2,351,164 to $411,650, 5 Dec), USDC / JitoSOL **-67.0% in 1h**, and
+  SKHY / USDC **-96.1% in 1h**. Every figure is reproducible from the
+  published snapshot JSON.
+- `npm test`: 31/31 pass, offline, no key needed.
+
+## Judging criteria, how DrainWatch maps
+
+- **Usefulness:** an LP or holder checks their pool on the board, or reads
+  the alert ledger, before deciding to exit, add liquidity, or stay out.
+- **CoinGecko data at work:** megafilter selects the universe, multi-pool
+  snapshots are the product's memory, OHLCV gives price context. Without
+  CoinGecko there is no DrainWatch.
+- **Execution:** live site, public repo, offline dry run and tests a judge
+  can run without a key (below), then the full pipeline with a key.
+- **Solana integration:** every data point is a Solana onchain DEX pool
+  (Raydium, Orca, Meteora, pump.fun and more) with Solana pool and token
+  addresses throughout.
+- **Design and demo:** one board ranked by drain, one ledger, one page per
+  pool, and a demo led by a real caught drain.
+
+## Assumptions and limits, read before trusting the numbers
+
+- Side reserves are derived from CoinGecko pool totals under the
+  constant-product balance assumption. For concentrated-liquidity pools
+  the percentages are comparable across our own snapshots, not exact
+  per-position figures.
+- Exit figures are constant-product math, pre-fee, same method at both
+  moments. The held-position line is a price-move value before slippage.
+- One-sidedness above 100% means the money side's percentage drop was more
+  than double the token side's; the alert card says so in plain words.
+- Snapshot gaps exist (host restarts). Alerts spanning a gap stay in the
+  ledger with their real timestamps; proof numbers above separate them.
+- A drain alert means reserves left fast. It does not prove a rug.
+
 ## Screenshots
 
-All screenshots are of the live site running on live CoinGecko data
-(snapshot round of 2026-12-05 02:10 UTC, the round that raised
-DrainWatch's first real alerts).
+All screenshots are of the live site running on live CoinGecko data,
+recaptured 11 Dec 2026 on the 175-round published history.
 
 ![Drain Board](docs/screenshots/drain-board.png)
-*The Drain Board: 150 watched Solana pools ranked by drain velocity, the two CRITICAL alerts on top.*
+*The Drain Board: 150 watched Solana pools ranked by drain velocity, with pool search. 175 snapshot rounds, 120 alerts in the ledger.*
 
 ![Alert Ledger](docs/screenshots/alert-ledger.png)
-*The Alert Ledger: every alert with its rule, drain, one-sidedness, and the $100 / $1,000 exit consequence it carried.*
+*The Alert Ledger: every alert with its rule, drain, one-sidedness in plain words, held-position value, and exit slippage.*
 
 ![Pool page: USDC / JitoSOL](docs/screenshots/pool-usdc-jitosol.png)
 *Pool page for USDC / JitoSOL (Orca): reserve history from our own snapshots, per-side amounts, drain metrics, and its CRITICAL alert (reserves −67.0% in 1h).*

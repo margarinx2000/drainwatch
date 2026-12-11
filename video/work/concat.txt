@@ -1,0 +1,7 @@
+file '/home/hatch/workspace/long-tail/video/work/segs/seg-00.mp4'
+file '/home/hatch/workspace/long-tail/video/work/segs/seg-01.mp4'
+file '/home/hatch/workspace/long-tail/video/work/segs/seg-02.mp4'
+file '/home/hatch/workspace/long-tail/video/work/segs/seg-03.mp4'
+file '/home/hatch/workspace/long-tail/video/work/segs/seg-04.mp4'
+file '/home/hatch/workspace/long-tail/video/work/segs/seg-05.mp4'
+file '/home/hatch/workspace/long-tail/video/work/segs/seg-06.mp4'

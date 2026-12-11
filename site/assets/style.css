@@ -147,3 +147,5 @@ code, .mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-
   th.hide-s, td.hide-s { display: none; }
   .alert-stats { gap: 14px; }
 }
+.search-row input{width:100%;max-width:520px;padding:12px 16px;font-size:16px;border-radius:10px;border:1px solid #2a3a4d;background:#0d1622;color:#e8f1f8}
+.held-line{font-size:15px;line-height:1.5}

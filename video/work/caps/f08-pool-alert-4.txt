@@ -1,0 +1,2 @@
+Exit consequence: a 1,000 dollar sell returned 989 dollars
+at baseline, 968 dollars at the alert. 20.99 dollars less.

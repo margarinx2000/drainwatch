@@ -1,0 +1,2 @@
+DrainWatch: a public radar for Solana pool reserves.
+It catches liquidity drains as they happen.

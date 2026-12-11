@@ -286,7 +286,17 @@ export function exitTableHtml(alert) {
       </tr>`;
     })
     .join('\n');
-  return `<table class="exit-table">
+  const small = (alert.exitConsequence ?? [])[0];
+  const held = small && small.then.effectivePriceUsd > 0
+    ? 1000 * (small.now.effectivePriceUsd / small.then.effectivePriceUsd)
+    : null;
+  const heldLine = held !== null
+    ? `<p class="held-line">A holder position worth <strong>$1,000</strong> at the baseline
+       was worth about <strong class="${held < 1000 ? 'crit' : 'up'}">${fmtUsd(held)}</strong>
+       at the alert, same token amount, before exit slippage. The table below is the
+       separate slippage cost of selling a fixed dollar amount.</p>`
+    : '';
+  return `${heldLine}<table class="exit-table">
     <thead><tr><th>Sell</th><th>Returned at baseline</th><th>Returned at alert</th>
     <th>Difference</th><th>Shortfall then</th><th>Shortfall now</th></tr></thead>
     <tbody>${rows}</tbody>
@@ -306,7 +316,8 @@ export function alertCardHtml(alert, search = '') {
     <div class="alert-stats">
       <div><span class="k">Rule</span><span class="v">reserves ${fmtPct(alert.rule.thresholdPct, { digits: 0 })} in ${esc(alert.rule.window)}</span></div>
       <div><span class="k">Drain</span><span class="v crit">${fmtPct(alert.drainPct)} (${fmtPct(alert.drainPerHourPct)}/h)</span></div>
-      <div><span class="k">One-sidedness</span><span class="v">${fmtPct(alert.oneSidednessPct)}</span></div>
+      <div><span class="k">One-sidedness</span><span class="v">${fmtPct(alert.oneSidednessPct)}</span>
+      <span class="sub">${alert.oneSidednessPct > 0 ? 'the money side left faster than the token side' : 'both sides left together'}</span></div>
       <div><span class="k">Reserves</span><span class="v">${fmtUsd(alert.baselineReserveUsd)} &rarr; ${fmtUsd(alert.reserveUsdAtTrigger)}</span></div>
     </div>
     <h4>Exit consequence</h4>

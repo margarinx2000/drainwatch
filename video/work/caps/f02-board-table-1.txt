@@ -1,0 +1,2 @@
+Snapshots every ten minutes, all from CoinGecko onchain data.
+Lose a quarter of the reserves in an hour, and an alert fires.

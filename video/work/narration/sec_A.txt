@@ -1,0 +1,1 @@
+This is DrainWatch, a public radar for Solana liquidity pools. It watches 150 pools around the clock, and it is looking for one thing: reserves leaving a pool too fast. That is how a rug starts, and the price chart is the last place you see it.

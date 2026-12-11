@@ -42,7 +42,9 @@ try {
       <code>node scripts/run-snapshot.mjs --once</code> to take the first snapshot.</p>`;
   } else {
     const rows = model.rows.map((r) => boardRowHtml(r, search)).join('\n');
-    content.innerHTML = `<table aria-label="Drain board">
+    content.innerHTML = `<p class="search-row"><input id="pool-search" type="search"
+      placeholder="Check your pool: name, DEX, or address" aria-label="Search pools"></p>
+    <table aria-label="Drain board" id="board-table">
       <thead><tr>
         <th>Pool</th><th>DEX</th><th class="num">Reserves</th>
         <th class="num">Drain 30m</th><th class="num">Drain 1h</th><th class="num">Drain 6h</th>
@@ -55,13 +57,15 @@ try {
     Drain = change in total pool reserves between our own snapshots.
     One-sidedness &gt; 0 means the quote side (the money) is leaving faster than
     the token side. A window shows n/a until the snapshot history reaches back
-    across it. Data by CoinGecko API.</p>`;
-  }
-
-  // Keep the summary honest about the reserve total on the board.
-  const totalReserves = model.rows.reduce((s, r) => s + (r.pool.reserveUsd ?? 0), 0);
-  if (model.rows.length) {
-    summary.innerHTML += stat('Reserves on board', fmtUsd(totalReserves));
+    across it. Snapshots run every 10 minutes; gaps happen and the board shows the
+    last round time above instead of hiding them. Data by CoinGecko API.</p>`;
+    const input = document.getElementById('pool-search');
+    input.addEventListener('input', () => {
+      const q = input.value.trim().toLowerCase();
+      for (const tr of document.querySelectorAll('#board-table tbody tr')) {
+        tr.style.display = !q || tr.textContent.toLowerCase().includes(q) ? '' : 'none';
+      }
+    });
   }
 } catch (err) {
   content.innerHTML = `<p class="error">Could not load snapshot data: ${esc(err.message)}</p>`;
