@@ -12388,5 +12388,145 @@
         "deltaPct": -0.8289156366375932
       }
     ]
+  },
+  {
+    "poolAddress": "CFbnEbxiy5VB2d9cBz5dGKGAbuS9uP9NwoNvdrYHpYpz",
+    "poolName": "UOF / SOL",
+    "dex": "pumpswap",
+    "baseToken": {
+      "address": "PYdueaqHz6i4qC5Ae4RXCjx4MEaCK2PPUF2uzFkpump",
+      "symbol": "UOF"
+    },
+    "quoteToken": {
+      "address": "So11111111111111111111111111111111111111112",
+      "symbol": "SOL"
+    },
+    "triggeredAt": "2026-12-12T23:40:36.522Z",
+    "rule": {
+      "window": "30m",
+      "thresholdPct": -15,
+      "severity": "warning"
+    },
+    "severity": "warning",
+    "drainPct": -18.747758325144734,
+    "drainPerHourPct": -37.38413270379477,
+    "oneSidednessPct": 40.69158632663444,
+    "reserveUsdAtTrigger": 989475.6128,
+    "baselineReserveUsd": 1217782.5404,
+    "baselineAt": "2026-12-12T23:10:31.159Z",
+    "exitConsequence": [
+      {
+        "sellUsd": 100,
+        "then": {
+          "sellUsd": 100,
+          "baseTokensSold": 274.1185472239379,
+          "quoteTokensOut": 1.7395804248067863,
+          "usdOut": 99.9835794033686,
+          "effectivePriceUsd": 0.3647457657131394,
+          "shortfallPct": 0.016420596631405715
+        },
+        "now": {
+          "sellUsd": 100,
+          "baseTokensSold": 412.91606087542056,
+          "quoteTokensOut": 1.7491435854341817,
+          "usdOut": 99.97979135815682,
+          "effectivePriceUsd": 0.24213103056875612,
+          "shortfallPct": 0.020208641843183273
+        },
+        "deltaUsd": -0.0037880452117775576,
+        "deltaPct": -0.003788667333558107
+      },
+      {
+        "sellUsd": 1000,
+        "then": {
+          "sellUsd": 1000,
+          "baseTokensSold": 2741.185472239379,
+          "quoteTokensOut": 17.370133731718077,
+          "usdOut": 998.3603634797526,
+          "effectivePriceUsd": 0.3642075202828774,
+          "shortfallPct": 0.16396365202474497
+        },
+        "now": {
+          "sellUsd": 1000,
+          "baseTokensSold": 4129.160608754206,
+          "quoteTokensOut": 17.45968057551161,
+          "usdOut": 997.9828046457421,
+          "effectivePriceUsd": 0.24169144753776964,
+          "shortfallPct": 0.20171953542579782
+        },
+        "deltaUsd": -0.377558834010415,
+        "deltaPct": -0.03781789099623767
+      }
+    ]
+  },
+  {
+    "poolAddress": "4fuUiYxTQ6QCrdSq9ouBYcTM7bqSwYTSyLueGZLTy4T4",
+    "poolName": "USDC / USDT",
+    "dex": "orca",
+    "baseToken": {
+      "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "symbol": "USDC"
+    },
+    "quoteToken": {
+      "address": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
+      "symbol": "USDT"
+    },
+    "triggeredAt": "2026-12-12T23:40:36.522Z",
+    "rule": {
+      "window": "1h",
+      "thresholdPct": -25,
+      "severity": "critical"
+    },
+    "severity": "critical",
+    "drainPct": -38.60314953008982,
+    "drainPerHourPct": -38.378030400101224,
+    "oneSidednessPct": 0.0769679968609367,
+    "reserveUsdAtTrigger": 373293.8461,
+    "baselineReserveUsd": 608001.621,
+    "baselineAt": "2026-12-12T22:40:15.405Z",
+    "exitConsequence": [
+      {
+        "sellUsd": 100,
+        "then": {
+          "sellUsd": 100,
+          "baseTokensSold": 99.90365210195186,
+          "quoteTokensOut": 100.11992508511155,
+          "usdOut": 99.96711616788014,
+          "effectivePriceUsd": 1.000635252711918,
+          "shortfallPct": 0.032883832119864564
+        },
+        "now": {
+          "sellUsd": 100,
+          "baseTokensSold": 100.13008649855482,
+          "quoteTokensOut": 100.20062073167588,
+          "usdOut": 99.94645159429307,
+          "effectivePriceUsd": 0.9981660366960294,
+          "shortfallPct": 0.05354840570693397
+        },
+        "deltaUsd": -0.020664573587069412,
+        "deltaPct": -0.02067137112604738
+      },
+      {
+        "sellUsd": 1000,
+        "then": {
+          "sellUsd": 1000,
+          "baseTokensSold": 999.0365210195187,
+          "quoteTokensOut": 998.2449002568045,
+          "usdOut": 996.7213201880984,
+          "effectivePriceUsd": 0.9976825663699885,
+          "shortfallPct": 0.3278679811901611
+        },
+        "now": {
+          "sellUsd": 1000,
+          "baseTokensSold": 1001.3008649855482,
+          "quoteTokensOut": 997.2003433466643,
+          "usdOut": 994.6708425390298,
+          "effectivePriceUsd": 0.9933785911124584,
+          "shortfallPct": 0.5329157460970237
+        },
+        "deltaUsd": -2.0504776490686254,
+        "deltaPct": -0.20572226233523982
+      }
+    ]
   }
 ]
