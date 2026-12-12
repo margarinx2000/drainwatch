@@ -1,5 +1,5 @@
 {
-  "refreshedAt": "2026-12-11T23:00:13.385Z",
+  "refreshedAt": "2026-12-12T05:00:57.268Z",
   "network": "solana",
   "filters": {
     "minReserveUsd": 25000,
@@ -109,26 +109,6 @@
       "createdAt": "2026-02-05T09:01:05Z"
     },
     {
-      "address": "4v8ufj8Hj7UvFgtofQJAtzUud5xomwZfEqfCTHZ4wM72",
-      "name": "cbBTC / WBTC",
-      "dex": "orca",
-      "baseToken": {
-        "address": "cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij",
-        "name": "Coinbase Wrapped BTC",
-        "symbol": "cbBTC",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/40143/large/cbbtc.webp?1726136727",
-        "coingeckoCoinId": "coinbase-wrapped-btc"
-      },
-      "quoteToken": {
-        "address": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
-        "name": "Wrapped BTC (Wormhole)",
-        "symbol": "WBTC",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/23004/large/WBTC_wh_small.png?1696522299",
-        "coingeckoCoinId": "wrapped-btc-wormhole"
-      },
-      "createdAt": "2024-11-08T00:15:01Z"
-    },
-    {
       "address": "5rCf1DM8LjKTw4YqhnoLcngyZYeNnQqztScTogYHAS6",
       "name": "SOL / USDC",
       "dex": "meteora",
@@ -147,26 +127,6 @@
         "coingeckoCoinId": "usd-coin"
       },
       "createdAt": "2026-05-01T00:00:06Z"
-    },
-    {
-      "address": "3ucNos4NbumPLZNWztqGHNFFgkHeRMBQAVemeeomsUxv",
-      "name": "SOL / USDC",
-      "dex": "raydium-clmm",
-      "baseToken": {
-        "address": "So11111111111111111111111111111111111111112",
-        "name": "Wrapped SOL",
-        "symbol": "SOL",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/21629/large/solana.jpg?1696520989",
-        "coingeckoCoinId": "wrapped-solana"
-      },
-      "quoteToken": {
-        "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
-        "name": "USD Coin",
-        "symbol": "USDC",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
-        "coingeckoCoinId": "usd-coin"
-      },
-      "createdAt": "2026-05-01T00:00:00Z"
     },
     {
       "address": "13MEx6gjRadJNUdmToaGSzgeWHLH7FzScUQS9Mc5nYF5",
@@ -189,6 +149,46 @@
       "createdAt": "2026-06-22T14:13:27Z"
     },
     {
+      "address": "3ucNos4NbumPLZNWztqGHNFFgkHeRMBQAVemeeomsUxv",
+      "name": "SOL / USDC",
+      "dex": "raydium-clmm",
+      "baseToken": {
+        "address": "So11111111111111111111111111111111111111112",
+        "name": "Wrapped SOL",
+        "symbol": "SOL",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/21629/large/solana.jpg?1696520989",
+        "coingeckoCoinId": "wrapped-solana"
+      },
+      "quoteToken": {
+        "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "name": "USD Coin",
+        "symbol": "USDC",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
+        "coingeckoCoinId": "usd-coin"
+      },
+      "createdAt": "2026-05-01T00:00:00Z"
+    },
+    {
+      "address": "4v8ufj8Hj7UvFgtofQJAtzUud5xomwZfEqfCTHZ4wM72",
+      "name": "cbBTC / WBTC",
+      "dex": "orca",
+      "baseToken": {
+        "address": "cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij",
+        "name": "Coinbase Wrapped BTC",
+        "symbol": "cbBTC",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/40143/large/cbbtc.webp?1726136727",
+        "coingeckoCoinId": "coinbase-wrapped-btc"
+      },
+      "quoteToken": {
+        "address": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
+        "name": "Wrapped BTC (Wormhole)",
+        "symbol": "WBTC",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/23004/large/WBTC_wh_small.png?1696522299",
+        "coingeckoCoinId": "wrapped-btc-wormhole"
+      },
+      "createdAt": "2024-11-08T00:15:01Z"
+    },
+    {
       "address": "HxA6SKW5qA4o12fjVgTpXdq2YnZ5Zv1s7SB4FFomsyLM",
       "name": "cbBTC / USDC",
       "dex": "orca",
@@ -207,46 +207,6 @@
         "coingeckoCoinId": "usd-coin"
       },
       "createdAt": "2026-05-01T00:00:05Z"
-    },
-    {
-      "address": "FKf9idvALq9JUERae8KFwpckCukUB8epqqe1SpThsWYy",
-      "name": "MONERO / USDC",
-      "dex": "raydium-clmm",
-      "baseToken": {
-        "address": "FsxctzyfiFoHLjGkmew1is5grrBexeY5NHMnSFbL78UV",
-        "name": "XMR",
-        "symbol": "MONERO",
-        "imageUrl": "https://assets.geckoterminal.com/h8w90w4d10bm6pz49ztbp5t766wv",
-        "coingeckoCoinId": null
-      },
-      "quoteToken": {
-        "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
-        "name": "USD Coin",
-        "symbol": "USDC",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
-        "coingeckoCoinId": "usd-coin"
-      },
-      "createdAt": "2026-12-09T18:20:57Z"
-    },
-    {
-      "address": "23XoPQqGw9WMsLoqTu8HMzJLD6RnXsufbKyWPLJywsCT",
-      "name": "USDT / USDC",
-      "dex": "byreal",
-      "baseToken": {
-        "address": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
-        "name": "USDT",
-        "symbol": "USDT",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/325/large/Tether.png?1696501661",
-        "coingeckoCoinId": "tether"
-      },
-      "quoteToken": {
-        "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
-        "name": "USD Coin",
-        "symbol": "USDC",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
-        "coingeckoCoinId": "usd-coin"
-      },
-      "createdAt": "2026-05-01T00:02:19Z"
     },
     {
       "address": "7Bqxw8DRkHJc1iGcxbXJFqH9NPtJABetRSFQJsPEYaJp",
@@ -269,24 +229,24 @@
       "createdAt": "2026-12-09T17:56:09Z"
     },
     {
-      "address": "B5EwJVDuAauzUEEdwvbuXzbFFgEYnUqqS37TUM1c4PQA",
-      "name": "WBTC / SOL",
-      "dex": "orca",
+      "address": "23XoPQqGw9WMsLoqTu8HMzJLD6RnXsufbKyWPLJywsCT",
+      "name": "USDT / USDC",
+      "dex": "byreal",
       "baseToken": {
-        "address": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
-        "name": "Wrapped BTC (Wormhole)",
-        "symbol": "WBTC",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/23004/large/WBTC_wh_small.png?1696522299",
-        "coingeckoCoinId": "wrapped-btc-wormhole"
+        "address": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
+        "name": "USDT",
+        "symbol": "USDT",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/325/large/Tether.png?1696501661",
+        "coingeckoCoinId": "tether"
       },
       "quoteToken": {
-        "address": "So11111111111111111111111111111111111111112",
-        "name": "Wrapped SOL",
-        "symbol": "SOL",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/21629/large/solana.jpg?1696520989",
-        "coingeckoCoinId": "wrapped-solana"
+        "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "name": "USD Coin",
+        "symbol": "USDC",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
+        "coingeckoCoinId": "usd-coin"
       },
-      "createdAt": "2026-05-01T00:00:02Z"
+      "createdAt": "2026-05-01T00:02:19Z"
     },
     {
       "address": "4v6geaGFiFfQP9HbrxSLdwFKsda8V7jr99ADYq9NtJV1",
@@ -309,15 +269,15 @@
       "createdAt": "2026-11-19T17:21:55Z"
     },
     {
-      "address": "4kdxjt8pKEW4qV4ji4HANixwswDJw3Egn8L4x2BEWQqT",
-      "name": "WBTC / SOL",
-      "dex": "meteora",
+      "address": "FnfBF6E5kC8oVXuUyqw9z1MMtVo3u8r59cR4AXbHBtXe",
+      "name": "TWO / SOL",
+      "dex": "raydium-clmm",
       "baseToken": {
-        "address": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
-        "name": "Wrapped BTC (Wormhole)",
-        "symbol": "WBTC",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/23004/large/WBTC_wh_small.png?1696522299",
-        "coingeckoCoinId": "wrapped-btc-wormhole"
+        "address": "64TeNZW3UakjA8a5cf6HY2TCJm1mDz98fV9RetQzmLYe",
+        "name": "TwoStrangers",
+        "symbol": "TWO",
+        "imageUrl": "https://assets.geckoterminal.com/c4u3s091plnrl63tagxfqfu4hokv",
+        "coingeckoCoinId": null
       },
       "quoteToken": {
         "address": "So11111111111111111111111111111111111111112",
@@ -326,7 +286,27 @@
         "imageUrl": "https://coin-images.coingecko.com/coins/images/21629/large/solana.jpg?1696520989",
         "coingeckoCoinId": "wrapped-solana"
       },
-      "createdAt": "2026-05-01T00:02:37Z"
+      "createdAt": "2026-12-11T04:54:00Z"
+    },
+    {
+      "address": "H6egm8xUMYcSG6Fn5dteFTHVR1hNiuP4Gg9gqjztdr73",
+      "name": "ALM / SOL",
+      "dex": "pumpswap",
+      "baseToken": {
+        "address": "DWXCabaw6ZdnijMVy7Tuu8ySBT9tzNuMirWxBLU4UanG",
+        "name": "Asian Lives Matter",
+        "symbol": "ALM",
+        "imageUrl": "https://assets.geckoterminal.com/l3l9iutt8wf0r81jpf5l2kjx3hfa",
+        "coingeckoCoinId": null
+      },
+      "quoteToken": {
+        "address": "So11111111111111111111111111111111111111112",
+        "name": "Wrapped SOL",
+        "symbol": "SOL",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/21629/large/solana.jpg?1696520989",
+        "coingeckoCoinId": "wrapped-solana"
+      },
+      "createdAt": "2026-12-11T04:14:04Z"
     },
     {
       "address": "2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C",
@@ -349,15 +329,15 @@
       "createdAt": "2026-05-09T02:35:31Z"
     },
     {
-      "address": "HktfL7iwGKT5QHjywQkcDnZXScoh811k7akrMZJkCcEF",
-      "name": "WETH / SOL",
-      "dex": "orca",
+      "address": "HWwd82pM8UbLybbBMfCnBKJNikThREAF8nHTh9Jp9g8c",
+      "name": "MONERO / SOL",
+      "dex": "raydium-clmm",
       "baseToken": {
-        "address": "7vfCXTUXx5WJV5JADk17DUJ4ksgau7utNKj4b963voxs",
-        "name": "Wrapped Ether (Wormhole)",
-        "symbol": "WETH",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/22990/large/ETH_wh_small.png?1696522286",
-        "coingeckoCoinId": "ethereum-wormhole"
+        "address": "2HeAfXbSTiEhbW4ENtScdwYonXzf1CMt3NJQv4ZVtUg7",
+        "name": "XMR",
+        "symbol": "MONERO",
+        "imageUrl": "https://assets.geckoterminal.com/ua504kjlw4fxeqrk7n8srbe66am0",
+        "coingeckoCoinId": null
       },
       "quoteToken": {
         "address": "So11111111111111111111111111111111111111112",
@@ -366,7 +346,7 @@
         "imageUrl": "https://coin-images.coingecko.com/coins/images/21629/large/solana.jpg?1696520989",
         "coingeckoCoinId": "wrapped-solana"
       },
-      "createdAt": "2026-05-01T00:00:04Z"
+      "createdAt": "2026-12-05T21:51:01Z"
     },
     {
       "address": "J2gBtnqvzBkWEeNHKrph5WRckxD1waWhVEjRUrUhGhjc",
@@ -389,15 +369,15 @@
       "createdAt": "2026-06-16T00:17:24Z"
     },
     {
-      "address": "HWwd82pM8UbLybbBMfCnBKJNikThREAF8nHTh9Jp9g8c",
-      "name": "MONERO / SOL",
-      "dex": "raydium-clmm",
+      "address": "B5EwJVDuAauzUEEdwvbuXzbFFgEYnUqqS37TUM1c4PQA",
+      "name": "WBTC / SOL",
+      "dex": "orca",
       "baseToken": {
-        "address": "2HeAfXbSTiEhbW4ENtScdwYonXzf1CMt3NJQv4ZVtUg7",
-        "name": "XMR",
-        "symbol": "MONERO",
-        "imageUrl": "https://assets.geckoterminal.com/ua504kjlw4fxeqrk7n8srbe66am0",
-        "coingeckoCoinId": null
+        "address": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
+        "name": "Wrapped BTC (Wormhole)",
+        "symbol": "WBTC",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/23004/large/WBTC_wh_small.png?1696522299",
+        "coingeckoCoinId": "wrapped-btc-wormhole"
       },
       "quoteToken": {
         "address": "So11111111111111111111111111111111111111112",
@@ -406,7 +386,27 @@
         "imageUrl": "https://coin-images.coingecko.com/coins/images/21629/large/solana.jpg?1696520989",
         "coingeckoCoinId": "wrapped-solana"
       },
-      "createdAt": "2026-12-05T21:51:01Z"
+      "createdAt": "2026-05-01T00:00:02Z"
+    },
+    {
+      "address": "HktfL7iwGKT5QHjywQkcDnZXScoh811k7akrMZJkCcEF",
+      "name": "WETH / SOL",
+      "dex": "orca",
+      "baseToken": {
+        "address": "7vfCXTUXx5WJV5JADk17DUJ4ksgau7utNKj4b963voxs",
+        "name": "Wrapped Ether (Wormhole)",
+        "symbol": "WETH",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/22990/large/ETH_wh_small.png?1696522286",
+        "coingeckoCoinId": "ethereum-wormhole"
+      },
+      "quoteToken": {
+        "address": "So11111111111111111111111111111111111111112",
+        "name": "Wrapped SOL",
+        "symbol": "SOL",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/21629/large/solana.jpg?1696520989",
+        "coingeckoCoinId": "wrapped-solana"
+      },
+      "createdAt": "2026-05-01T00:00:04Z"
     },
     {
       "address": "BwNJma5cJzn9jobrsc4d7UuWHekjai1B7oUdRzRnVqAM",
@@ -429,26 +429,6 @@
       "createdAt": "2026-05-22T14:21:27Z"
     },
     {
-      "address": "E7g5wowF7tcqNgsdtBkrYxaR4vCKL1WpqUYtkskPRGya",
-      "name": "MONERO / SOL",
-      "dex": "raydium-clmm",
-      "baseToken": {
-        "address": "5rMsN4ndKBjfpid5cd3K5UMZWPNFq8wYras5bKua51Yk",
-        "name": "XMR",
-        "symbol": "MONERO",
-        "imageUrl": "https://assets.geckoterminal.com/bcs0m2rfagj5gwk257s3gihhdb9c",
-        "coingeckoCoinId": null
-      },
-      "quoteToken": {
-        "address": "So11111111111111111111111111111111111111112",
-        "name": "Wrapped SOL",
-        "symbol": "SOL",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/21629/large/solana.jpg?1696520989",
-        "coingeckoCoinId": "wrapped-solana"
-      },
-      "createdAt": "2026-12-08T07:21:22Z"
-    },
-    {
       "address": "Hp53XEtt4S8SvPCXarsLSdGfZBuUr5mMmZmX2DRNXQKp",
       "name": "JitoSOL / SOL",
       "dex": "orca",
@@ -469,35 +449,35 @@
       "createdAt": "2023-07-05T14:33:05Z"
     },
     {
-      "address": "FjuBy7jjf9DXj9d3R7cHpvcnoFW2iQxf7F7P3vqx4Jza",
-      "name": "SPCX / USDC",
+      "address": "E7g5wowF7tcqNgsdtBkrYxaR4vCKL1WpqUYtkskPRGya",
+      "name": "MONERO / SOL",
       "dex": "raydium-clmm",
       "baseToken": {
-        "address": "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
-        "name": "SpaceX - Backpack Securities",
-        "symbol": "SPCX",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/102173747/large/HbrI04tM_400x400.jpg?1781237061",
-        "coingeckoCoinId": "spacex-backpack-securities"
+        "address": "5rMsN4ndKBjfpid5cd3K5UMZWPNFq8wYras5bKua51Yk",
+        "name": "XMR",
+        "symbol": "MONERO",
+        "imageUrl": "https://assets.geckoterminal.com/bcs0m2rfagj5gwk257s3gihhdb9c",
+        "coingeckoCoinId": null
       },
       "quoteToken": {
-        "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
-        "name": "USD Coin",
-        "symbol": "USDC",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
-        "coingeckoCoinId": "usd-coin"
+        "address": "So11111111111111111111111111111111111111112",
+        "name": "Wrapped SOL",
+        "symbol": "SOL",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/21629/large/solana.jpg?1696520989",
+        "coingeckoCoinId": "wrapped-solana"
       },
-      "createdAt": "2026-06-12T15:57:12Z"
+      "createdAt": "2026-12-08T07:21:22Z"
     },
     {
-      "address": "7ubS3GccjhQY99AYNKXjNJqnXjaokEdfdV915xnCb96r",
-      "name": "cbBTC / USDC",
-      "dex": "meteora",
+      "address": "FKf9idvALq9JUERae8KFwpckCukUB8epqqe1SpThsWYy",
+      "name": "MONERO / USDC",
+      "dex": "raydium-clmm",
       "baseToken": {
-        "address": "cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij",
-        "name": "Coinbase Wrapped BTC",
-        "symbol": "cbBTC",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/40143/large/cbbtc.webp?1726136727",
-        "coingeckoCoinId": "coinbase-wrapped-btc"
+        "address": "FsxctzyfiFoHLjGkmew1is5grrBexeY5NHMnSFbL78UV",
+        "name": "XMR",
+        "symbol": "MONERO",
+        "imageUrl": "https://assets.geckoterminal.com/h8w90w4d10bm6pz49ztbp5t766wv",
+        "coingeckoCoinId": null
       },
       "quoteToken": {
         "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
@@ -506,47 +486,7 @@
         "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
         "coingeckoCoinId": "usd-coin"
       },
-      "createdAt": "2024-11-07T22:38:00Z"
-    },
-    {
-      "address": "GTHKH8s82ZR8GTSFZ1dUu6wfdxhy59wpMShxzG5zjiPm",
-      "name": "ZEC / USDC",
-      "dex": "orca",
-      "baseToken": {
-        "address": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
-        "name": "Zcash",
-        "symbol": "ZEC",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/70472/large/zcash.png?1762156993",
-        "coingeckoCoinId": "omnibridge-bridged-zcash-solana"
-      },
-      "quoteToken": {
-        "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
-        "name": "USD Coin",
-        "symbol": "USDC",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
-        "coingeckoCoinId": "usd-coin"
-      },
-      "createdAt": "2026-05-01T00:05:06Z"
-    },
-    {
-      "address": "9tXiuRRw7kbejLhZXtxDxYs2REe43uH2e7k1kocgdM9B",
-      "name": "PYUSD / USDC",
-      "dex": "orca",
-      "baseToken": {
-        "address": "2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo",
-        "name": "PayPal USD",
-        "symbol": "PYUSD",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/31212/large/PYUSD_Token_Logo_2x.png?1765987788",
-        "coingeckoCoinId": "paypal-usd"
-      },
-      "quoteToken": {
-        "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
-        "name": "USD Coin",
-        "symbol": "USDC",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
-        "coingeckoCoinId": "usd-coin"
-      },
-      "createdAt": "2024-05-29T03:06:00Z"
+      "createdAt": "2026-12-09T18:20:57Z"
     },
     {
       "address": "HTvjzsfX3yU6BUodCjZ5vZkUrAxMDTrBs3CJaq43ashR",
@@ -589,6 +529,86 @@
       "createdAt": "2026-05-01T00:00:00Z"
     },
     {
+      "address": "4kdxjt8pKEW4qV4ji4HANixwswDJw3Egn8L4x2BEWQqT",
+      "name": "WBTC / SOL",
+      "dex": "meteora",
+      "baseToken": {
+        "address": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
+        "name": "Wrapped BTC (Wormhole)",
+        "symbol": "WBTC",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/23004/large/WBTC_wh_small.png?1696522299",
+        "coingeckoCoinId": "wrapped-btc-wormhole"
+      },
+      "quoteToken": {
+        "address": "So11111111111111111111111111111111111111112",
+        "name": "Wrapped SOL",
+        "symbol": "SOL",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/21629/large/solana.jpg?1696520989",
+        "coingeckoCoinId": "wrapped-solana"
+      },
+      "createdAt": "2026-05-01T00:02:37Z"
+    },
+    {
+      "address": "FjuBy7jjf9DXj9d3R7cHpvcnoFW2iQxf7F7P3vqx4Jza",
+      "name": "SPCX / USDC",
+      "dex": "raydium-clmm",
+      "baseToken": {
+        "address": "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
+        "name": "SpaceX - Backpack Securities",
+        "symbol": "SPCX",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/102173747/large/HbrI04tM_400x400.jpg?1781237061",
+        "coingeckoCoinId": "spacex-backpack-securities"
+      },
+      "quoteToken": {
+        "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "name": "USD Coin",
+        "symbol": "USDC",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
+        "coingeckoCoinId": "usd-coin"
+      },
+      "createdAt": "2026-06-12T15:57:12Z"
+    },
+    {
+      "address": "GTHKH8s82ZR8GTSFZ1dUu6wfdxhy59wpMShxzG5zjiPm",
+      "name": "ZEC / USDC",
+      "dex": "orca",
+      "baseToken": {
+        "address": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+        "name": "Zcash",
+        "symbol": "ZEC",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/70472/large/zcash.png?1762156993",
+        "coingeckoCoinId": "omnibridge-bridged-zcash-solana"
+      },
+      "quoteToken": {
+        "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "name": "USD Coin",
+        "symbol": "USDC",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
+        "coingeckoCoinId": "usd-coin"
+      },
+      "createdAt": "2026-05-01T00:05:06Z"
+    },
+    {
+      "address": "7ubS3GccjhQY99AYNKXjNJqnXjaokEdfdV915xnCb96r",
+      "name": "cbBTC / USDC",
+      "dex": "meteora",
+      "baseToken": {
+        "address": "cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij",
+        "name": "Coinbase Wrapped BTC",
+        "symbol": "cbBTC",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/40143/large/cbbtc.webp?1726136727",
+        "coingeckoCoinId": "coinbase-wrapped-btc"
+      },
+      "quoteToken": {
+        "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "name": "USD Coin",
+        "symbol": "USDC",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
+        "coingeckoCoinId": "usd-coin"
+      },
+      "createdAt": "2024-11-07T22:38:00Z"
+    },
+    {
       "address": "AaCGocTxrRjqqRPsncCAYBGZJPS2faqsJzdpDizFufss",
       "name": "Punch / SOL",
       "dex": "meteora",
@@ -607,26 +627,6 @@
         "coingeckoCoinId": "wrapped-solana"
       },
       "createdAt": "2026-02-19T17:18:55Z"
-    },
-    {
-      "address": "6oQ9wVex4mKZti2GsGCfD8FWTMMC9PLQkztRU5cd6MK8",
-      "name": "HYPE / SOL",
-      "dex": "meteora",
-      "baseToken": {
-        "address": "98sMhvDwXj1RQi5c5Mndm3vPe9cBqPrbLaufMXFNMh5g",
-        "name": "HYPE",
-        "symbol": "HYPE",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/68481/large/hype.png?1755878697",
-        "coingeckoCoinId": "wormhole-bridged-hype"
-      },
-      "quoteToken": {
-        "address": "So11111111111111111111111111111111111111112",
-        "name": "Wrapped SOL",
-        "symbol": "SOL",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/21629/large/solana.jpg?1696520989",
-        "coingeckoCoinId": "wrapped-solana"
-      },
-      "createdAt": "2026-05-01T00:00:02Z"
     },
     {
       "address": "9RqDTfwCx2SgxsvKpspQHc38HUo3B6hRd3oR9JR966Ps",
@@ -669,15 +669,15 @@
       "createdAt": "2026-06-22T10:08:24Z"
     },
     {
-      "address": "ArisQNcbjXPJD7RgPRvysatX3xcfHPTbcTkfD8kDoZ9i",
-      "name": "EURC / USDC",
+      "address": "6NUiVmsNjsi4AfsMsEiaezsaV9N4N1ZrD4jEnuWNRvyb",
+      "name": "JLP / USDC",
       "dex": "orca",
       "baseToken": {
-        "address": "HzwqbKZw8HxMN6bF2yFZNrht3c2iXXzpKcFu7uBEDKtr",
-        "name": "EURC",
-        "symbol": "EURC",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/26045/large/EURC.png?1769615705",
-        "coingeckoCoinId": "euro-coin"
+        "address": "27G8MtK7VtTcCHkpASjSDdkWWYfoqT6ggEuKidVJidD4",
+        "name": "Jupiter Perps LP",
+        "symbol": "JLP",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/33094/large/jlp.png?1700631386",
+        "coingeckoCoinId": "jupiter-perpetuals-liquidity-provider-token"
       },
       "quoteToken": {
         "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
@@ -686,7 +686,7 @@
         "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
         "coingeckoCoinId": "usd-coin"
       },
-      "createdAt": "2025-03-08T11:37:43Z"
+      "createdAt": "2026-05-01T00:00:08Z"
     },
     {
       "address": "FpPP9PDMPSTEwpX1ykS5QEkA5MSrEuWzV55hoWG3pKoN",
@@ -709,15 +709,15 @@
       "createdAt": "2026-06-16T19:50:48Z"
     },
     {
-      "address": "Hz1EtXTGaFEtAWRgRNpDMFV6vnSZtQUY9UqmdM6vfKSS",
-      "name": "cbBTC / SOL",
+      "address": "6oQ9wVex4mKZti2GsGCfD8FWTMMC9PLQkztRU5cd6MK8",
+      "name": "HYPE / SOL",
       "dex": "meteora",
       "baseToken": {
-        "address": "cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij",
-        "name": "Coinbase Wrapped BTC",
-        "symbol": "cbBTC",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/40143/large/cbbtc.webp?1726136727",
-        "coingeckoCoinId": "coinbase-wrapped-btc"
+        "address": "98sMhvDwXj1RQi5c5Mndm3vPe9cBqPrbLaufMXFNMh5g",
+        "name": "HYPE",
+        "symbol": "HYPE",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/68481/large/hype.png?1755878697",
+        "coingeckoCoinId": "wormhole-bridged-hype"
       },
       "quoteToken": {
         "address": "So11111111111111111111111111111111111111112",
@@ -726,7 +726,7 @@
         "imageUrl": "https://coin-images.coingecko.com/coins/images/21629/large/solana.jpg?1696520989",
         "coingeckoCoinId": "wrapped-solana"
       },
-      "createdAt": "2025-06-06T11:25:30Z"
+      "createdAt": "2026-05-01T00:00:02Z"
     },
     {
       "address": "3wijQvPKm6jHQrAkfPpok5o8WjCWPm1DGG17NmeW8q1w",
@@ -769,55 +769,15 @@
       "createdAt": "2026-01-30T09:02:05Z"
     },
     {
-      "address": "49iMatQtoyabsYAQc8GafVq6aeBFVDxSRH44oiatyyw6",
-      "name": "NVDAx / USDC",
-      "dex": "raydium-clmm",
-      "baseToken": {
-        "address": "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh",
-        "name": "NVIDIA xStock",
-        "symbol": "NVDAx",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/55633/large/Ticker_NVDA__Company_Name_NVIDIA_Corp__size_200x200_2x.png?1746862704",
-        "coingeckoCoinId": "nvidia-xstock"
-      },
-      "quoteToken": {
-        "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
-        "name": "USD Coin",
-        "symbol": "USDC",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
-        "coingeckoCoinId": "usd-coin"
-      },
-      "createdAt": "2026-05-01T00:00:33Z"
-    },
-    {
-      "address": "ApoSSiAFFxLYtRoDxCQsm8aagxeaqDARSG3F8ksNneze",
-      "name": "ZEC / USDC",
-      "dex": "zerofi",
-      "baseToken": {
-        "address": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
-        "name": "Zcash",
-        "symbol": "ZEC",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/70472/large/zcash.png?1762156993",
-        "coingeckoCoinId": "omnibridge-bridged-zcash-solana"
-      },
-      "quoteToken": {
-        "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
-        "name": "USD Coin",
-        "symbol": "USDC",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
-        "coingeckoCoinId": "usd-coin"
-      },
-      "createdAt": "2026-06-16T19:50:04Z"
-    },
-    {
-      "address": "6NUiVmsNjsi4AfsMsEiaezsaV9N4N1ZrD4jEnuWNRvyb",
-      "name": "JLP / USDC",
+      "address": "ArisQNcbjXPJD7RgPRvysatX3xcfHPTbcTkfD8kDoZ9i",
+      "name": "EURC / USDC",
       "dex": "orca",
       "baseToken": {
-        "address": "27G8MtK7VtTcCHkpASjSDdkWWYfoqT6ggEuKidVJidD4",
-        "name": "Jupiter Perps LP",
-        "symbol": "JLP",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/33094/large/jlp.png?1700631386",
-        "coingeckoCoinId": "jupiter-perpetuals-liquidity-provider-token"
+        "address": "HzwqbKZw8HxMN6bF2yFZNrht3c2iXXzpKcFu7uBEDKtr",
+        "name": "EURC",
+        "symbol": "EURC",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/26045/large/EURC.png?1769615705",
+        "coingeckoCoinId": "euro-coin"
       },
       "quoteToken": {
         "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
@@ -826,18 +786,18 @@
         "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
         "coingeckoCoinId": "usd-coin"
       },
-      "createdAt": "2026-05-01T00:00:08Z"
+      "createdAt": "2025-03-08T11:37:43Z"
     },
     {
-      "address": "BCDdHonby65iduz3Ev3c9v5XjNkzyu5e56KRFHpBM4T9",
-      "name": "USD1 / USDC",
-      "dex": "raydium-clmm",
+      "address": "9tXiuRRw7kbejLhZXtxDxYs2REe43uH2e7k1kocgdM9B",
+      "name": "PYUSD / USDC",
+      "dex": "orca",
       "baseToken": {
-        "address": "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB",
-        "name": "World Liberty Financial USD",
-        "symbol": "USD1",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/54977/large/USD1_1000x1000_transparent.png?1749297002",
-        "coingeckoCoinId": "usd1-wlfi"
+        "address": "2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo",
+        "name": "PayPal USD",
+        "symbol": "PYUSD",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/31212/large/PYUSD_Token_Logo_2x.png?1765987788",
+        "coingeckoCoinId": "paypal-usd"
       },
       "quoteToken": {
         "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
@@ -846,7 +806,27 @@
         "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
         "coingeckoCoinId": "usd-coin"
       },
-      "createdAt": "2026-05-01T00:00:09Z"
+      "createdAt": "2024-05-29T03:06:00Z"
+    },
+    {
+      "address": "BGm1tav58oGcsQJehL9WXBFXF7D27vZsKefj4xJKD5Y",
+      "name": "SOL / USDC",
+      "dex": "meteora",
+      "baseToken": {
+        "address": "So11111111111111111111111111111111111111112",
+        "name": "Wrapped SOL",
+        "symbol": "SOL",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/21629/large/solana.jpg?1696520989",
+        "coingeckoCoinId": "wrapped-solana"
+      },
+      "quoteToken": {
+        "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "name": "USD Coin",
+        "symbol": "USDC",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
+        "coingeckoCoinId": "usd-coin"
+      },
+      "createdAt": "2026-05-01T00:00:06Z"
     },
     {
       "address": "CsioJDbZethDNdy6M6HV5ECeowF8zm7BFvTBcb7FZeCt",
@@ -869,6 +849,66 @@
       "createdAt": "2026-06-12T13:52:45Z"
     },
     {
+      "address": "BCDdHonby65iduz3Ev3c9v5XjNkzyu5e56KRFHpBM4T9",
+      "name": "USD1 / USDC",
+      "dex": "raydium-clmm",
+      "baseToken": {
+        "address": "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB",
+        "name": "World Liberty Financial USD",
+        "symbol": "USD1",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/54977/large/USD1_1000x1000_transparent.png?1749297002",
+        "coingeckoCoinId": "usd1-wlfi"
+      },
+      "quoteToken": {
+        "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "name": "USD Coin",
+        "symbol": "USDC",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
+        "coingeckoCoinId": "usd-coin"
+      },
+      "createdAt": "2026-05-01T00:00:09Z"
+    },
+    {
+      "address": "Hz1EtXTGaFEtAWRgRNpDMFV6vnSZtQUY9UqmdM6vfKSS",
+      "name": "cbBTC / SOL",
+      "dex": "meteora",
+      "baseToken": {
+        "address": "cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij",
+        "name": "Coinbase Wrapped BTC",
+        "symbol": "cbBTC",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/40143/large/cbbtc.webp?1726136727",
+        "coingeckoCoinId": "coinbase-wrapped-btc"
+      },
+      "quoteToken": {
+        "address": "So11111111111111111111111111111111111111112",
+        "name": "Wrapped SOL",
+        "symbol": "SOL",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/21629/large/solana.jpg?1696520989",
+        "coingeckoCoinId": "wrapped-solana"
+      },
+      "createdAt": "2025-06-06T11:25:30Z"
+    },
+    {
+      "address": "49iMatQtoyabsYAQc8GafVq6aeBFVDxSRH44oiatyyw6",
+      "name": "NVDAx / USDC",
+      "dex": "raydium-clmm",
+      "baseToken": {
+        "address": "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh",
+        "name": "NVIDIA xStock",
+        "symbol": "NVDAx",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/55633/large/Ticker_NVDA__Company_Name_NVIDIA_Corp__size_200x200_2x.png?1746862704",
+        "coingeckoCoinId": "nvidia-xstock"
+      },
+      "quoteToken": {
+        "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "name": "USD Coin",
+        "symbol": "USDC",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
+        "coingeckoCoinId": "usd-coin"
+      },
+      "createdAt": "2026-05-01T00:00:33Z"
+    },
+    {
       "address": "58oQChx4yWmvKdwLLZzBi4ChoCc2fqCUWBkwMihLYQo2",
       "name": "SOL / USDC",
       "dex": "raydium",
@@ -887,6 +927,26 @@
         "coingeckoCoinId": "usd-coin"
       },
       "createdAt": "2026-05-01T00:00:00Z"
+    },
+    {
+      "address": "7Hvt1uyg9c6N7oUMujfpmenswfM25zmZPLPe2XGFpAct",
+      "name": "OPENAI / USDC",
+      "dex": "raydium-clmm",
+      "baseToken": {
+        "address": "PreweJYECqtQwBtpxHL171nL2K6umo692gTm7Q3rpgF",
+        "name": "OpenAI PreStocks",
+        "symbol": "OPENAI",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/69480/large/openai.png?1758716318",
+        "coingeckoCoinId": "openai-prestocks-2"
+      },
+      "quoteToken": {
+        "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "name": "USD Coin",
+        "symbol": "USDC",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
+        "coingeckoCoinId": "usd-coin"
+      },
+      "createdAt": "2026-11-06T16:58:01Z"
     },
     {
       "address": "4pCZCVEiYyT4efNdXUdL2tJF8VGMgiMXrZWq6FiNXhRw",
@@ -909,15 +969,15 @@
       "createdAt": "2026-06-15T12:47:40Z"
     },
     {
-      "address": "BGm1tav58oGcsQJehL9WXBFXF7D27vZsKefj4xJKD5Y",
-      "name": "SOL / USDC",
-      "dex": "meteora",
+      "address": "72M2oFKRDEFFNkkRWL24uUtVbECgKeLdaFaaF3VQYKer",
+      "name": "MONERO / USDC",
+      "dex": "raydium-clmm",
       "baseToken": {
-        "address": "So11111111111111111111111111111111111111112",
-        "name": "Wrapped SOL",
-        "symbol": "SOL",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/21629/large/solana.jpg?1696520989",
-        "coingeckoCoinId": "wrapped-solana"
+        "address": "H9SRWUjAP9ig638yCWmYXD93HicWsJMzcdrtVvWuz7Zw",
+        "name": "XMR",
+        "symbol": "MONERO",
+        "imageUrl": "https://assets.geckoterminal.com/le6cehdvdrbw8m866yl3r8uut1k3",
+        "coingeckoCoinId": null
       },
       "quoteToken": {
         "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
@@ -926,7 +986,7 @@
         "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
         "coingeckoCoinId": "usd-coin"
       },
-      "createdAt": "2026-05-01T00:00:06Z"
+      "createdAt": "2026-12-08T20:32:06Z"
     },
     {
       "address": "HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo",
@@ -969,26 +1029,6 @@
       "createdAt": "2026-05-01T00:00:39Z"
     },
     {
-      "address": "72M2oFKRDEFFNkkRWL24uUtVbECgKeLdaFaaF3VQYKer",
-      "name": "MONERO / USDC",
-      "dex": "raydium-clmm",
-      "baseToken": {
-        "address": "H9SRWUjAP9ig638yCWmYXD93HicWsJMzcdrtVvWuz7Zw",
-        "name": "XMR",
-        "symbol": "MONERO",
-        "imageUrl": "https://assets.geckoterminal.com/le6cehdvdrbw8m866yl3r8uut1k3",
-        "coingeckoCoinId": null
-      },
-      "quoteToken": {
-        "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
-        "name": "USD Coin",
-        "symbol": "USDC",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
-        "coingeckoCoinId": "usd-coin"
-      },
-      "createdAt": "2026-12-08T20:32:06Z"
-    },
-    {
       "address": "5KqohoeGjTjyHAFJJywK4J7fkFuK82PfMyuseGgLKZu2",
       "name": "USDG / SOL",
       "dex": "orca",
@@ -1007,26 +1047,6 @@
         "coingeckoCoinId": "wrapped-solana"
       },
       "createdAt": "2026-05-01T00:00:06Z"
-    },
-    {
-      "address": "6CcaffJkS4tCaNEgcgVeiEJ6YXiqFfMTwqW4SKtwpfpS",
-      "name": "ZEC / USDC",
-      "dex": "zerofi",
-      "baseToken": {
-        "address": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
-        "name": "Zcash",
-        "symbol": "ZEC",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/70472/large/zcash.png?1762156993",
-        "coingeckoCoinId": "omnibridge-bridged-zcash-solana"
-      },
-      "quoteToken": {
-        "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
-        "name": "USD Coin",
-        "symbol": "USDC",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
-        "coingeckoCoinId": "usd-coin"
-      },
-      "createdAt": "2026-09-13T17:43:11Z"
     },
     {
       "address": "HyKbc1vUxNL9xJC2Q44qdGiuKC1Ey95KNdokfHivrFnZ",
@@ -1049,24 +1069,64 @@
       "createdAt": "2026-05-01T00:00:00Z"
     },
     {
-      "address": "3ndjN1nJVUKGrJBc1hhVpER6kWTZKHdyDrPyCJyX3CXK",
-      "name": "KMNO / USDC",
-      "dex": "orca",
+      "address": "HNPsPeDXAPN5keviUiJjzpGfATPNZb5PKpxtg1ex6kLp",
+      "name": "Punch / SOL",
+      "dex": "meteora",
       "baseToken": {
-        "address": "KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS",
-        "name": "Kamino",
-        "symbol": "KMNO",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/35801/large/Kamino_200x200.png?1767944671",
-        "coingeckoCoinId": "kamino"
+        "address": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
+        "name": "パンチ",
+        "symbol": "Punch",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/102171922/large/resized-custom_%281%29.jpg?1770780738",
+        "coingeckoCoinId": "punch-2"
       },
       "quoteToken": {
+        "address": "So11111111111111111111111111111111111111112",
+        "name": "Wrapped SOL",
+        "symbol": "SOL",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/21629/large/solana.jpg?1696520989",
+        "coingeckoCoinId": "wrapped-solana"
+      },
+      "createdAt": "2026-02-14T11:42:00Z"
+    },
+    {
+      "address": "XcATqTyxC2JCT8mUqC1buEEiBWEpaBUPXg81ErnBvWD",
+      "name": "ANT / SOL",
+      "dex": "meteora",
+      "baseToken": {
+        "address": "ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe",
+        "name": "Anthropic - Backpack Securities",
+        "symbol": "ANT",
+        "imageUrl": null,
+        "coingeckoCoinId": null
+      },
+      "quoteToken": {
+        "address": "So11111111111111111111111111111111111111112",
+        "name": "Wrapped SOL",
+        "symbol": "SOL",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/21629/large/solana.jpg?1696520989",
+        "coingeckoCoinId": "wrapped-solana"
+      },
+      "createdAt": "2026-11-19T14:33:33Z"
+    },
+    {
+      "address": "Gf7sXMoP8iRw4iiXmJ1nq4vxcRycbGXy5RL8a8LnTd3v",
+      "name": "USDC / SOL",
+      "dex": "pumpswap",
+      "baseToken": {
         "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
         "name": "USD Coin",
         "symbol": "USDC",
         "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
         "coingeckoCoinId": "usd-coin"
       },
-      "createdAt": "2024-10-10T09:20:00Z"
+      "quoteToken": {
+        "address": "So11111111111111111111111111111111111111112",
+        "name": "Wrapped SOL",
+        "symbol": "SOL",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/21629/large/solana.jpg?1696520989",
+        "coingeckoCoinId": "wrapped-solana"
+      },
+      "createdAt": "2026-05-01T00:03:56Z"
     },
     {
       "address": "9Gx2jRszQQxTrExaoLxztgwsbMcWSVLRBsXGojHHAQo7",
@@ -1129,135 +1189,15 @@
       "createdAt": "2026-08-12T10:51:40Z"
     },
     {
-      "address": "XcATqTyxC2JCT8mUqC1buEEiBWEpaBUPXg81ErnBvWD",
-      "name": "ANT / SOL",
-      "dex": "meteora",
-      "baseToken": {
-        "address": "ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe",
-        "name": "Anthropic - Backpack Securities",
-        "symbol": "ANT",
-        "imageUrl": null,
-        "coingeckoCoinId": null
-      },
-      "quoteToken": {
-        "address": "So11111111111111111111111111111111111111112",
-        "name": "Wrapped SOL",
-        "symbol": "SOL",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/21629/large/solana.jpg?1696520989",
-        "coingeckoCoinId": "wrapped-solana"
-      },
-      "createdAt": "2026-11-19T14:33:33Z"
-    },
-    {
-      "address": "GYqHjuDzTiw7i52Xv1qohDE6eJr6eSZpsrBVikGZyaFV",
-      "name": "CRCLx / USDC",
-      "dex": "raydium-clmm",
-      "baseToken": {
-        "address": "XsueG8BtpquVJX9LVLLEGuViXUungE6WmK5YZ3p3bd1",
-        "name": "Circle xStock",
-        "symbol": "CRCLx",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/66918/large/CRCLx.png?1751052233",
-        "coingeckoCoinId": "circle-xstock"
-      },
-      "quoteToken": {
-        "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
-        "name": "USD Coin",
-        "symbol": "USDC",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
-        "coingeckoCoinId": "usd-coin"
-      },
-      "createdAt": "2026-02-11T12:03:53Z"
-    },
-    {
-      "address": "8aDaBQkTrS6HVMjyc6EZebgdiaXhLYGriDWKWWp1NpFF",
-      "name": "TSLAx / USDC",
-      "dex": "raydium-clmm",
-      "baseToken": {
-        "address": "XsDoVfqeBukxuZHWhdvWHBhgEHjGNst4MLodqsJHzoB",
-        "name": "Tesla xStock",
-        "symbol": "TSLAx",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/55638/large/Ticker_TSLA__Company_Name_Tesla_Inc.__size_200x200_2x.png?1746863299",
-        "coingeckoCoinId": "tesla-xstock"
-      },
-      "quoteToken": {
-        "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
-        "name": "USD Coin",
-        "symbol": "USDC",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
-        "coingeckoCoinId": "usd-coin"
-      },
-      "createdAt": "2026-02-11T11:43:11Z"
-    },
-    {
-      "address": "HNPsPeDXAPN5keviUiJjzpGfATPNZb5PKpxtg1ex6kLp",
-      "name": "Punch / SOL",
-      "dex": "meteora",
-      "baseToken": {
-        "address": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
-        "name": "パンチ",
-        "symbol": "Punch",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/102171922/large/resized-custom_%281%29.jpg?1770780738",
-        "coingeckoCoinId": "punch-2"
-      },
-      "quoteToken": {
-        "address": "So11111111111111111111111111111111111111112",
-        "name": "Wrapped SOL",
-        "symbol": "SOL",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/21629/large/solana.jpg?1696520989",
-        "coingeckoCoinId": "wrapped-solana"
-      },
-      "createdAt": "2026-02-14T11:42:00Z"
-    },
-    {
-      "address": "31KrYUDzgEQhEgr1JSNVfHAknWACcF97CtUaU8enKQsy",
-      "name": "HYPE / SOL",
+      "address": "3ndjN1nJVUKGrJBc1hhVpER6kWTZKHdyDrPyCJyX3CXK",
+      "name": "KMNO / USDC",
       "dex": "orca",
       "baseToken": {
-        "address": "98sMhvDwXj1RQi5c5Mndm3vPe9cBqPrbLaufMXFNMh5g",
-        "name": "HYPE",
-        "symbol": "HYPE",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/68481/large/hype.png?1755878697",
-        "coingeckoCoinId": "wormhole-bridged-hype"
-      },
-      "quoteToken": {
-        "address": "So11111111111111111111111111111111111111112",
-        "name": "Wrapped SOL",
-        "symbol": "SOL",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/21629/large/solana.jpg?1696520989",
-        "coingeckoCoinId": "wrapped-solana"
-      },
-      "createdAt": "2025-10-18T01:52:31Z"
-    },
-    {
-      "address": "Gf7sXMoP8iRw4iiXmJ1nq4vxcRycbGXy5RL8a8LnTd3v",
-      "name": "USDC / SOL",
-      "dex": "pumpswap",
-      "baseToken": {
-        "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
-        "name": "USD Coin",
-        "symbol": "USDC",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
-        "coingeckoCoinId": "usd-coin"
-      },
-      "quoteToken": {
-        "address": "So11111111111111111111111111111111111111112",
-        "name": "Wrapped SOL",
-        "symbol": "SOL",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/21629/large/solana.jpg?1696520989",
-        "coingeckoCoinId": "wrapped-solana"
-      },
-      "createdAt": "2026-05-01T00:03:56Z"
-    },
-    {
-      "address": "55BrDTCLWayM16GwrMEQU57o4PTm6ceF9wavSdNZcEiy",
-      "name": "WBTC / USDC",
-      "dex": "orca",
-      "baseToken": {
-        "address": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
-        "name": "Wrapped BTC (Wormhole)",
-        "symbol": "WBTC",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/23004/large/WBTC_wh_small.png?1696522299",
-        "coingeckoCoinId": "wrapped-btc-wormhole"
+        "address": "KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS",
+        "name": "Kamino",
+        "symbol": "KMNO",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/35801/large/Kamino_200x200.png?1767944671",
+        "coingeckoCoinId": "kamino"
       },
       "quoteToken": {
         "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
@@ -1266,67 +1206,7 @@
         "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
         "coingeckoCoinId": "usd-coin"
       },
-      "createdAt": "2023-07-05T14:38:01Z"
-    },
-    {
-      "address": "81GpCm4d13y8TozYtThabuSCLQN2o3bbrvDogXFPn8sA",
-      "name": "HYPE / SOL",
-      "dex": "meteora",
-      "baseToken": {
-        "address": "98sMhvDwXj1RQi5c5Mndm3vPe9cBqPrbLaufMXFNMh5g",
-        "name": "HYPE",
-        "symbol": "HYPE",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/68481/large/hype.png?1755878697",
-        "coingeckoCoinId": "wormhole-bridged-hype"
-      },
-      "quoteToken": {
-        "address": "So11111111111111111111111111111111111111112",
-        "name": "Wrapped SOL",
-        "symbol": "SOL",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/21629/large/solana.jpg?1696520989",
-        "coingeckoCoinId": "wrapped-solana"
-      },
-      "createdAt": "2025-10-10T19:58:00Z"
-    },
-    {
-      "address": "6fteKNvMdv7tYmBoJHhj1jx6rHcEwC6RdSEmVpyS613J",
-      "name": "syrupUSDC / USDC",
-      "dex": "orca",
-      "baseToken": {
-        "address": "AvZZF1YaZDziPY2RCK4oJrRVrbN3mTD9NL24hPeaZeUj",
-        "name": "Syrup USDC",
-        "symbol": "syrupUSDC",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/54658/large/syrupUSDC.png?1790836003",
-        "coingeckoCoinId": "syrupusdc"
-      },
-      "quoteToken": {
-        "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
-        "name": "USD Coin",
-        "symbol": "USDC",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
-        "coingeckoCoinId": "usd-coin"
-      },
-      "createdAt": "2025-05-28T13:21:28Z"
-    },
-    {
-      "address": "9R9nmGDRdLLwWjc9raRjaRoZZNXiXQBEPGFRj6SfSkPQ",
-      "name": "PYUSD / PRIME",
-      "dex": "orca",
-      "baseToken": {
-        "address": "2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo",
-        "name": "PayPal USD",
-        "symbol": "PYUSD",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/31212/large/PYUSD_Token_Logo_2x.png?1765987788",
-        "coingeckoCoinId": "paypal-usd"
-      },
-      "quoteToken": {
-        "address": "3b8X44fLF9ooXaUm3hhSgjpmVs6rZZ3pPoGnGahc3Uu7",
-        "name": "Prime",
-        "symbol": "PRIME",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/71002/large/Frame_427319702.png?1765093510",
-        "coingeckoCoinId": "hastra-prime"
-      },
-      "createdAt": "2026-06-03T11:20:00Z"
+      "createdAt": "2024-10-10T09:20:00Z"
     },
     {
       "address": "7jhhyxPUKpu42hPGSYwgMXbR2dtVJHKhs8DW3sAAgAvX",
@@ -1349,9 +1229,89 @@
       "createdAt": "2026-05-01T00:07:21Z"
     },
     {
-      "address": "8WFduUYU7iX94E3ZMejpTXi5TadKh9j5qp5ez5uSBJwa",
+      "address": "FCiJLAZd28MNbSFTCqkBR1iFWcngutemqePio8wqFE44",
+      "name": "FRONTIER / SOL",
+      "dex": "raydium-clmm",
+      "baseToken": {
+        "address": "58QyXQ1UDgHh64EiTsCeevVM9cLPqBDNf3qZE6EdfUhZ",
+        "name": "AI Frontier",
+        "symbol": "FRONTIER",
+        "imageUrl": "missing_large.png",
+        "coingeckoCoinId": "ai-frontier"
+      },
+      "quoteToken": {
+        "address": "So11111111111111111111111111111111111111112",
+        "name": "Wrapped SOL",
+        "symbol": "SOL",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/21629/large/solana.jpg?1696520989",
+        "coingeckoCoinId": "wrapped-solana"
+      },
+      "createdAt": "2026-10-15T18:26:00Z"
+    },
+    {
+      "address": "J7mEHdBtAKGUsfiGnk3bL9cRVxqqcqx4HTxXb4wNnrsk",
+      "name": "ANT / USDC",
+      "dex": "orca",
+      "baseToken": {
+        "address": "ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe",
+        "name": "Anthropic - Backpack Securities",
+        "symbol": "ANT",
+        "imageUrl": null,
+        "coingeckoCoinId": null
+      },
+      "quoteToken": {
+        "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "name": "USD Coin",
+        "symbol": "USDC",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
+        "coingeckoCoinId": "usd-coin"
+      },
+      "createdAt": "2026-11-19T16:01:38Z"
+    },
+    {
+      "address": "CoygHXk32RaSZqH9yQ7vMEm1xLtbk9idhDDjJzEM52FY",
+      "name": "UGR / USDC",
+      "dex": "raydium-clmm",
+      "baseToken": {
+        "address": "8UVNA83qYXLSvgjrXpoQ9YLDwnTXc8cP2hDmyK5JBUGR",
+        "name": "UNITED GOLD RESERVE",
+        "symbol": "UGR",
+        "imageUrl": "https://assets.geckoterminal.com/lv0355uch1mbd1t6gr3jychagroz",
+        "coingeckoCoinId": null
+      },
+      "quoteToken": {
+        "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "name": "USD Coin",
+        "symbol": "USDC",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
+        "coingeckoCoinId": "usd-coin"
+      },
+      "createdAt": "2026-12-11T04:42:59Z"
+    },
+    {
+      "address": "31KrYUDzgEQhEgr1JSNVfHAknWACcF97CtUaU8enKQsy",
+      "name": "HYPE / SOL",
+      "dex": "orca",
+      "baseToken": {
+        "address": "98sMhvDwXj1RQi5c5Mndm3vPe9cBqPrbLaufMXFNMh5g",
+        "name": "HYPE",
+        "symbol": "HYPE",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/68481/large/hype.png?1755878697",
+        "coingeckoCoinId": "wormhole-bridged-hype"
+      },
+      "quoteToken": {
+        "address": "So11111111111111111111111111111111111111112",
+        "name": "Wrapped SOL",
+        "symbol": "SOL",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/21629/large/solana.jpg?1696520989",
+        "coingeckoCoinId": "wrapped-solana"
+      },
+      "createdAt": "2025-10-18T01:52:31Z"
+    },
+    {
+      "address": "ApoSSiAFFxLYtRoDxCQsm8aagxeaqDARSG3F8ksNneze",
       "name": "ZEC / USDC",
-      "dex": "humidifi",
+      "dex": "zerofi",
       "baseToken": {
         "address": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
         "name": "Zcash",
@@ -1366,18 +1326,58 @@
         "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
         "coingeckoCoinId": "usd-coin"
       },
-      "createdAt": "2026-05-01T00:03:05Z"
+      "createdAt": "2026-06-16T19:50:04Z"
     },
     {
-      "address": "2uF4Xh61rDwxnG9woyxsVQP7zuA6kLFpb3NvnRQeoiSd",
-      "name": "PUMP / USDC",
-      "dex": "pumpswap",
+      "address": "DzETJaq3rJjs7sfMrMGFvDUSZW5hrHjMVmuez3CDh17x",
+      "name": "HBAR / SOL",
+      "dex": "raydium-clmm",
       "baseToken": {
-        "address": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
-        "name": "Pump",
-        "symbol": "PUMP",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/67164/large/pump.jpg?1751949376",
-        "coingeckoCoinId": "pump-fun"
+        "address": "Bg6iQeFebAaHtWAPHcFX7w6m26naqZ7XED1EUzu9ZKcu",
+        "name": "Hedera",
+        "symbol": "HBAR",
+        "imageUrl": "https://assets.geckoterminal.com/ttu88e5tvb0suzgtz0rght9r6gzq",
+        "coingeckoCoinId": null
+      },
+      "quoteToken": {
+        "address": "So11111111111111111111111111111111111111112",
+        "name": "Wrapped SOL",
+        "symbol": "SOL",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/21629/large/solana.jpg?1696520989",
+        "coingeckoCoinId": "wrapped-solana"
+      },
+      "createdAt": "2026-12-11T00:53:01Z"
+    },
+    {
+      "address": "2uoKbPEidR7KAMYtY4x7xdkHXWqYib5k4CutJauSL3Mc",
+      "name": "JitoSOL / SOL 0.01%",
+      "dex": "raydium-clmm",
+      "baseToken": {
+        "address": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+        "name": "Jito Staked SOL",
+        "symbol": "JitoSOL",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/28046/large/JitoSOL_Token_Logo_Green.png?1779807693",
+        "coingeckoCoinId": "jito-staked-sol"
+      },
+      "quoteToken": {
+        "address": "So11111111111111111111111111111111111111112",
+        "name": "Wrapped SOL",
+        "symbol": "SOL",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/21629/large/solana.jpg?1696520989",
+        "coingeckoCoinId": "wrapped-solana"
+      },
+      "createdAt": "2024-02-08T02:04:35Z"
+    },
+    {
+      "address": "GxgCVoHKS4yWz2DqYML2vgXDLVHCwGSy76MMjbKejnZk",
+      "name": "GOOGLx / USDC",
+      "dex": "orca",
+      "baseToken": {
+        "address": "XsCPL9dNWBMvFtTmwcCA5v3xWPSMEBCszbQdiLLq6aN",
+        "name": "Alphabet xStock",
+        "symbol": "GOOGLx",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/55610/large/Ticker_GOOG__Company_Name_Alphabet_Inc.__size_200x200_2x.png?1746858803",
+        "coingeckoCoinId": "alphabet-xstock"
       },
       "quoteToken": {
         "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
@@ -1386,7 +1386,27 @@
         "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
         "coingeckoCoinId": "usd-coin"
       },
-      "createdAt": "2026-05-01T00:00:00Z"
+      "createdAt": "2026-10-07T12:38:01Z"
+    },
+    {
+      "address": "6PNdVxyeVfiCJgPWuMTimAijwThPc77Qryzohe4cQid6",
+      "name": "GOTF / USDC",
+      "dex": "raydium-clmm",
+      "baseToken": {
+        "address": "CnTXXHwtceexRZKtHdN8zjC4yBptAFUGBZKC2wGXGotF",
+        "name": "GOTF",
+        "symbol": "GOTF",
+        "imageUrl": "https://assets.geckoterminal.com/rzj20tcr9cdi4d7osiyg7vs2gbbl",
+        "coingeckoCoinId": null
+      },
+      "quoteToken": {
+        "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "name": "USD Coin",
+        "symbol": "USDC",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
+        "coingeckoCoinId": "usd-coin"
+      },
+      "createdAt": "2026-12-11T04:37:36Z"
     },
     {
       "address": "7DyH4hFA9KY2Uf3ZC2fUGP9ATsLqAEq3pUpyJPA2Mjft",
@@ -1429,84 +1449,24 @@
       "createdAt": "2026-09-22T18:00:55Z"
     },
     {
-      "address": "8Md1op47WS2gUbddVMHF4HnoRcenjWGqQCc2uocVKpqR",
-      "name": "SPCX / ANT",
+      "address": "81GpCm4d13y8TozYtThabuSCLQN2o3bbrvDogXFPn8sA",
+      "name": "HYPE / SOL",
       "dex": "meteora",
       "baseToken": {
-        "address": "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
-        "name": "SpaceX - Backpack Securities",
-        "symbol": "SPCX",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/102173747/large/HbrI04tM_400x400.jpg?1781237061",
-        "coingeckoCoinId": "spacex-backpack-securities"
+        "address": "98sMhvDwXj1RQi5c5Mndm3vPe9cBqPrbLaufMXFNMh5g",
+        "name": "HYPE",
+        "symbol": "HYPE",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/68481/large/hype.png?1755878697",
+        "coingeckoCoinId": "wormhole-bridged-hype"
       },
       "quoteToken": {
-        "address": "ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe",
-        "name": "Anthropic - Backpack Securities",
-        "symbol": "ANT",
-        "imageUrl": null,
-        "coingeckoCoinId": null
+        "address": "So11111111111111111111111111111111111111112",
+        "name": "Wrapped SOL",
+        "symbol": "SOL",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/21629/large/solana.jpg?1696520989",
+        "coingeckoCoinId": "wrapped-solana"
       },
-      "createdAt": "2026-11-30T18:27:54Z"
-    },
-    {
-      "address": "8Xx3VeN92DsZksHs2nXMiJUcR5JBofqmbXqacoeUTj2g",
-      "name": "NVDAx / USDC",
-      "dex": "meteora",
-      "baseToken": {
-        "address": "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh",
-        "name": "NVIDIA xStock",
-        "symbol": "NVDAx",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/55633/large/Ticker_NVDA__Company_Name_NVIDIA_Corp__size_200x200_2x.png?1746862704",
-        "coingeckoCoinId": "nvidia-xstock"
-      },
-      "quoteToken": {
-        "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
-        "name": "USD Coin",
-        "symbol": "USDC",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
-        "coingeckoCoinId": "usd-coin"
-      },
-      "createdAt": "2026-02-18T16:52:39Z"
-    },
-    {
-      "address": "7Hvt1uyg9c6N7oUMujfpmenswfM25zmZPLPe2XGFpAct",
-      "name": "OPENAI / USDC",
-      "dex": "raydium-clmm",
-      "baseToken": {
-        "address": "PreweJYECqtQwBtpxHL171nL2K6umo692gTm7Q3rpgF",
-        "name": "OpenAI PreStocks",
-        "symbol": "OPENAI",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/69480/large/openai.png?1758716318",
-        "coingeckoCoinId": "openai-prestocks-2"
-      },
-      "quoteToken": {
-        "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
-        "name": "USD Coin",
-        "symbol": "USDC",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
-        "coingeckoCoinId": "usd-coin"
-      },
-      "createdAt": "2026-11-06T16:58:01Z"
-    },
-    {
-      "address": "GxgCVoHKS4yWz2DqYML2vgXDLVHCwGSy76MMjbKejnZk",
-      "name": "GOOGLx / USDC",
-      "dex": "orca",
-      "baseToken": {
-        "address": "XsCPL9dNWBMvFtTmwcCA5v3xWPSMEBCszbQdiLLq6aN",
-        "name": "Alphabet xStock",
-        "symbol": "GOOGLx",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/55610/large/Ticker_GOOG__Company_Name_Alphabet_Inc.__size_200x200_2x.png?1746858803",
-        "coingeckoCoinId": "alphabet-xstock"
-      },
-      "quoteToken": {
-        "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
-        "name": "USD Coin",
-        "symbol": "USDC",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
-        "coingeckoCoinId": "usd-coin"
-      },
-      "createdAt": "2026-10-07T12:38:01Z"
+      "createdAt": "2025-10-10T19:58:00Z"
     },
     {
       "address": "89H89zom8X3x52soiNLhscxSP1WWfsGLMj8LABUxsAJg",
@@ -1529,6 +1489,66 @@
       "createdAt": "2026-12-09T21:41:45Z"
     },
     {
+      "address": "2uF4Xh61rDwxnG9woyxsVQP7zuA6kLFpb3NvnRQeoiSd",
+      "name": "PUMP / USDC",
+      "dex": "pumpswap",
+      "baseToken": {
+        "address": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
+        "name": "Pump",
+        "symbol": "PUMP",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/67164/large/pump.jpg?1751949376",
+        "coingeckoCoinId": "pump-fun"
+      },
+      "quoteToken": {
+        "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "name": "USD Coin",
+        "symbol": "USDC",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
+        "coingeckoCoinId": "usd-coin"
+      },
+      "createdAt": "2026-05-01T00:00:00Z"
+    },
+    {
+      "address": "6fteKNvMdv7tYmBoJHhj1jx6rHcEwC6RdSEmVpyS613J",
+      "name": "syrupUSDC / USDC",
+      "dex": "orca",
+      "baseToken": {
+        "address": "AvZZF1YaZDziPY2RCK4oJrRVrbN3mTD9NL24hPeaZeUj",
+        "name": "Syrup USDC",
+        "symbol": "syrupUSDC",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/54658/large/syrupUSDC.png?1790836003",
+        "coingeckoCoinId": "syrupusdc"
+      },
+      "quoteToken": {
+        "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "name": "USD Coin",
+        "symbol": "USDC",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
+        "coingeckoCoinId": "usd-coin"
+      },
+      "createdAt": "2025-05-28T13:21:28Z"
+    },
+    {
+      "address": "GYqHjuDzTiw7i52Xv1qohDE6eJr6eSZpsrBVikGZyaFV",
+      "name": "CRCLx / USDC",
+      "dex": "raydium-clmm",
+      "baseToken": {
+        "address": "XsueG8BtpquVJX9LVLLEGuViXUungE6WmK5YZ3p3bd1",
+        "name": "Circle xStock",
+        "symbol": "CRCLx",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/66918/large/CRCLx.png?1751052233",
+        "coingeckoCoinId": "circle-xstock"
+      },
+      "quoteToken": {
+        "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "name": "USD Coin",
+        "symbol": "USDC",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
+        "coingeckoCoinId": "usd-coin"
+      },
+      "createdAt": "2026-02-11T12:03:53Z"
+    },
+    {
       "address": "QAuuVfhgscPGHmC2RegqEkV1ZCjfDatvmDbdyBtYbUA",
       "name": "ANT / USDC",
       "dex": "zerofi",
@@ -1549,155 +1569,15 @@
       "createdAt": "2026-11-19T17:23:24Z"
     },
     {
-      "address": "AfrddTGYwCVEQB1gxCAhR8i48o6qtxYqksdVkeLudEhg",
-      "name": "STONK / SOL",
-      "dex": "orca",
+      "address": "1EZ9JtLTgvYYSqkYsmT2ai5EWrd4Ua7Ea7ADy2nN3PH",
+      "name": "MOONCAT / WBTC",
+      "dex": "pumpswap",
       "baseToken": {
-        "address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
-        "name": "STONK",
-        "symbol": "STONK",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/102175239/large/tscmgapqpfx5j4hu8gbs3aj85s7a.?1785895603",
-        "coingeckoCoinId": "stonk-3"
-      },
-      "quoteToken": {
-        "address": "So11111111111111111111111111111111111111112",
-        "name": "Wrapped SOL",
-        "symbol": "SOL",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/21629/large/solana.jpg?1696520989",
-        "coingeckoCoinId": "wrapped-solana"
-      },
-      "createdAt": "2026-08-05T03:58:13Z"
-    },
-    {
-      "address": "GTP4qcAMXoWzxC7rE7rmSHw5jW5hYpQxvoLjhYegqizd",
-      "name": "NIGHT / SOL",
-      "dex": "raydium-clmm",
-      "baseToken": {
-        "address": "GBBvCj3j3G9EknyZ2dmySd6EuawZWoCvfb96XvZKPS6T",
-        "name": "Midnight",
-        "symbol": "NIGHT",
-        "imageUrl": "https://assets.geckoterminal.com/6z5h6e3r1w5y5eh5bqwrt1kiube2",
+        "address": "HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH",
+        "name": "MOONCAT",
+        "symbol": "MOONCAT",
+        "imageUrl": "https://assets.geckoterminal.com/8xe85ub5rkyoua8stvci080tz52d",
         "coingeckoCoinId": null
-      },
-      "quoteToken": {
-        "address": "So11111111111111111111111111111111111111112",
-        "name": "Wrapped SOL",
-        "symbol": "SOL",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/21629/large/solana.jpg?1696520989",
-        "coingeckoCoinId": "wrapped-solana"
-      },
-      "createdAt": "2026-12-05T13:29:23Z"
-    },
-    {
-      "address": "4fuUiYxTQ6QCrdSq9ouBYcTM7bqSwYTSyLueGZLTy4T4",
-      "name": "USDC / USDT",
-      "dex": "orca",
-      "baseToken": {
-        "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
-        "name": "USD Coin",
-        "symbol": "USDC",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
-        "coingeckoCoinId": "usd-coin"
-      },
-      "quoteToken": {
-        "address": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
-        "name": "USDT",
-        "symbol": "USDT",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/325/large/Tether.png?1696501661",
-        "coingeckoCoinId": "tether"
-      },
-      "createdAt": "2026-05-01T00:01:48Z"
-    },
-    {
-      "address": "BofA2ViUSudPBTUms2KRuG6AHNeMawjNfwqTJDgx5BKW",
-      "name": "PUMP / SOL",
-      "dex": "orca",
-      "baseToken": {
-        "address": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
-        "name": "Pump",
-        "symbol": "PUMP",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/67164/large/pump.jpg?1751949376",
-        "coingeckoCoinId": "pump-fun"
-      },
-      "quoteToken": {
-        "address": "So11111111111111111111111111111111111111112",
-        "name": "Wrapped SOL",
-        "symbol": "SOL",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/21629/large/solana.jpg?1696520989",
-        "coingeckoCoinId": "wrapped-solana"
-      },
-      "createdAt": "2026-05-01T00:00:00Z"
-    },
-    {
-      "address": "2AXXcN6oN9bBT5owwmTH53C7QHUXvhLeu718Kqt8rvY2",
-      "name": "RAY / SOL 0.05%",
-      "dex": "raydium-clmm",
-      "baseToken": {
-        "address": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
-        "name": "Raydium",
-        "symbol": "RAY",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/13928/large/PSigc4ie_400x400.jpg?1696513668",
-        "coingeckoCoinId": "raydium"
-      },
-      "quoteToken": {
-        "address": "So11111111111111111111111111111111111111112",
-        "name": "Wrapped SOL",
-        "symbol": "SOL",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/21629/large/solana.jpg?1696520989",
-        "coingeckoCoinId": "wrapped-solana"
-      },
-      "createdAt": "2026-05-01T00:00:00Z"
-    },
-    {
-      "address": "GR2Fb1RPzX6xqwFEx1TF3hNAuckDhxvG21Vqf2yNz5JL",
-      "name": "Poppy / SOL",
-      "dex": "pumpswap",
-      "baseToken": {
-        "address": "6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8",
-        "name": "Justice For Poppy",
-        "symbol": "Poppy",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/102180577/large/hkm10wz4mnqv77iqnqjk7n7iz0kz.?1796735867",
-        "coingeckoCoinId": "justice-for-poppy"
-      },
-      "quoteToken": {
-        "address": "So11111111111111111111111111111111111111112",
-        "name": "Wrapped SOL",
-        "symbol": "SOL",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/21629/large/solana.jpg?1696520989",
-        "coingeckoCoinId": "wrapped-solana"
-      },
-      "createdAt": "2026-12-07T15:25:48Z"
-    },
-    {
-      "address": "4XhCWxdmoRrUX4Kde4RQ2bmWWgNLur5DQJn9Jzt8pN3e",
-      "name": "SPCX / USDC",
-      "dex": "orca",
-      "baseToken": {
-        "address": "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
-        "name": "SpaceX - Backpack Securities",
-        "symbol": "SPCX",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/102173747/large/HbrI04tM_400x400.jpg?1781237061",
-        "coingeckoCoinId": "spacex-backpack-securities"
-      },
-      "quoteToken": {
-        "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
-        "name": "USD Coin",
-        "symbol": "USDC",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
-        "coingeckoCoinId": "usd-coin"
-      },
-      "createdAt": "2026-10-08T07:40:28Z"
-    },
-    {
-      "address": "ctAdHpqLb6XFdKMjhKHRnv28uP6pe3f66ABUDv7CKhG",
-      "name": "QEPE / WBTC",
-      "dex": "pumpswap",
-      "baseToken": {
-        "address": "A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL",
-        "name": "Quantum Pepe",
-        "symbol": "QEPE",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/102180650/large/sw0fw9thlxak2tzzevt84bio2smz.?1796974878",
-        "coingeckoCoinId": "quantum-pepe"
       },
       "quoteToken": {
         "address": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
@@ -1706,67 +1586,27 @@
         "imageUrl": "https://coin-images.coingecko.com/coins/images/23004/large/WBTC_wh_small.png?1696522299",
         "coingeckoCoinId": "wrapped-btc-wormhole"
       },
-      "createdAt": "2026-12-09T23:20:45Z"
+      "createdAt": "2026-12-11T01:02:09Z"
     },
     {
-      "address": "BxRhW4q1wTRwJkJ1C4NR4yJCRL2uusoju4g1bVenspZK",
-      "name": "MPLX / SOL",
-      "dex": "raydium-clmm",
+      "address": "8Md1op47WS2gUbddVMHF4HnoRcenjWGqQCc2uocVKpqR",
+      "name": "SPCX / ANT",
+      "dex": "meteora",
       "baseToken": {
-        "address": "METAewgxyPbgwsseH8T16a39CQ5VyVxZi9zXiDPY18m",
-        "name": "Metaplex Token",
-        "symbol": "MPLX",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/27344/large/mplx.png?1696526391",
-        "coingeckoCoinId": "metaplex"
+        "address": "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
+        "name": "SpaceX - Backpack Securities",
+        "symbol": "SPCX",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/102173747/large/HbrI04tM_400x400.jpg?1781237061",
+        "coingeckoCoinId": "spacex-backpack-securities"
       },
       "quoteToken": {
-        "address": "So11111111111111111111111111111111111111112",
-        "name": "Wrapped SOL",
-        "symbol": "SOL",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/21629/large/solana.jpg?1696520989",
-        "coingeckoCoinId": "wrapped-solana"
-      },
-      "createdAt": "2025-10-20T21:26:00Z"
-    },
-    {
-      "address": "2uoKbPEidR7KAMYtY4x7xdkHXWqYib5k4CutJauSL3Mc",
-      "name": "JitoSOL / SOL 0.01%",
-      "dex": "raydium-clmm",
-      "baseToken": {
-        "address": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
-        "name": "Jito Staked SOL",
-        "symbol": "JitoSOL",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/28046/large/JitoSOL_Token_Logo_Green.png?1779807693",
-        "coingeckoCoinId": "jito-staked-sol"
-      },
-      "quoteToken": {
-        "address": "So11111111111111111111111111111111111111112",
-        "name": "Wrapped SOL",
-        "symbol": "SOL",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/21629/large/solana.jpg?1696520989",
-        "coingeckoCoinId": "wrapped-solana"
-      },
-      "createdAt": "2024-02-08T02:04:35Z"
-    },
-    {
-      "address": "9CmRkatTTcNZWHynYbCUV1SsiXvYqy73U7U1UXpagM97",
-      "name": "KAS / SOL",
-      "dex": "raydium-clmm",
-      "baseToken": {
-        "address": "B9qp971dNtPCzmn8jV6LQDjscqeo1pXXGQKhL9Hh6Woc",
-        "name": "Kaspa",
-        "symbol": "KAS",
-        "imageUrl": "https://assets.geckoterminal.com/p2hv40pssem6bsr9k9crg1o0rs26",
+        "address": "ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe",
+        "name": "Anthropic - Backpack Securities",
+        "symbol": "ANT",
+        "imageUrl": null,
         "coingeckoCoinId": null
       },
-      "quoteToken": {
-        "address": "So11111111111111111111111111111111111111112",
-        "name": "Wrapped SOL",
-        "symbol": "SOL",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/21629/large/solana.jpg?1696520989",
-        "coingeckoCoinId": "wrapped-solana"
-      },
-      "createdAt": "2026-12-10T05:02:13Z"
+      "createdAt": "2026-11-30T18:27:54Z"
     },
     {
       "address": "5uTwG3y3F5cx4YkodgTjWEHDrX5HDKZ5bZZ72x8eQ6zE",
@@ -1789,35 +1629,15 @@
       "createdAt": "2023-12-24T04:10:28Z"
     },
     {
-      "address": "6a3m2EgFFKfsFuQtP4LJJXPcAe3TQYXNyHUjjZpUxYgd",
-      "name": "JLP / SOL",
-      "dex": "orca",
+      "address": "6CcaffJkS4tCaNEgcgVeiEJ6YXiqFfMTwqW4SKtwpfpS",
+      "name": "ZEC / USDC",
+      "dex": "zerofi",
       "baseToken": {
-        "address": "27G8MtK7VtTcCHkpASjSDdkWWYfoqT6ggEuKidVJidD4",
-        "name": "Jupiter Perps LP",
-        "symbol": "JLP",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/33094/large/jlp.png?1700631386",
-        "coingeckoCoinId": "jupiter-perpetuals-liquidity-provider-token"
-      },
-      "quoteToken": {
-        "address": "So11111111111111111111111111111111111111112",
-        "name": "Wrapped SOL",
-        "symbol": "SOL",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/21629/large/solana.jpg?1696520989",
-        "coingeckoCoinId": "wrapped-solana"
-      },
-      "createdAt": "2026-05-01T00:00:03Z"
-    },
-    {
-      "address": "ANCx141SujgVdbKz9NTEH8F38qWsnyyXsVju64aU3qLB",
-      "name": "HYPE / USDC",
-      "dex": "meteora",
-      "baseToken": {
-        "address": "98sMhvDwXj1RQi5c5Mndm3vPe9cBqPrbLaufMXFNMh5g",
-        "name": "HYPE",
-        "symbol": "HYPE",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/68481/large/hype.png?1755878697",
-        "coingeckoCoinId": "wormhole-bridged-hype"
+        "address": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+        "name": "Zcash",
+        "symbol": "ZEC",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/70472/large/zcash.png?1762156993",
+        "coingeckoCoinId": "omnibridge-bridged-zcash-solana"
       },
       "quoteToken": {
         "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
@@ -1826,7 +1646,167 @@
         "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
         "coingeckoCoinId": "usd-coin"
       },
-      "createdAt": "2026-05-01T00:01:13Z"
+      "createdAt": "2026-09-13T17:43:11Z"
+    },
+    {
+      "address": "BxRhW4q1wTRwJkJ1C4NR4yJCRL2uusoju4g1bVenspZK",
+      "name": "MPLX / SOL",
+      "dex": "raydium-clmm",
+      "baseToken": {
+        "address": "METAewgxyPbgwsseH8T16a39CQ5VyVxZi9zXiDPY18m",
+        "name": "Metaplex Token",
+        "symbol": "MPLX",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/27344/large/mplx.png?1696526391",
+        "coingeckoCoinId": "metaplex"
+      },
+      "quoteToken": {
+        "address": "So11111111111111111111111111111111111111112",
+        "name": "Wrapped SOL",
+        "symbol": "SOL",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/21629/large/solana.jpg?1696520989",
+        "coingeckoCoinId": "wrapped-solana"
+      },
+      "createdAt": "2025-10-20T21:26:00Z"
+    },
+    {
+      "address": "8WFduUYU7iX94E3ZMejpTXi5TadKh9j5qp5ez5uSBJwa",
+      "name": "ZEC / USDC",
+      "dex": "humidifi",
+      "baseToken": {
+        "address": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+        "name": "Zcash",
+        "symbol": "ZEC",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/70472/large/zcash.png?1762156993",
+        "coingeckoCoinId": "omnibridge-bridged-zcash-solana"
+      },
+      "quoteToken": {
+        "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "name": "USD Coin",
+        "symbol": "USDC",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
+        "coingeckoCoinId": "usd-coin"
+      },
+      "createdAt": "2026-05-01T00:03:05Z"
+    },
+    {
+      "address": "4tJW2axbTxtT6nKbjB5pZwePtW84cB7E1B6tdCCLGfrC",
+      "name": "hyUSD / USDC",
+      "dex": "orca",
+      "baseToken": {
+        "address": "5YMkXAYccHSGnHn9nob9xEvv6Pvka9DZWH7nTbotTu9E",
+        "name": "hyUSD",
+        "symbol": "hyUSD",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/69284/large/hyusd.png?1758096429",
+        "coingeckoCoinId": "hylo-usd"
+      },
+      "quoteToken": {
+        "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "name": "USD Coin",
+        "symbol": "USDC",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
+        "coingeckoCoinId": "usd-coin"
+      },
+      "createdAt": "2025-10-29T10:31:23Z"
+    },
+    {
+      "address": "BofA2ViUSudPBTUms2KRuG6AHNeMawjNfwqTJDgx5BKW",
+      "name": "PUMP / SOL",
+      "dex": "orca",
+      "baseToken": {
+        "address": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
+        "name": "Pump",
+        "symbol": "PUMP",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/67164/large/pump.jpg?1751949376",
+        "coingeckoCoinId": "pump-fun"
+      },
+      "quoteToken": {
+        "address": "So11111111111111111111111111111111111111112",
+        "name": "Wrapped SOL",
+        "symbol": "SOL",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/21629/large/solana.jpg?1696520989",
+        "coingeckoCoinId": "wrapped-solana"
+      },
+      "createdAt": "2026-05-01T00:00:00Z"
+    },
+    {
+      "address": "AfrddTGYwCVEQB1gxCAhR8i48o6qtxYqksdVkeLudEhg",
+      "name": "STONK / SOL",
+      "dex": "orca",
+      "baseToken": {
+        "address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+        "name": "STONK",
+        "symbol": "STONK",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/102175239/large/tscmgapqpfx5j4hu8gbs3aj85s7a.?1785895603",
+        "coingeckoCoinId": "stonk-3"
+      },
+      "quoteToken": {
+        "address": "So11111111111111111111111111111111111111112",
+        "name": "Wrapped SOL",
+        "symbol": "SOL",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/21629/large/solana.jpg?1696520989",
+        "coingeckoCoinId": "wrapped-solana"
+      },
+      "createdAt": "2026-08-05T03:58:13Z"
+    },
+    {
+      "address": "2AXXcN6oN9bBT5owwmTH53C7QHUXvhLeu718Kqt8rvY2",
+      "name": "RAY / SOL 0.05%",
+      "dex": "raydium-clmm",
+      "baseToken": {
+        "address": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
+        "name": "Raydium",
+        "symbol": "RAY",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/13928/large/PSigc4ie_400x400.jpg?1696513668",
+        "coingeckoCoinId": "raydium"
+      },
+      "quoteToken": {
+        "address": "So11111111111111111111111111111111111111112",
+        "name": "Wrapped SOL",
+        "symbol": "SOL",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/21629/large/solana.jpg?1696520989",
+        "coingeckoCoinId": "wrapped-solana"
+      },
+      "createdAt": "2026-05-01T00:00:00Z"
+    },
+    {
+      "address": "4XhCWxdmoRrUX4Kde4RQ2bmWWgNLur5DQJn9Jzt8pN3e",
+      "name": "SPCX / USDC",
+      "dex": "orca",
+      "baseToken": {
+        "address": "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
+        "name": "SpaceX - Backpack Securities",
+        "symbol": "SPCX",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/102173747/large/HbrI04tM_400x400.jpg?1781237061",
+        "coingeckoCoinId": "spacex-backpack-securities"
+      },
+      "quoteToken": {
+        "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "name": "USD Coin",
+        "symbol": "USDC",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
+        "coingeckoCoinId": "usd-coin"
+      },
+      "createdAt": "2026-10-08T07:40:28Z"
+    },
+    {
+      "address": "8aDaBQkTrS6HVMjyc6EZebgdiaXhLYGriDWKWWp1NpFF",
+      "name": "TSLAx / USDC",
+      "dex": "raydium-clmm",
+      "baseToken": {
+        "address": "XsDoVfqeBukxuZHWhdvWHBhgEHjGNst4MLodqsJHzoB",
+        "name": "Tesla xStock",
+        "symbol": "TSLAx",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/55638/large/Ticker_TSLA__Company_Name_Tesla_Inc.__size_200x200_2x.png?1746863299",
+        "coingeckoCoinId": "tesla-xstock"
+      },
+      "quoteToken": {
+        "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "name": "USD Coin",
+        "symbol": "USDC",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
+        "coingeckoCoinId": "usd-coin"
+      },
+      "createdAt": "2026-02-11T11:43:11Z"
     },
     {
       "address": "C1MgLojNLWBKADvu9BHdtgzz1oZX4dZ5zGdGcgvvW8Wz",
@@ -1849,164 +1829,64 @@
       "createdAt": "2026-05-01T00:00:03Z"
     },
     {
-      "address": "3bC2e2RxcfvF9oP22LvbaNsVwoS2T98q6ErCRoayQYdq",
-      "name": "jellyjelly / SOL",
-      "dex": "raydium",
-      "baseToken": {
-        "address": "FeR8VBqNRSUD5NtXAj2n3j1dAHkZHfyDktKuLXD4pump",
-        "name": "jelly-my-jelly",
-        "symbol": "jellyjelly",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/54087/large/jellyjelly-logo.webp?1738218050",
-        "coingeckoCoinId": "jelly-my-jelly"
-      },
-      "quoteToken": {
-        "address": "So11111111111111111111111111111111111111112",
-        "name": "Wrapped SOL",
-        "symbol": "SOL",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/21629/large/solana.jpg?1696520989",
-        "coingeckoCoinId": "wrapped-solana"
-      },
-      "createdAt": "2026-05-01T00:01:50Z"
-    },
-    {
-      "address": "BZtgQEyS6eXUXicYPHecYQ7PybqodXQMvkjUbP4R8mUU",
-      "name": "USDC / USDT 0.01%",
+      "address": "9CmRkatTTcNZWHynYbCUV1SsiXvYqy73U7U1UXpagM97",
+      "name": "KAS / SOL",
       "dex": "raydium-clmm",
       "baseToken": {
-        "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
-        "name": "USD Coin",
-        "symbol": "USDC",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
-        "coingeckoCoinId": "usd-coin"
-      },
-      "quoteToken": {
-        "address": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
-        "name": "USDT",
-        "symbol": "USDT",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/325/large/Tether.png?1696501661",
-        "coingeckoCoinId": "tether"
-      },
-      "createdAt": "2026-05-01T00:00:59Z"
-    },
-    {
-      "address": "3C5YE97HADPDxZehYq9Cis8AXr9aNyrUsczKzE1nDbW9",
-      "name": "TRUMP / USDC",
-      "dex": "meteora",
-      "baseToken": {
-        "address": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
-        "name": "OFFICIAL TRUMP",
-        "symbol": "TRUMP",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/53746/large/trump.png?1737171561",
-        "coingeckoCoinId": "official-trump"
-      },
-      "quoteToken": {
-        "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
-        "name": "USD Coin",
-        "symbol": "USDC",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
-        "coingeckoCoinId": "usd-coin"
-      },
-      "createdAt": "2025-01-18T06:53:58Z"
-    },
-    {
-      "address": "B4PHSkL6CeZbxVqm1aUPQuVpc5ERFcaZj7u9dhtphmVX",
-      "name": "ACT / SOL",
-      "dex": "raydium",
-      "baseToken": {
-        "address": "GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump",
-        "name": "Act I : The AI Prophecy",
-        "symbol": "ACT",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/50984/large/ai_prophecy.jpg?1729653897",
-        "coingeckoCoinId": "act-i-the-ai-prophecy"
-      },
-      "quoteToken": {
-        "address": "So11111111111111111111111111111111111111112",
-        "name": "Wrapped SOL",
-        "symbol": "SOL",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/21629/large/solana.jpg?1696520989",
-        "coingeckoCoinId": "wrapped-solana"
-      },
-      "createdAt": "2024-10-19T11:36:39Z"
-    },
-    {
-      "address": "AQAGYQsdU853WAKhXM79CgNdoyhrRwXvYHX6qrDyC1FS",
-      "name": "USD1 / SOL",
-      "dex": "raydium-clmm",
-      "baseToken": {
-        "address": "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB",
-        "name": "World Liberty Financial USD",
-        "symbol": "USD1",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/54977/large/USD1_1000x1000_transparent.png?1749297002",
-        "coingeckoCoinId": "usd1-wlfi"
-      },
-      "quoteToken": {
-        "address": "So11111111111111111111111111111111111111112",
-        "name": "Wrapped SOL",
-        "symbol": "SOL",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/21629/large/solana.jpg?1696520989",
-        "coingeckoCoinId": "wrapped-solana"
-      },
-      "createdAt": "2025-09-18T07:21:03Z"
-    },
-    {
-      "address": "J7mEHdBtAKGUsfiGnk3bL9cRVxqqcqx4HTxXb4wNnrsk",
-      "name": "ANT / USDC",
-      "dex": "orca",
-      "baseToken": {
-        "address": "ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe",
-        "name": "Anthropic - Backpack Securities",
-        "symbol": "ANT",
-        "imageUrl": null,
+        "address": "B9qp971dNtPCzmn8jV6LQDjscqeo1pXXGQKhL9Hh6Woc",
+        "name": "Kaspa",
+        "symbol": "KAS",
+        "imageUrl": "https://assets.geckoterminal.com/p2hv40pssem6bsr9k9crg1o0rs26",
         "coingeckoCoinId": null
       },
       "quoteToken": {
-        "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
-        "name": "USD Coin",
-        "symbol": "USDC",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
-        "coingeckoCoinId": "usd-coin"
-      },
-      "createdAt": "2026-11-19T16:01:38Z"
-    },
-    {
-      "address": "GUWFT7bbLphGrcpAPnnEnBbe1uErv9e6LLC2qPx2wZy1",
-      "name": "BIRB / USDC",
-      "dex": "raydium-clmm",
-      "baseToken": {
-        "address": "G7vQWurMkMMm2dU3iZpXYFTHT9Biio4F4gZCrwFpKNwG",
-        "name": "Moonbirds",
-        "symbol": "BIRB",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/69732/large/birb-logo.jpg?1759413928",
-        "coingeckoCoinId": "moonbirds"
-      },
-      "quoteToken": {
-        "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
-        "name": "USD Coin",
-        "symbol": "USDC",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
-        "coingeckoCoinId": "usd-coin"
-      },
-      "createdAt": "2026-05-01T00:00:04Z"
-    },
-    {
-      "address": "3AVWFgZ2urZH62b7Lh7nSGjgymrmdb8N9LELvJ6vDmoN",
-      "name": "ETCHY / SOL",
-      "dex": "meteora",
-      "baseToken": {
-        "address": "GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH",
-        "name": "Etchy",
-        "symbol": "ETCHY",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/102180579/large/kj31kwy7ksmwi31rgv3zz12nn7b2.?1796736466",
-        "coingeckoCoinId": "etchy"
-      },
-      "quoteToken": {
         "address": "So11111111111111111111111111111111111111112",
         "name": "Wrapped SOL",
         "symbol": "SOL",
         "imageUrl": "https://coin-images.coingecko.com/coins/images/21629/large/solana.jpg?1696520989",
         "coingeckoCoinId": "wrapped-solana"
       },
-      "createdAt": "2026-11-20T20:35:34Z"
+      "createdAt": "2026-12-10T05:02:13Z"
+    },
+    {
+      "address": "55BrDTCLWayM16GwrMEQU57o4PTm6ceF9wavSdNZcEiy",
+      "name": "WBTC / USDC",
+      "dex": "orca",
+      "baseToken": {
+        "address": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
+        "name": "Wrapped BTC (Wormhole)",
+        "symbol": "WBTC",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/23004/large/WBTC_wh_small.png?1696522299",
+        "coingeckoCoinId": "wrapped-btc-wormhole"
+      },
+      "quoteToken": {
+        "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "name": "USD Coin",
+        "symbol": "USDC",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
+        "coingeckoCoinId": "usd-coin"
+      },
+      "createdAt": "2023-07-05T14:38:01Z"
+    },
+    {
+      "address": "9R9nmGDRdLLwWjc9raRjaRoZZNXiXQBEPGFRj6SfSkPQ",
+      "name": "PYUSD / PRIME",
+      "dex": "orca",
+      "baseToken": {
+        "address": "2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo",
+        "name": "PayPal USD",
+        "symbol": "PYUSD",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/31212/large/PYUSD_Token_Logo_2x.png?1765987788",
+        "coingeckoCoinId": "paypal-usd"
+      },
+      "quoteToken": {
+        "address": "3b8X44fLF9ooXaUm3hhSgjpmVs6rZZ3pPoGnGahc3Uu7",
+        "name": "Prime",
+        "symbol": "PRIME",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/71002/large/Frame_427319702.png?1765093510",
+        "coingeckoCoinId": "hastra-prime"
+      },
+      "createdAt": "2026-06-03T11:20:00Z"
     },
     {
       "address": "HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8",
@@ -2029,62 +1909,202 @@
       "createdAt": "2026-10-27T19:13:28Z"
     },
     {
-      "address": "GMjGLWzvK75LPetrgAmdeXnvxc4fUuQPwJxeQqTDU1aG",
-      "name": "QQQx / USDC",
-      "dex": "raydium-clmm",
+      "address": "C8Gr6AUuq9hEdSYJzoEpNcdjpojPZwqG5MtQbeouNNwg",
+      "name": "JUP / SOL",
+      "dex": "meteora",
       "baseToken": {
-        "address": "Xs8S1uUs1zvS2p7iwtsG3b6fkhpvmwz4GYU3gWAmWHZ",
-        "name": "Nasdaq xStock",
-        "symbol": "QQQx",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/66696/large/QQQx.png?1750266952",
-        "coingeckoCoinId": "nasdaq-xstock"
+        "address": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+        "name": "Jupiter",
+        "symbol": "JUP",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/34188/large/jup.png?1704266489",
+        "coingeckoCoinId": "jupiter-exchange-solana"
       },
       "quoteToken": {
-        "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
-        "name": "USD Coin",
-        "symbol": "USDC",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
-        "coingeckoCoinId": "usd-coin"
-      },
-      "createdAt": "2026-05-01T00:03:44Z"
-    },
-    {
-      "address": "FfEJYz4hLLFe4KyNyKYCjvfhMfbtpLH3CXpcPe8nhmfy",
-      "name": "USDT / USDC",
-      "dex": "jup-lend-amm",
-      "baseToken": {
-        "address": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
-        "name": "USDT",
-        "symbol": "USDT",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/325/large/Tether.png?1696501661",
-        "coingeckoCoinId": "tether"
-      },
-      "quoteToken": {
-        "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
-        "name": "USD Coin",
-        "symbol": "USDC",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
-        "coingeckoCoinId": "usd-coin"
-      },
-      "createdAt": "2026-08-10T05:38:01Z"
-    },
-    {
-      "address": "CYbD9RaToYMtWKA7QZyoLahnHdWq553Vm62Lh6qWtuxq",
-      "name": "SOL / USDC",
-      "dex": "raydium-clmm",
-      "baseToken": {
         "address": "So11111111111111111111111111111111111111112",
         "name": "Wrapped SOL",
         "symbol": "SOL",
         "imageUrl": "https://coin-images.coingecko.com/coins/images/21629/large/solana.jpg?1696520989",
         "coingeckoCoinId": "wrapped-solana"
       },
+      "createdAt": "2024-03-19T03:11:43Z"
+    },
+    {
+      "address": "GUWFT7bbLphGrcpAPnnEnBbe1uErv9e6LLC2qPx2wZy1",
+      "name": "BIRB / USDC",
+      "dex": "raydium-clmm",
+      "baseToken": {
+        "address": "G7vQWurMkMMm2dU3iZpXYFTHT9Biio4F4gZCrwFpKNwG",
+        "name": "Moonbirds",
+        "symbol": "BIRB",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/69732/large/birb-logo.jpg?1759413928",
+        "coingeckoCoinId": "moonbirds"
+      },
       "quoteToken": {
         "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
         "name": "USD Coin",
         "symbol": "USDC",
         "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
         "coingeckoCoinId": "usd-coin"
+      },
+      "createdAt": "2026-05-01T00:00:04Z"
+    },
+    {
+      "address": "BoeMUkCLHchTD31HdXsbDExuZZfcUppSLpYtV3LZTH6U",
+      "name": "JitoSOL / SOL",
+      "dex": "meteora",
+      "baseToken": {
+        "address": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+        "name": "Jito Staked SOL",
+        "symbol": "JitoSOL",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/28046/large/JitoSOL_Token_Logo_Green.png?1779807693",
+        "coingeckoCoinId": "jito-staked-sol"
+      },
+      "quoteToken": {
+        "address": "So11111111111111111111111111111111111111112",
+        "name": "Wrapped SOL",
+        "symbol": "SOL",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/21629/large/solana.jpg?1696520989",
+        "coingeckoCoinId": "wrapped-solana"
+      },
+      "createdAt": "2024-03-19T03:11:43Z"
+    },
+    {
+      "address": "3C5YE97HADPDxZehYq9Cis8AXr9aNyrUsczKzE1nDbW9",
+      "name": "TRUMP / USDC",
+      "dex": "meteora",
+      "baseToken": {
+        "address": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
+        "name": "OFFICIAL TRUMP",
+        "symbol": "TRUMP",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/53746/large/trump.png?1737171561",
+        "coingeckoCoinId": "official-trump"
+      },
+      "quoteToken": {
+        "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "name": "USD Coin",
+        "symbol": "USDC",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
+        "coingeckoCoinId": "usd-coin"
+      },
+      "createdAt": "2025-01-18T06:53:58Z"
+    },
+    {
+      "address": "ANCx141SujgVdbKz9NTEH8F38qWsnyyXsVju64aU3qLB",
+      "name": "HYPE / USDC",
+      "dex": "meteora",
+      "baseToken": {
+        "address": "98sMhvDwXj1RQi5c5Mndm3vPe9cBqPrbLaufMXFNMh5g",
+        "name": "HYPE",
+        "symbol": "HYPE",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/68481/large/hype.png?1755878697",
+        "coingeckoCoinId": "wormhole-bridged-hype"
+      },
+      "quoteToken": {
+        "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "name": "USD Coin",
+        "symbol": "USDC",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
+        "coingeckoCoinId": "usd-coin"
+      },
+      "createdAt": "2026-05-01T00:01:13Z"
+    },
+    {
+      "address": "B4PHSkL6CeZbxVqm1aUPQuVpc5ERFcaZj7u9dhtphmVX",
+      "name": "ACT / SOL",
+      "dex": "raydium",
+      "baseToken": {
+        "address": "GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump",
+        "name": "Act I : The AI Prophecy",
+        "symbol": "ACT",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/50984/large/ai_prophecy.jpg?1729653897",
+        "coingeckoCoinId": "act-i-the-ai-prophecy"
+      },
+      "quoteToken": {
+        "address": "So11111111111111111111111111111111111111112",
+        "name": "Wrapped SOL",
+        "symbol": "SOL",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/21629/large/solana.jpg?1696520989",
+        "coingeckoCoinId": "wrapped-solana"
+      },
+      "createdAt": "2024-10-19T11:36:39Z"
+    },
+    {
+      "address": "A9RdNEf4T9x1eNPnEHFX1ABHS7J4e9kxBm43S3o5r9Kw",
+      "name": "USDG / ONYC",
+      "dex": "raydium-clmm",
+      "baseToken": {
+        "address": "2u1tszSeqZ3qBWF3uNGPFc8TzMk2tdiwknnRMWGWjGWH",
+        "name": "Global Dollar",
+        "symbol": "USDG",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/51281/large/GDN_USDG_Token_200x200.png?1730484111",
+        "coingeckoCoinId": "global-dollar"
+      },
+      "quoteToken": {
+        "address": "5Y8NV33Vv7WbnLfq3zBcKSdYPrk7g2KoiQoe7M2tcxp5",
+        "name": "Onchain Yield Coin",
+        "symbol": "ONYC",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/67072/large/3D_ONYC.png?1779524172",
+        "coingeckoCoinId": "onyc"
+      },
+      "createdAt": "2025-07-07T09:21:32Z"
+    },
+    {
+      "address": "4tgA77vUnDaTADqGJYhJYT1Qf8nnukxFGohoXR3tzPau",
+      "name": "JupUSD / USDC",
+      "dex": "orca",
+      "baseToken": {
+        "address": "JuprjznTrTSp2UFa3ZBUFgwdAmtZCq4MQCwysN55USD",
+        "name": "Jupiter USD",
+        "symbol": "JupUSD",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/70636/large/icon.png?1767003505",
+        "coingeckoCoinId": "jupusd"
+      },
+      "quoteToken": {
+        "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "name": "USD Coin",
+        "symbol": "USDC",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
+        "coingeckoCoinId": "usd-coin"
+      },
+      "createdAt": "2026-01-05T16:05:12Z"
+    },
+    {
+      "address": "HmgoG6HhVen7T9YkeTWGjSFgSC5UjR9gfyVMUzSTstGh",
+      "name": "PUMP / USDC",
+      "dex": "zerofi",
+      "baseToken": {
+        "address": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
+        "name": "Pump",
+        "symbol": "PUMP",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/67164/large/pump.jpg?1751949376",
+        "coingeckoCoinId": "pump-fun"
+      },
+      "quoteToken": {
+        "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "name": "USD Coin",
+        "symbol": "USDC",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
+        "coingeckoCoinId": "usd-coin"
+      },
+      "createdAt": "2026-10-23T05:16:46Z"
+    },
+    {
+      "address": "45ssPkUQs1ssbeDqxD2mZrMdJYAXF7GyQyhS5xDXuWC5",
+      "name": "PUMP / SOL",
+      "dex": "raydium-clmm",
+      "baseToken": {
+        "address": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
+        "name": "Pump",
+        "symbol": "PUMP",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/67164/large/pump.jpg?1751949376",
+        "coingeckoCoinId": "pump-fun"
+      },
+      "quoteToken": {
+        "address": "So11111111111111111111111111111111111111112",
+        "name": "Wrapped SOL",
+        "symbol": "SOL",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/21629/large/solana.jpg?1696520989",
+        "coingeckoCoinId": "wrapped-solana"
       },
       "createdAt": "2026-05-01T00:00:00Z"
     },
@@ -2109,15 +2129,15 @@
       "createdAt": "2024-11-23T01:56:02Z"
     },
     {
-      "address": "HmgoG6HhVen7T9YkeTWGjSFgSC5UjR9gfyVMUzSTstGh",
-      "name": "PUMP / USDC",
-      "dex": "zerofi",
+      "address": "8Xx3VeN92DsZksHs2nXMiJUcR5JBofqmbXqacoeUTj2g",
+      "name": "NVDAx / USDC",
+      "dex": "meteora",
       "baseToken": {
-        "address": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
-        "name": "Pump",
-        "symbol": "PUMP",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/67164/large/pump.jpg?1751949376",
-        "coingeckoCoinId": "pump-fun"
+        "address": "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh",
+        "name": "NVIDIA xStock",
+        "symbol": "NVDAx",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/55633/large/Ticker_NVDA__Company_Name_NVIDIA_Corp__size_200x200_2x.png?1746862704",
+        "coingeckoCoinId": "nvidia-xstock"
       },
       "quoteToken": {
         "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
@@ -2126,38 +2146,38 @@
         "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
         "coingeckoCoinId": "usd-coin"
       },
-      "createdAt": "2026-10-23T05:16:46Z"
+      "createdAt": "2026-02-18T16:52:39Z"
     },
     {
-      "address": "C8Gr6AUuq9hEdSYJzoEpNcdjpojPZwqG5MtQbeouNNwg",
-      "name": "JUP / SOL",
-      "dex": "meteora",
+      "address": "ctAdHpqLb6XFdKMjhKHRnv28uP6pe3f66ABUDv7CKhG",
+      "name": "QEPE / WBTC",
+      "dex": "pumpswap",
       "baseToken": {
-        "address": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
-        "name": "Jupiter",
-        "symbol": "JUP",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/34188/large/jup.png?1704266489",
-        "coingeckoCoinId": "jupiter-exchange-solana"
+        "address": "A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL",
+        "name": "Quantum Pepe",
+        "symbol": "QEPE",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/102180650/large/sw0fw9thlxak2tzzevt84bio2smz.?1796974878",
+        "coingeckoCoinId": "quantum-pepe"
       },
       "quoteToken": {
-        "address": "So11111111111111111111111111111111111111112",
-        "name": "Wrapped SOL",
-        "symbol": "SOL",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/21629/large/solana.jpg?1696520989",
-        "coingeckoCoinId": "wrapped-solana"
+        "address": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
+        "name": "Wrapped BTC (Wormhole)",
+        "symbol": "WBTC",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/23004/large/WBTC_wh_small.png?1696522299",
+        "coingeckoCoinId": "wrapped-btc-wormhole"
       },
-      "createdAt": "2024-03-19T03:11:43Z"
+      "createdAt": "2026-12-09T23:20:45Z"
     },
     {
-      "address": "45ssPkUQs1ssbeDqxD2mZrMdJYAXF7GyQyhS5xDXuWC5",
-      "name": "PUMP / SOL",
+      "address": "AQAGYQsdU853WAKhXM79CgNdoyhrRwXvYHX6qrDyC1FS",
+      "name": "USD1 / SOL",
       "dex": "raydium-clmm",
       "baseToken": {
-        "address": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
-        "name": "Pump",
-        "symbol": "PUMP",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/67164/large/pump.jpg?1751949376",
-        "coingeckoCoinId": "pump-fun"
+        "address": "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB",
+        "name": "World Liberty Financial USD",
+        "symbol": "USD1",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/54977/large/USD1_1000x1000_transparent.png?1749297002",
+        "coingeckoCoinId": "usd1-wlfi"
       },
       "quoteToken": {
         "address": "So11111111111111111111111111111111111111112",
@@ -2165,6 +2185,26 @@
         "symbol": "SOL",
         "imageUrl": "https://coin-images.coingecko.com/coins/images/21629/large/solana.jpg?1696520989",
         "coingeckoCoinId": "wrapped-solana"
+      },
+      "createdAt": "2025-09-18T07:21:03Z"
+    },
+    {
+      "address": "CYbD9RaToYMtWKA7QZyoLahnHdWq553Vm62Lh6qWtuxq",
+      "name": "SOL / USDC",
+      "dex": "raydium-clmm",
+      "baseToken": {
+        "address": "So11111111111111111111111111111111111111112",
+        "name": "Wrapped SOL",
+        "symbol": "SOL",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/21629/large/solana.jpg?1696520989",
+        "coingeckoCoinId": "wrapped-solana"
+      },
+      "quoteToken": {
+        "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "name": "USD Coin",
+        "symbol": "USDC",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
+        "coingeckoCoinId": "usd-coin"
       },
       "createdAt": "2026-05-01T00:00:00Z"
     },
@@ -2189,27 +2229,27 @@
       "createdAt": "2026-05-01T00:03:45Z"
     },
     {
-      "address": "A9RdNEf4T9x1eNPnEHFX1ABHS7J4e9kxBm43S3o5r9Kw",
-      "name": "USDG / ONYC",
-      "dex": "raydium-clmm",
+      "address": "3AVWFgZ2urZH62b7Lh7nSGjgymrmdb8N9LELvJ6vDmoN",
+      "name": "ETCHY / SOL",
+      "dex": "meteora",
       "baseToken": {
-        "address": "2u1tszSeqZ3qBWF3uNGPFc8TzMk2tdiwknnRMWGWjGWH",
-        "name": "Global Dollar",
-        "symbol": "USDG",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/51281/large/GDN_USDG_Token_200x200.png?1730484111",
-        "coingeckoCoinId": "global-dollar"
+        "address": "GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH",
+        "name": "Etchy",
+        "symbol": "ETCHY",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/102180579/large/kj31kwy7ksmwi31rgv3zz12nn7b2.?1796736466",
+        "coingeckoCoinId": "etchy"
       },
       "quoteToken": {
-        "address": "5Y8NV33Vv7WbnLfq3zBcKSdYPrk7g2KoiQoe7M2tcxp5",
-        "name": "Onchain Yield Coin",
-        "symbol": "ONYC",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/67072/large/3D_ONYC.png?1779524172",
-        "coingeckoCoinId": "onyc"
+        "address": "So11111111111111111111111111111111111111112",
+        "name": "Wrapped SOL",
+        "symbol": "SOL",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/21629/large/solana.jpg?1696520989",
+        "coingeckoCoinId": "wrapped-solana"
       },
-      "createdAt": "2025-07-07T09:21:32Z"
+      "createdAt": "2026-11-20T20:35:34Z"
     },
     {
-      "address": "BoeMUkCLHchTD31HdXsbDExuZZfcUppSLpYtV3LZTH6U",
+      "address": "ERgpKaq59Nnfm9YRVAAhnq16cZhHxGcDoDWCzXbhiaNw",
       "name": "JitoSOL / SOL",
       "dex": "meteora",
       "baseToken": {
@@ -2226,27 +2266,27 @@
         "imageUrl": "https://coin-images.coingecko.com/coins/images/21629/large/solana.jpg?1696520989",
         "coingeckoCoinId": "wrapped-solana"
       },
-      "createdAt": "2024-03-19T03:11:43Z"
+      "createdAt": "2024-03-20T03:23:17Z"
     },
     {
-      "address": "4tgA77vUnDaTADqGJYhJYT1Qf8nnukxFGohoXR3tzPau",
-      "name": "JupUSD / USDC",
-      "dex": "orca",
+      "address": "BZtgQEyS6eXUXicYPHecYQ7PybqodXQMvkjUbP4R8mUU",
+      "name": "USDC / USDT 0.01%",
+      "dex": "raydium-clmm",
       "baseToken": {
-        "address": "JuprjznTrTSp2UFa3ZBUFgwdAmtZCq4MQCwysN55USD",
-        "name": "Jupiter USD",
-        "symbol": "JupUSD",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/70636/large/icon.png?1767003505",
-        "coingeckoCoinId": "jupusd"
-      },
-      "quoteToken": {
         "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
         "name": "USD Coin",
         "symbol": "USDC",
         "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
         "coingeckoCoinId": "usd-coin"
       },
-      "createdAt": "2026-01-05T16:05:12Z"
+      "quoteToken": {
+        "address": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
+        "name": "USDT",
+        "symbol": "USDT",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/325/large/Tether.png?1696501661",
+        "coingeckoCoinId": "tether"
+      },
+      "createdAt": "2026-05-01T00:00:59Z"
     },
     {
       "address": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
@@ -2267,6 +2307,226 @@
         "coingeckoCoinId": "wrapped-solana"
       },
       "createdAt": "2026-10-07T01:44:30Z"
+    },
+    {
+      "address": "GMjGLWzvK75LPetrgAmdeXnvxc4fUuQPwJxeQqTDU1aG",
+      "name": "QQQx / USDC",
+      "dex": "raydium-clmm",
+      "baseToken": {
+        "address": "Xs8S1uUs1zvS2p7iwtsG3b6fkhpvmwz4GYU3gWAmWHZ",
+        "name": "Nasdaq xStock",
+        "symbol": "QQQx",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/66696/large/QQQx.png?1750266952",
+        "coingeckoCoinId": "nasdaq-xstock"
+      },
+      "quoteToken": {
+        "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "name": "USD Coin",
+        "symbol": "USDC",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
+        "coingeckoCoinId": "usd-coin"
+      },
+      "createdAt": "2026-05-01T00:03:44Z"
+    },
+    {
+      "address": "4fuUiYxTQ6QCrdSq9ouBYcTM7bqSwYTSyLueGZLTy4T4",
+      "name": "USDC / USDT",
+      "dex": "orca",
+      "baseToken": {
+        "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "name": "USD Coin",
+        "symbol": "USDC",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
+        "coingeckoCoinId": "usd-coin"
+      },
+      "quoteToken": {
+        "address": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
+        "name": "USDT",
+        "symbol": "USDT",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/325/large/Tether.png?1696501661",
+        "coingeckoCoinId": "tether"
+      },
+      "createdAt": "2026-05-01T00:01:48Z"
+    },
+    {
+      "address": "4hGu37goCw2ZdVhqVvEajM9qgH7NYRuJjqtXdN9SMnQT",
+      "name": "NIGHT / USDC",
+      "dex": "raydium-clmm",
+      "baseToken": {
+        "address": "EGEiz2w5DK29Hv47SUAKukTBRTqaFGkdyHMhRAzCUCDj",
+        "name": "Midnight",
+        "symbol": "NIGHT",
+        "imageUrl": "https://assets.geckoterminal.com/ayi7ex7j214f0x6awin2j7r6yeo7",
+        "coingeckoCoinId": null
+      },
+      "quoteToken": {
+        "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "name": "USD Coin",
+        "symbol": "USDC",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
+        "coingeckoCoinId": "usd-coin"
+      },
+      "createdAt": "2026-12-10T19:32:20Z"
+    },
+    {
+      "address": "G7zsKc7KXq1bhhbpk7jfoMTkcTsW6nFtqJVW3JzR34d3",
+      "name": "NBR / USDC",
+      "dex": "raydium-clmm",
+      "baseToken": {
+        "address": "AfW2oCLpQvxmc2EBtzBfo2BQincAsuR7wGT4WGQQwa6m",
+        "name": "NBR",
+        "symbol": "NBR",
+        "imageUrl": "https://assets.geckoterminal.com/viha8etu4jxlk3rnwt3m4ac4aexw",
+        "coingeckoCoinId": null
+      },
+      "quoteToken": {
+        "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "name": "USD Coin",
+        "symbol": "USDC",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
+        "coingeckoCoinId": "usd-coin"
+      },
+      "createdAt": "2026-12-11T02:09:51Z"
+    },
+    {
+      "address": "FiudftX1SP2zrgtPWDxoUE5mndGNG12EV6cZjWxptpZa",
+      "name": "ACR / USDC",
+      "dex": "raydium-clmm",
+      "baseToken": {
+        "address": "4PsPKRoQoZMNRbLMdh8QmC397MwAyummGT6K5AhYVb9j",
+        "name": "American Crypto Reserve",
+        "symbol": "ACR",
+        "imageUrl": "https://assets.geckoterminal.com/4b3jzqym6o6ipukv2hk12x411q9x",
+        "coingeckoCoinId": null
+      },
+      "quoteToken": {
+        "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "name": "USD Coin",
+        "symbol": "USDC",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
+        "coingeckoCoinId": "usd-coin"
+      },
+      "createdAt": "2026-12-09T17:06:32Z"
+    },
+    {
+      "address": "CarFS2aZaPe3zQDL9H5okbMAvfGz5qkrsdGbA89M42WW",
+      "name": "USOV / USDC",
+      "dex": "raydium-clmm",
+      "baseToken": {
+        "address": "7YEXqZQM52g5yj2bTUfMjWbQoA3Kw6PnZzLg8VyxLaj9",
+        "name": "United States Oil Ventures",
+        "symbol": "USOV",
+        "imageUrl": "https://assets.geckoterminal.com/et2e5wq3t4tsxpx8x0w0ok1wc6cs",
+        "coingeckoCoinId": null
+      },
+      "quoteToken": {
+        "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "name": "USD Coin",
+        "symbol": "USDC",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
+        "coingeckoCoinId": "usd-coin"
+      },
+      "createdAt": "2026-12-08T12:42:22Z"
+    },
+    {
+      "address": "3bC2e2RxcfvF9oP22LvbaNsVwoS2T98q6ErCRoayQYdq",
+      "name": "jellyjelly / SOL",
+      "dex": "raydium",
+      "baseToken": {
+        "address": "FeR8VBqNRSUD5NtXAj2n3j1dAHkZHfyDktKuLXD4pump",
+        "name": "jelly-my-jelly",
+        "symbol": "jellyjelly",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/54087/large/jellyjelly-logo.webp?1738218050",
+        "coingeckoCoinId": "jelly-my-jelly"
+      },
+      "quoteToken": {
+        "address": "So11111111111111111111111111111111111111112",
+        "name": "Wrapped SOL",
+        "symbol": "SOL",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/21629/large/solana.jpg?1696520989",
+        "coingeckoCoinId": "wrapped-solana"
+      },
+      "createdAt": "2026-05-01T00:01:50Z"
+    },
+    {
+      "address": "nyNzMzE5rdgCet675wx95VUazB49cWCA3jzW7TSEAVB",
+      "name": "AU79coin / USDC",
+      "dex": "raydium-clmm",
+      "baseToken": {
+        "address": "CKggvZc4ToR8n9AonYhF4w9b9T3af7sF9AV7HBjyAU79",
+        "name": "UNITED GOLD RESERVE",
+        "symbol": "AU79coin",
+        "imageUrl": "https://assets.geckoterminal.com/u7ijqf6gdkqs4xuplx32lspk2mfh",
+        "coingeckoCoinId": null
+      },
+      "quoteToken": {
+        "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "name": "USD Coin",
+        "symbol": "USDC",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
+        "coingeckoCoinId": "usd-coin"
+      },
+      "createdAt": "2026-12-11T04:33:51Z"
+    },
+    {
+      "address": "EKLPUfQai1bZr1vPRyYTCURRUmBVmQELWPYcriYTSroj",
+      "name": "KAS / USDC",
+      "dex": "raydium-clmm",
+      "baseToken": {
+        "address": "6yqKeg5oQw3QRcqXw7Czrak6FMbZdojNRPQw7FfwQFGu",
+        "name": "Kaspa",
+        "symbol": "KAS",
+        "imageUrl": "https://assets.geckoterminal.com/nvumrq4kugozevao683j3jajyefw",
+        "coingeckoCoinId": null
+      },
+      "quoteToken": {
+        "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "name": "USD Coin",
+        "symbol": "USDC",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
+        "coingeckoCoinId": "usd-coin"
+      },
+      "createdAt": "2026-12-09T02:15:45Z"
+    },
+    {
+      "address": "GCb4oJ3uvdKkdEKsNfcw1qx5z3H6KWQpg9geexVfDKoY",
+      "name": "MONERO / USDC",
+      "dex": "raydium-clmm",
+      "baseToken": {
+        "address": "593oUDwxPGTmNuV8nWcMXbnywoUL2FBgSSZ1CuPLLPs2",
+        "name": "XMR",
+        "symbol": "MONERO",
+        "imageUrl": "https://assets.geckoterminal.com/b65p8ijfohwdc1qco9w3wqbf0t7e",
+        "coingeckoCoinId": null
+      },
+      "quoteToken": {
+        "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "name": "USD Coin",
+        "symbol": "USDC",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
+        "coingeckoCoinId": "usd-coin"
+      },
+      "createdAt": "2026-12-10T20:44:27Z"
+    },
+    {
+      "address": "A59MtPWamLSFb4o6fLWprNAsmJbMSxQ3yKBoZcsXDCmk",
+      "name": "WETH / USDC",
+      "dex": "zerofi",
+      "baseToken": {
+        "address": "7vfCXTUXx5WJV5JADk17DUJ4ksgau7utNKj4b963voxs",
+        "name": "Wrapped Ether (Wormhole)",
+        "symbol": "WETH",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/22990/large/ETH_wh_small.png?1696522286",
+        "coingeckoCoinId": "ethereum-wormhole"
+      },
+      "quoteToken": {
+        "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "name": "USD Coin",
+        "symbol": "USDC",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
+        "coingeckoCoinId": "usd-coin"
+      },
+      "createdAt": "2026-06-16T00:17:50Z"
     },
     {
       "address": "Ba5EzSmhTb5frEcuSvUkd7VuRWm1areu3BWiQiAbKqyB",
@@ -2329,15 +2589,15 @@
       "createdAt": "2026-12-10T10:08:14Z"
     },
     {
-      "address": "ERgpKaq59Nnfm9YRVAAhnq16cZhHxGcDoDWCzXbhiaNw",
-      "name": "JitoSOL / SOL",
-      "dex": "meteora",
+      "address": "DtYKbQELgMZ3ihFUrCcCs9gy4djcUuhwgR7UpxVpP2Tg",
+      "name": "JupSOL / SOL",
+      "dex": "orca",
       "baseToken": {
-        "address": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
-        "name": "Jito Staked SOL",
-        "symbol": "JitoSOL",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/28046/large/JitoSOL_Token_Logo_Green.png?1779807693",
-        "coingeckoCoinId": "jito-staked-sol"
+        "address": "jupSoLaHXQiZZTSfEWMTRRgpnyFm8f6sZdosWBjx93v",
+        "name": "Jupiter Staked SOL",
+        "symbol": "JupSOL",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/37482/large/jupsol.png?1714473916",
+        "coingeckoCoinId": "jupiter-staked-sol"
       },
       "quoteToken": {
         "address": "So11111111111111111111111111111111111111112",
@@ -2346,27 +2606,7 @@
         "imageUrl": "https://coin-images.coingecko.com/coins/images/21629/large/solana.jpg?1696520989",
         "coingeckoCoinId": "wrapped-solana"
       },
-      "createdAt": "2024-03-20T03:23:17Z"
-    },
-    {
-      "address": "cC5kYKLWpD1nmCwvb8YGtZjqNuyAbe58b8HeuZiAuJV",
-      "name": "TWO / SOL",
-      "dex": "meteora",
-      "baseToken": {
-        "address": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
-        "name": "TwoStrangers",
-        "symbol": "TWO",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/102180636/large/sje2wjw2pf30losm0bzis3h7mwup.?1796870949",
-        "coingeckoCoinId": "twostrangers"
-      },
-      "quoteToken": {
-        "address": "So11111111111111111111111111111111111111112",
-        "name": "Wrapped SOL",
-        "symbol": "SOL",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/21629/large/solana.jpg?1696520989",
-        "coingeckoCoinId": "wrapped-solana"
-      },
-      "createdAt": "2026-12-09T13:20:48Z"
+      "createdAt": "2024-04-20T20:46:00Z"
     },
     {
       "address": "Crq38vJWRE7tB4iABufAATTh6QUKaidQtMDueiJkGoX4",
@@ -2389,14 +2629,34 @@
       "createdAt": "2026-09-04T13:56:30Z"
     },
     {
-      "address": "6WZsMoQwfnF8BocbDChFhjk6eX7tG8x6Fz9zfiY93jc8",
-      "name": "QLAUDIA / SOL",
-      "dex": "pumpswap",
+      "address": "cC5kYKLWpD1nmCwvb8YGtZjqNuyAbe58b8HeuZiAuJV",
+      "name": "TWO / SOL",
+      "dex": "meteora",
       "baseToken": {
-        "address": "5EvEufqrXMHktjVvsZEG1RJPq13tTJvrxvCqRATgpump",
-        "name": "Quantum Claudia",
-        "symbol": "QLAUDIA",
-        "imageUrl": "https://assets.geckoterminal.com/ptqraf994r6p2ba0sj4taktsenjy",
+        "address": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
+        "name": "TwoStrangers",
+        "symbol": "TWO",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/102180636/large/sje2wjw2pf30losm0bzis3h7mwup.?1796870949",
+        "coingeckoCoinId": "twostrangers"
+      },
+      "quoteToken": {
+        "address": "So11111111111111111111111111111111111111112",
+        "name": "Wrapped SOL",
+        "symbol": "SOL",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/21629/large/solana.jpg?1696520989",
+        "coingeckoCoinId": "wrapped-solana"
+      },
+      "createdAt": "2026-12-09T13:20:48Z"
+    },
+    {
+      "address": "GTP4qcAMXoWzxC7rE7rmSHw5jW5hYpQxvoLjhYegqizd",
+      "name": "NIGHT / SOL",
+      "dex": "raydium-clmm",
+      "baseToken": {
+        "address": "GBBvCj3j3G9EknyZ2dmySd6EuawZWoCvfb96XvZKPS6T",
+        "name": "Midnight",
+        "symbol": "NIGHT",
+        "imageUrl": "https://assets.geckoterminal.com/6z5h6e3r1w5y5eh5bqwrt1kiube2",
         "coingeckoCoinId": null
       },
       "quoteToken": {
@@ -2406,27 +2666,27 @@
         "imageUrl": "https://coin-images.coingecko.com/coins/images/21629/large/solana.jpg?1696520989",
         "coingeckoCoinId": "wrapped-solana"
       },
-      "createdAt": "2026-12-10T17:09:07Z"
+      "createdAt": "2026-12-05T13:29:23Z"
     },
     {
-      "address": "GkyKguT5rtT2dX5qZVj3hX5yrgGVpraeutu9bnzhEUyw",
-      "name": "ANT / USDC",
-      "dex": "meteora",
+      "address": "6a3m2EgFFKfsFuQtP4LJJXPcAe3TQYXNyHUjjZpUxYgd",
+      "name": "JLP / SOL",
+      "dex": "orca",
       "baseToken": {
-        "address": "ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe",
-        "name": "Anthropic - Backpack Securities",
-        "symbol": "ANT",
-        "imageUrl": null,
-        "coingeckoCoinId": null
+        "address": "27G8MtK7VtTcCHkpASjSDdkWWYfoqT6ggEuKidVJidD4",
+        "name": "Jupiter Perps LP",
+        "symbol": "JLP",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/33094/large/jlp.png?1700631386",
+        "coingeckoCoinId": "jupiter-perpetuals-liquidity-provider-token"
       },
       "quoteToken": {
-        "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
-        "name": "USD Coin",
-        "symbol": "USDC",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
-        "coingeckoCoinId": "usd-coin"
+        "address": "So11111111111111111111111111111111111111112",
+        "name": "Wrapped SOL",
+        "symbol": "SOL",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/21629/large/solana.jpg?1696520989",
+        "coingeckoCoinId": "wrapped-solana"
       },
-      "createdAt": "2026-11-19T19:22:05Z"
+      "createdAt": "2026-05-01T00:00:03Z"
     },
     {
       "address": "3nMFwZXwY1s1M5s8vYAHqd4wGs4iSxXE4LRoUMMYqEgF",
@@ -2449,26 +2709,6 @@
       "createdAt": "2026-05-01T00:00:00Z"
     },
     {
-      "address": "A59MtPWamLSFb4o6fLWprNAsmJbMSxQ3yKBoZcsXDCmk",
-      "name": "WETH / USDC",
-      "dex": "zerofi",
-      "baseToken": {
-        "address": "7vfCXTUXx5WJV5JADk17DUJ4ksgau7utNKj4b963voxs",
-        "name": "Wrapped Ether (Wormhole)",
-        "symbol": "WETH",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/22990/large/ETH_wh_small.png?1696522286",
-        "coingeckoCoinId": "ethereum-wormhole"
-      },
-      "quoteToken": {
-        "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
-        "name": "USD Coin",
-        "symbol": "USDC",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
-        "coingeckoCoinId": "usd-coin"
-      },
-      "createdAt": "2026-06-16T00:17:50Z"
-    },
-    {
       "address": "3h9GhSUzozu2eRQ9MCLCeHWYshywm4mqbzPtz2h1zGMF",
       "name": "SPCX / SOL",
       "dex": "meteora",
@@ -2487,246 +2727,6 @@
         "coingeckoCoinId": "wrapped-solana"
       },
       "createdAt": "2026-06-12T23:16:59Z"
-    },
-    {
-      "address": "4hGu37goCw2ZdVhqVvEajM9qgH7NYRuJjqtXdN9SMnQT",
-      "name": "NIGHT / USDC",
-      "dex": "raydium-clmm",
-      "baseToken": {
-        "address": "EGEiz2w5DK29Hv47SUAKukTBRTqaFGkdyHMhRAzCUCDj",
-        "name": "Midnight",
-        "symbol": "NIGHT",
-        "imageUrl": "https://assets.geckoterminal.com/ayi7ex7j214f0x6awin2j7r6yeo7",
-        "coingeckoCoinId": null
-      },
-      "quoteToken": {
-        "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
-        "name": "USD Coin",
-        "symbol": "USDC",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
-        "coingeckoCoinId": "usd-coin"
-      },
-      "createdAt": "2026-12-10T19:32:20Z"
-    },
-    {
-      "address": "FiudftX1SP2zrgtPWDxoUE5mndGNG12EV6cZjWxptpZa",
-      "name": "ACR / USDC",
-      "dex": "raydium-clmm",
-      "baseToken": {
-        "address": "4PsPKRoQoZMNRbLMdh8QmC397MwAyummGT6K5AhYVb9j",
-        "name": "American Crypto Reserve",
-        "symbol": "ACR",
-        "imageUrl": "https://assets.geckoterminal.com/4b3jzqym6o6ipukv2hk12x411q9x",
-        "coingeckoCoinId": null
-      },
-      "quoteToken": {
-        "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
-        "name": "USD Coin",
-        "symbol": "USDC",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
-        "coingeckoCoinId": "usd-coin"
-      },
-      "createdAt": "2026-12-09T17:06:32Z"
-    },
-    {
-      "address": "DwHWBRy1wfmnawF5kXKwpjREntjTjtSn41vtpQ8skUN6",
-      "name": "MONERO / USDC",
-      "dex": "raydium-clmm",
-      "baseToken": {
-        "address": "AY48mYZQHhMwq52EAd2ZKPcTRpVRhgELHcAYt69iW5tj",
-        "name": "XMR",
-        "symbol": "MONERO",
-        "imageUrl": "https://assets.geckoterminal.com/04wx21tujfn1e5lwx8epf1gymw5x",
-        "coingeckoCoinId": null
-      },
-      "quoteToken": {
-        "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
-        "name": "USD Coin",
-        "symbol": "USDC",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
-        "coingeckoCoinId": "usd-coin"
-      },
-      "createdAt": "2026-12-07T04:23:37Z"
-    },
-    {
-      "address": "DtYKbQELgMZ3ihFUrCcCs9gy4djcUuhwgR7UpxVpP2Tg",
-      "name": "JupSOL / SOL",
-      "dex": "orca",
-      "baseToken": {
-        "address": "jupSoLaHXQiZZTSfEWMTRRgpnyFm8f6sZdosWBjx93v",
-        "name": "Jupiter Staked SOL",
-        "symbol": "JupSOL",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/37482/large/jupsol.png?1714473916",
-        "coingeckoCoinId": "jupiter-staked-sol"
-      },
-      "quoteToken": {
-        "address": "So11111111111111111111111111111111111111112",
-        "name": "Wrapped SOL",
-        "symbol": "SOL",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/21629/large/solana.jpg?1696520989",
-        "coingeckoCoinId": "wrapped-solana"
-      },
-      "createdAt": "2024-04-20T20:46:00Z"
-    },
-    {
-      "address": "27x6aSxcAm6SoazoxmmTtFg6fWMQuNmdKJmHagq1DUZy",
-      "name": "SPYx / USDC",
-      "dex": "byreal",
-      "baseToken": {
-        "address": "XsoCS1TfEyfFhfvj8EtZ528L3CaKBDBRqRapnBbDF2W",
-        "name": "SP500 xStock",
-        "symbol": "SPYx",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/66695/large/Ticker_SPX__Company_Name_SP500__size_200x200_2x.png?1750266819",
-        "coingeckoCoinId": "sp500-xstock"
-      },
-      "quoteToken": {
-        "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
-        "name": "USD Coin",
-        "symbol": "USDC",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
-        "coingeckoCoinId": "usd-coin"
-      },
-      "createdAt": "2026-05-01T00:10:04Z"
-    },
-    {
-      "address": "CarFS2aZaPe3zQDL9H5okbMAvfGz5qkrsdGbA89M42WW",
-      "name": "USOV / USDC",
-      "dex": "raydium-clmm",
-      "baseToken": {
-        "address": "7YEXqZQM52g5yj2bTUfMjWbQoA3Kw6PnZzLg8VyxLaj9",
-        "name": "United States Oil Ventures",
-        "symbol": "USOV",
-        "imageUrl": "https://assets.geckoterminal.com/et2e5wq3t4tsxpx8x0w0ok1wc6cs",
-        "coingeckoCoinId": null
-      },
-      "quoteToken": {
-        "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
-        "name": "USD Coin",
-        "symbol": "USDC",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
-        "coingeckoCoinId": "usd-coin"
-      },
-      "createdAt": "2026-12-08T12:42:22Z"
-    },
-    {
-      "address": "GCb4oJ3uvdKkdEKsNfcw1qx5z3H6KWQpg9geexVfDKoY",
-      "name": "MONERO / USDC",
-      "dex": "raydium-clmm",
-      "baseToken": {
-        "address": "593oUDwxPGTmNuV8nWcMXbnywoUL2FBgSSZ1CuPLLPs2",
-        "name": "XMR",
-        "symbol": "MONERO",
-        "imageUrl": "https://assets.geckoterminal.com/b65p8ijfohwdc1qco9w3wqbf0t7e",
-        "coingeckoCoinId": null
-      },
-      "quoteToken": {
-        "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
-        "name": "USD Coin",
-        "symbol": "USDC",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
-        "coingeckoCoinId": "usd-coin"
-      },
-      "createdAt": "2026-12-10T20:44:27Z"
-    },
-    {
-      "address": "EKLPUfQai1bZr1vPRyYTCURRUmBVmQELWPYcriYTSroj",
-      "name": "KAS / USDC",
-      "dex": "raydium-clmm",
-      "baseToken": {
-        "address": "6yqKeg5oQw3QRcqXw7Czrak6FMbZdojNRPQw7FfwQFGu",
-        "name": "Kaspa",
-        "symbol": "KAS",
-        "imageUrl": "https://assets.geckoterminal.com/nvumrq4kugozevao683j3jajyefw",
-        "coingeckoCoinId": null
-      },
-      "quoteToken": {
-        "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
-        "name": "USD Coin",
-        "symbol": "USDC",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
-        "coingeckoCoinId": "usd-coin"
-      },
-      "createdAt": "2026-12-09T02:15:45Z"
-    },
-    {
-      "address": "58iQRQbAKgPU2ADzRLS4QJxBS2RsdUTEd567dPpMcLHe",
-      "name": "SPCX / SOL",
-      "dex": "orca",
-      "baseToken": {
-        "address": "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
-        "name": "SpaceX - Backpack Securities",
-        "symbol": "SPCX",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/102173747/large/HbrI04tM_400x400.jpg?1781237061",
-        "coingeckoCoinId": "spacex-backpack-securities"
-      },
-      "quoteToken": {
-        "address": "So11111111111111111111111111111111111111112",
-        "name": "Wrapped SOL",
-        "symbol": "SOL",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/21629/large/solana.jpg?1696520989",
-        "coingeckoCoinId": "wrapped-solana"
-      },
-      "createdAt": "2026-10-08T14:31:50Z"
-    },
-    {
-      "address": "GjTpwasQpHWQGCaCqG5V4WHfUWXxsWLD47giJ5qQVEHR",
-      "name": "OPCAT / WBTC",
-      "dex": "pumpswap",
-      "baseToken": {
-        "address": "BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH",
-        "name": "OP_CAT",
-        "symbol": "OPCAT",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/102180588/large/43ozp0v8acw3ydaaxbn1kufqpxks.?1796780521",
-        "coingeckoCoinId": "op_cat"
-      },
-      "quoteToken": {
-        "address": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
-        "name": "Wrapped BTC (Wormhole)",
-        "symbol": "WBTC",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/23004/large/WBTC_wh_small.png?1696522299",
-        "coingeckoCoinId": "wrapped-btc-wormhole"
-      },
-      "createdAt": "2026-12-03T21:46:48Z"
-    },
-    {
-      "address": "38rXq2BuwdNcfnwydw6S2srpNK9N4gVzf39f69suPMsF",
-      "name": "NVDAx / SOL",
-      "dex": "raydium-clmm",
-      "baseToken": {
-        "address": "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh",
-        "name": "NVIDIA xStock",
-        "symbol": "NVDAx",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/55633/large/Ticker_NVDA__Company_Name_NVIDIA_Corp__size_200x200_2x.png?1746862704",
-        "coingeckoCoinId": "nvidia-xstock"
-      },
-      "quoteToken": {
-        "address": "So11111111111111111111111111111111111111112",
-        "name": "Wrapped SOL",
-        "symbol": "SOL",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/21629/large/solana.jpg?1696520989",
-        "coingeckoCoinId": "wrapped-solana"
-      },
-      "createdAt": "2026-05-01T00:03:53Z"
-    },
-    {
-      "address": "39WocYEPr94xTaR7xpc9phndeH7cm1mBzQTkg7aHh1cZ",
-      "name": "NVDA / SOL",
-      "dex": "raydium-clmm",
-      "baseToken": {
-        "address": "NVDAVuiB7hwd3m5Wa1JuHNovPaPG6BH1QNztbKFxNjv",
-        "name": "Nvidia - Backpack Securities",
-        "symbol": "NVDA",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/102174828/large/NVDA.png?1785008323",
-        "coingeckoCoinId": "nvidia-backpack-securities"
-      },
-      "quoteToken": {
-        "address": "So11111111111111111111111111111111111111112",
-        "name": "Wrapped SOL",
-        "symbol": "SOL",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/21629/large/solana.jpg?1696520989",
-        "coingeckoCoinId": "wrapped-solana"
-      },
-      "createdAt": "2026-11-10T20:18:35Z"
     },
     {
       "address": "B8YAwjGYk6qidWzGBXMAxP7nYfG8g74EZ3Y4gFSsobRw",
@@ -2749,14 +2749,14 @@
       "createdAt": "2025-07-19T13:37:59Z"
     },
     {
-      "address": "A8x1q9n16X116eu1qorFdaAofpBSwgxq2hJL8RhTNAZK",
-      "name": "NIGHT / USDC",
+      "address": "J63yUDM875GW9A8dXniqNzUUptMghne9qKeueGwVNVxJ",
+      "name": "NOAF / USDC",
       "dex": "raydium-clmm",
       "baseToken": {
-        "address": "CbZaagQpuuP81dsf9n5s5TARoGJRDXB8iqJonjQgxHp",
-        "name": "Midnight",
-        "symbol": "NIGHT",
-        "imageUrl": "https://assets.geckoterminal.com/aezfzbqi4m8x8c0sl7yoety45g0t",
+        "address": "DwU4bivotp1MpbVejJAjGFmhLxs9ZN52Mk56s7RrnoAF",
+        "name": "National Oil Asset Fund",
+        "symbol": "NOAF",
+        "imageUrl": "https://assets.geckoterminal.com/92yc546sugry2m84j6ac1tmu23fc",
         "coingeckoCoinId": null
       },
       "quoteToken": {
@@ -2766,7 +2766,107 @@
         "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
         "coingeckoCoinId": "usd-coin"
       },
-      "createdAt": "2026-12-06T07:17:02Z"
+      "createdAt": "2026-12-11T04:33:51Z"
+    },
+    {
+      "address": "bz32evY5wFmuWL3NFzcPhWfJH6ZHfKf4CbdcjWcL58N",
+      "name": "UOF / SOL",
+      "dex": "pumpswap",
+      "baseToken": {
+        "address": "6fggyifWkCQhTxWDorG4mVSb2WdgBM6hca3EtSVJpump",
+        "name": "UOF",
+        "symbol": "UOF",
+        "imageUrl": "https://assets.geckoterminal.com/mm9p9rjxsajzvgjpeh6lad6hvsvx",
+        "coingeckoCoinId": null
+      },
+      "quoteToken": {
+        "address": "So11111111111111111111111111111111111111112",
+        "name": "Wrapped SOL",
+        "symbol": "SOL",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/21629/large/solana.jpg?1696520989",
+        "coingeckoCoinId": "wrapped-solana"
+      },
+      "createdAt": "2026-12-11T04:46:41Z"
+    },
+    {
+      "address": "DRAf8QxQY86h7yeHdo9GytXAF6GoTTT8oZjknwXV6dCS",
+      "name": "PENGUIN / SOL",
+      "dex": "pumpswap",
+      "baseToken": {
+        "address": "8Jx8AAHj86wbQgUTjGuj6GTTL5Ps3cqxKRTvpaJApump",
+        "name": "Nietzschean Penguin",
+        "symbol": "PENGUIN",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/71738/large/pxj105e7lnk78m1rao0mub8oosl3.?1769124404",
+        "coingeckoCoinId": "nietzschean-penguin"
+      },
+      "quoteToken": {
+        "address": "So11111111111111111111111111111111111111112",
+        "name": "Wrapped SOL",
+        "symbol": "SOL",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/21629/large/solana.jpg?1696520989",
+        "coingeckoCoinId": "wrapped-solana"
+      },
+      "createdAt": "2026-01-16T19:29:12Z"
+    },
+    {
+      "address": "3L7KbPVaAQA4UTecaGQYsm6UCq5F3sZM9zAYkxqYt63j",
+      "name": "METAx / USDC",
+      "dex": "raydium-clmm",
+      "baseToken": {
+        "address": "Xsa62P5mvPszXL1krVUnU5ar38bBSVcWAB6fmPCo5Zu",
+        "name": "Meta xStock",
+        "symbol": "METAx",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/55628/large/Ticker_META__Company_Name_Meta_Platforms_Inc.__size_200x200_2x.png?1746862467",
+        "coingeckoCoinId": "meta-xstock"
+      },
+      "quoteToken": {
+        "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "name": "USD Coin",
+        "symbol": "USDC",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
+        "coingeckoCoinId": "usd-coin"
+      },
+      "createdAt": "2025-08-12T15:31:58Z"
+    },
+    {
+      "address": "DwHWBRy1wfmnawF5kXKwpjREntjTjtSn41vtpQ8skUN6",
+      "name": "MONERO / USDC",
+      "dex": "raydium-clmm",
+      "baseToken": {
+        "address": "AY48mYZQHhMwq52EAd2ZKPcTRpVRhgELHcAYt69iW5tj",
+        "name": "XMR",
+        "symbol": "MONERO",
+        "imageUrl": "https://assets.geckoterminal.com/04wx21tujfn1e5lwx8epf1gymw5x",
+        "coingeckoCoinId": null
+      },
+      "quoteToken": {
+        "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "name": "USD Coin",
+        "symbol": "USDC",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
+        "coingeckoCoinId": "usd-coin"
+      },
+      "createdAt": "2026-12-07T04:23:37Z"
+    },
+    {
+      "address": "27x6aSxcAm6SoazoxmmTtFg6fWMQuNmdKJmHagq1DUZy",
+      "name": "SPYx / USDC",
+      "dex": "byreal",
+      "baseToken": {
+        "address": "XsoCS1TfEyfFhfvj8EtZ528L3CaKBDBRqRapnBbDF2W",
+        "name": "SP500 xStock",
+        "symbol": "SPYx",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/66695/large/Ticker_SPX__Company_Name_SP500__size_200x200_2x.png?1750266819",
+        "coingeckoCoinId": "sp500-xstock"
+      },
+      "quoteToken": {
+        "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "name": "USD Coin",
+        "symbol": "USDC",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
+        "coingeckoCoinId": "usd-coin"
+      },
+      "createdAt": "2026-05-01T00:10:04Z"
     },
     {
       "address": "Hn583YLtbzzf6iqNu2arrWKKHgdkBqHih5o1n5WKE4Hv",
@@ -2809,34 +2909,34 @@
       "createdAt": "2026-12-10T09:38:23Z"
     },
     {
-      "address": "HD4ec7EME36krNH99fLSnvppGE8ZYWKcViuLSVKzjcAB",
-      "name": "ACE / USDC",
-      "dex": "raydium-clmm",
+      "address": "DSUvc5qf5LJHHV5e2tD184ixotSnCnwj7i4jJa4Xsrmt",
+      "name": "BOME / SOL",
+      "dex": "raydium",
       "baseToken": {
-        "address": "DSF8b3s2B61TQ17bBWiyWRydexDkCh5xmEpquAHLE1nE",
-        "name": "Fusionist",
-        "symbol": "ACE",
-        "imageUrl": "https://assets.geckoterminal.com/escv7a0q0ih08sptnhi46o5xmufu",
-        "coingeckoCoinId": null
+        "address": "ukHH6c7mMyiWCf1b9pnWe25TSpkDDt3H5pQZgZ74J82",
+        "name": "BOOK OF MEME",
+        "symbol": "BOME",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/36071/large/bome.png?1710407255",
+        "coingeckoCoinId": "book-of-meme"
       },
       "quoteToken": {
-        "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
-        "name": "USD Coin",
-        "symbol": "USDC",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
-        "coingeckoCoinId": "usd-coin"
+        "address": "So11111111111111111111111111111111111111112",
+        "name": "Wrapped SOL",
+        "symbol": "SOL",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/21629/large/solana.jpg?1696520989",
+        "coingeckoCoinId": "wrapped-solana"
       },
-      "createdAt": "2026-11-28T15:10:01Z"
+      "createdAt": "2026-05-01T00:03:46Z"
     },
     {
-      "address": "CBx3iPUKwi7d2XqpPYwJrff88GmCaxodWbPxWPn6axMG",
-      "name": "PEARL / USDC",
+      "address": "GKenH8qpjr169bL7xg6Nkn8RHQtCkNCdgL2SqHpA9y5h",
+      "name": "LIT / USDC",
       "dex": "raydium-clmm",
       "baseToken": {
-        "address": "8paGLgx1HMT32PpzbqRbPaFQm9dEp56WfLeRyq8WJ7h4",
-        "name": "Pearl",
-        "symbol": "PEARL",
-        "imageUrl": "https://assets.geckoterminal.com/mvp5yawb4a6dlz2bf4r8rfkrrvkp",
+        "address": "aVvWeX9hWZcjv4UxFXtdZabhSNAExMdxnapT2vWzeHE",
+        "name": "Lighter",
+        "symbol": "LIT",
+        "imageUrl": "https://assets.geckoterminal.com/0umgr1fy0elbnll8t1ays8ukinwd",
         "coingeckoCoinId": null
       },
       "quoteToken": {
@@ -2846,17 +2946,17 @@
         "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
         "coingeckoCoinId": "usd-coin"
       },
-      "createdAt": "2026-11-30T05:57:40Z"
+      "createdAt": "2026-12-10T14:42:00Z"
     },
     {
-      "address": "CuZDaveeV8Jm2vL9xhMiTwgGqVAAtYURaFNP1sEtUXdD",
-      "name": "AKE / USDC",
+      "address": "Cy2ptePBmDBkzpETtbL7nf12LpM9XytUD4y3UPRF1FVP",
+      "name": "TEL / USDC",
       "dex": "raydium-clmm",
       "baseToken": {
-        "address": "3ScH5ArYNCrCTEUJbwZWAvuFUm8ZfXcsrVvM5yVdww7w",
-        "name": "AKEDO",
-        "symbol": "AKE",
-        "imageUrl": "https://assets.geckoterminal.com/k9fufb82nu5p9cbb0lrc4hr3bp79",
+        "address": "2gzUXWgNB5D6tqvoiqEFiE77awH7k7RhCp2hvzmZktEK",
+        "name": "Telcoin",
+        "symbol": "TEL",
+        "imageUrl": "https://assets.geckoterminal.com/cuwagdqwpcermz4nlc7i4kwltjar",
         "coingeckoCoinId": null
       },
       "quoteToken": {
@@ -2866,18 +2966,18 @@
         "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
         "coingeckoCoinId": "usd-coin"
       },
-      "createdAt": "2026-12-07T04:25:56Z"
+      "createdAt": "2026-12-09T18:33:17Z"
     },
     {
-      "address": "6XviGvxWmMfEMHwgSPCKYFTngoVujByAxN5h19SUMdiV",
-      "name": "MEME / USDC",
-      "dex": "raydium-clmm",
+      "address": "Et6HnPjetV8AzmxNAfzKJ6ax5VM82ZB7phY465Ns5iZW",
+      "name": "JUP / USDC",
+      "dex": "zerofi",
       "baseToken": {
-        "address": "FeAQaPgYiaAHnHbuSfGqVFF8eao5hTgwjXdzmSfbMTw3",
-        "name": "Memecoin",
-        "symbol": "MEME",
-        "imageUrl": "https://assets.geckoterminal.com/tve68ph14uc7y2qpj2z9jxyj3rnl",
-        "coingeckoCoinId": null
+        "address": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+        "name": "Jupiter",
+        "symbol": "JUP",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/34188/large/jup.png?1704266489",
+        "coingeckoCoinId": "jupiter-exchange-solana"
       },
       "quoteToken": {
         "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
@@ -2886,127 +2986,27 @@
         "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
         "coingeckoCoinId": "usd-coin"
       },
-      "createdAt": "2026-12-02T15:38:01Z"
+      "createdAt": "2026-06-16T00:25:35Z"
     },
     {
-      "address": "6q9nafPBa5ST2unnQoeXfFXEUxpahNjPaQHGR2LvF8TB",
-      "name": "GTA / USDC",
-      "dex": "raydium-clmm",
+      "address": "53oyyjgybx6dH7i5aGeKfBUi3xPJQDeBkaENPri57x2H",
+      "name": "cbBTC / WBTC",
+      "dex": "meteora",
       "baseToken": {
-        "address": "DGiX8MnvoMf9eVrihN1Zr46yjMGxvinbLEUex92ji5LU",
-        "name": "GTA6.",
-        "symbol": "GTA",
-        "imageUrl": "https://assets.geckoterminal.com/blgantfc4bvutd6u76hzqq4kkt10",
-        "coingeckoCoinId": null
+        "address": "cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij",
+        "name": "Coinbase Wrapped BTC",
+        "symbol": "cbBTC",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/40143/large/cbbtc.webp?1726136727",
+        "coingeckoCoinId": "coinbase-wrapped-btc"
       },
       "quoteToken": {
-        "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
-        "name": "USD Coin",
-        "symbol": "USDC",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
-        "coingeckoCoinId": "usd-coin"
+        "address": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
+        "name": "Wrapped BTC (Wormhole)",
+        "symbol": "WBTC",
+        "imageUrl": "https://coin-images.coingecko.com/coins/images/23004/large/WBTC_wh_small.png?1696522299",
+        "coingeckoCoinId": "wrapped-btc-wormhole"
       },
-      "createdAt": "2026-11-28T15:00:18Z"
-    },
-    {
-      "address": "HMJMEdQZnXmxYmSkV63vSbksyvgS7fgpQwk9ZHMnLRVg",
-      "name": "HYPE / USDC",
-      "dex": "raydium-clmm",
-      "baseToken": {
-        "address": "5tgEgAD3PDvBAd7EXtg2sPbGiwRdwhL3J7TnZDnCeTsC",
-        "name": "Hyperliquid",
-        "symbol": "HYPE",
-        "imageUrl": "https://assets.geckoterminal.com/sxj82fqv4iln08o24m01jftn8r1c",
-        "coingeckoCoinId": null
-      },
-      "quoteToken": {
-        "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
-        "name": "USD Coin",
-        "symbol": "USDC",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
-        "coingeckoCoinId": "usd-coin"
-      },
-      "createdAt": "2026-12-08T16:44:04Z"
-    },
-    {
-      "address": "BVfmLayf8NJDgGNMJQgNwpia1DwxnzkApY5owc1J6KjX",
-      "name": "FIGHT / USDC",
-      "dex": "raydium-clmm",
-      "baseToken": {
-        "address": "CoQsVXH5koYTM9jFP42iZhtUiYxFe7eK9uAgazPLc4Bo",
-        "name": "FIGHT",
-        "symbol": "FIGHT",
-        "imageUrl": "https://assets.geckoterminal.com/kzp6d88x7v8kiaemrdy8bqwbg7fx",
-        "coingeckoCoinId": null
-      },
-      "quoteToken": {
-        "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
-        "name": "USD Coin",
-        "symbol": "USDC",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
-        "coingeckoCoinId": "usd-coin"
-      },
-      "createdAt": "2026-11-30T06:01:12Z"
-    },
-    {
-      "address": "HYjLBhNxgfqpgcTqiZ2ZrN4ACMm3FDHWBQNuYwCN6BqL",
-      "name": "NEAR / USDC",
-      "dex": "raydium-clmm",
-      "baseToken": {
-        "address": "CXWbBxALea2XQdbsbLUKQ24Rf6DuTZ9htUyUMH85hv8L",
-        "name": "NEAR Protocol",
-        "symbol": "NEAR",
-        "imageUrl": "https://assets.geckoterminal.com/7lk375bkdtphyc0xkj37hgce2rpl",
-        "coingeckoCoinId": null
-      },
-      "quoteToken": {
-        "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
-        "name": "USD Coin",
-        "symbol": "USDC",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
-        "coingeckoCoinId": "usd-coin"
-      },
-      "createdAt": "2026-12-05T05:47:22Z"
-    },
-    {
-      "address": "FaB8aQNF9Zz9uaxr86GcrDmfDvTPmjroejaqesPpmF8s",
-      "name": "POWER / USDC",
-      "dex": "raydium-clmm",
-      "baseToken": {
-        "address": "9syUs2ov9y7mgn4SqFtpoWQfpkNY3LKxK9U4HMpfGL1",
-        "name": "Power Protocol",
-        "symbol": "POWER",
-        "imageUrl": "https://assets.geckoterminal.com/5fiuzdbp8d2dype9wz7neg5azw6v",
-        "coingeckoCoinId": null
-      },
-      "quoteToken": {
-        "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
-        "name": "USD Coin",
-        "symbol": "USDC",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
-        "coingeckoCoinId": "usd-coin"
-      },
-      "createdAt": "2026-12-07T17:31:44Z"
-    },
-    {
-      "address": "7A1oEJnZeVX1RSBuq5TePjsywmbniJoniwtt7jFawfVM",
-      "name": "STELLAR / USDC",
-      "dex": "raydium-clmm",
-      "baseToken": {
-        "address": "7bNRkqwEM7wozoQRxRQtR21gxQLCxREHZwSjiwR2ox2b",
-        "name": "XLM",
-        "symbol": "STELLAR",
-        "imageUrl": "https://assets.geckoterminal.com/ehhk5flq0abgwtwl3gnupd617tty",
-        "coingeckoCoinId": null
-      },
-      "quoteToken": {
-        "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
-        "name": "USD Coin",
-        "symbol": "USDC",
-        "imageUrl": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
-        "coingeckoCoinId": "usd-coin"
-      },
-      "createdAt": "2026-11-23T17:02:00Z"
+      "createdAt": "2024-11-07T14:30:01Z"
     }
   ]
 }
