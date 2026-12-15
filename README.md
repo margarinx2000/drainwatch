@@ -20,18 +20,18 @@ measure.
 
 Data by CoinGecko API.
 
-## Proof it runs (checked 11 Dec 2026)
+## Proof it runs (checked 15 Dec 2026)
 
-- Live since 5 Dec 2026, **233 snapshot rounds** stored and published in
-  `data/` as of 11 Dec 2026 12:00 UTC, 150 pools per round, median
+- Live since 5 Dec 2026, **769 snapshot rounds** stored and published in
+  `data/` as of 15 Dec 2026 03:40 UTC, 150 pools per round, median
   interval 10 minutes. Gaps happen when the host restarts; the board
   shows the last round time instead of hiding them.
-- **135 alerts** in the ledger, 76 critical. 29 are clean catches with
+- **248 alerts** in the ledger, 140 critical. 142 are clean catches with
   no snapshot gap inside their baseline window; the rest span a host
   gap and are labelled by their timestamps, not presented as clean.
-- Clean catches include AU79 / SOL reserves **-99.5% in 30m**
-  ($265,648 to $1,259, 11 Dec), VIDA / SOL **-82.5% in 1h**
-  ($2,351,164 to $411,650, 5 Dec), and USDC / JitoSOL **-67.0% in 1h**.
+- Clean catches include UOF / SOL reserves **-100.0% in 1h**
+  ($5,070,629 to $1,698, 12 Dec) and AU79 / SOL **-99.5% in 30m**
+  ($265,648 to $1,259, 11 Dec), caught live.
 - Check every number yourself, no key, no network:
   `node scripts/verify-proof.mjs` recomputes rounds, alerts, clean
   catches and gaps from the published JSON alone.
