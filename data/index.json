@@ -8546,7 +8546,14 @@
       "file": "round-2026-12-18T05-50-13-456Z.json",
       "poolCount": 150,
       "source": "live"
+    },
+    {
+      "roundId": "2026-12-18T06-00-23-431Z",
+      "fetchedAt": "2026-12-18T06:00:23.431Z",
+      "file": "round-2026-12-18T06-00-23-431Z.json",
+      "poolCount": 150,
+      "source": "live"
     }
   ],
-  "updatedAt": "2026-12-18T05:50:13.456Z"
+  "updatedAt": "2026-12-18T06:00:23.431Z"
 }
